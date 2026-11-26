@@ -1,0 +1,10 @@
+dataset,rows,columns,nulls,empty_text,duplicated_rows,float64_columns,text_columns,memory_mb,stage
+pritchard,404,246,3130,6041,0,221,25,1.15,1. original
+engeln,308,70,982,0,0,70,0,0.16,1. original
+dane,148700,15,302475,0,0,0,15,40.88,1. original
+pritchard,404,246,9164,0,0,20,26,0.69,2. limpio
+engeln,308,74,990,0,0,15,1,0.07,2. limpio
+dane,148700,15,302475,0,0,1,5,29.39,2. limpio
+pritchard_analysis,392,22,222,0,0,9,2,0.04,3. estructurado 18-25
+engeln_analysis,307,15,232,0,0,9,1,0.03,3. estructurado 18-25
+dane_youth,17048,16,10226,0,0,1,6,3.65,3. estructurado 18-25

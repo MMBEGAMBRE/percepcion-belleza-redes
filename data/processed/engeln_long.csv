@@ -1,0 +1,1843 @@
+participant_id,condition_group,measure,moment,value
+E001,Facebook,biss,pre,7.666666666666667
+E001,Facebook,biss,post,7.833333333333333
+E001,Facebook,negative_affect,pre,1.8
+E001,Facebook,negative_affect,post,1.9
+E001,Facebook,positive_affect,pre,3.5
+E001,Facebook,positive_affect,post,3.9
+E002,Facebook,biss,pre,4.166666666666667
+E002,Facebook,biss,post,4.333333333333333
+E002,Facebook,negative_affect,pre,1.6
+E002,Facebook,negative_affect,post,2.6
+E002,Facebook,positive_affect,pre,
+E002,Facebook,positive_affect,post,1.6
+E003,Facebook,biss,pre,7.166666666666667
+E003,Facebook,biss,post,4.666666666666667
+E003,Facebook,negative_affect,pre,1.3
+E003,Facebook,negative_affect,post,1.7
+E003,Facebook,positive_affect,pre,3.6
+E003,Facebook,positive_affect,post,2.8
+E004,Facebook,biss,pre,6.333333333333333
+E004,Facebook,biss,post,6.0
+E004,Facebook,negative_affect,pre,1.3
+E004,Facebook,negative_affect,post,1.4
+E004,Facebook,positive_affect,pre,2.6
+E004,Facebook,positive_affect,post,2.8
+E005,Facebook,biss,pre,6.5
+E005,Facebook,biss,post,6.5
+E005,Facebook,negative_affect,pre,1.8
+E005,Facebook,negative_affect,post,1.2
+E005,Facebook,positive_affect,pre,3.0
+E005,Facebook,positive_affect,post,3.2
+E006,Facebook,biss,pre,5.666666666666667
+E006,Facebook,biss,post,5.833333333333333
+E006,Facebook,negative_affect,pre,1.3
+E006,Facebook,negative_affect,post,1.2
+E006,Facebook,positive_affect,pre,3.0
+E006,Facebook,positive_affect,post,2.5
+E007,Facebook,biss,pre,6.166666666666667
+E007,Facebook,biss,post,6.333333333333333
+E007,Facebook,negative_affect,pre,1.1
+E007,Facebook,negative_affect,post,1.3
+E007,Facebook,positive_affect,pre,1.2
+E007,Facebook,positive_affect,post,1.2
+E008,Facebook,biss,pre,7.0
+E008,Facebook,biss,post,6.833333333333333
+E008,Facebook,negative_affect,pre,1.1
+E008,Facebook,negative_affect,post,1.3
+E008,Facebook,positive_affect,pre,2.8
+E008,Facebook,positive_affect,post,2.9
+E009,Facebook,biss,pre,6.0
+E009,Facebook,biss,post,5.333333333333333
+E009,Facebook,negative_affect,pre,1.9
+E009,Facebook,negative_affect,post,1.7
+E009,Facebook,positive_affect,pre,2.1
+E009,Facebook,positive_affect,post,2.2
+E010,Facebook,biss,pre,4.833333333333333
+E010,Facebook,biss,post,5.333333333333333
+E010,Facebook,negative_affect,pre,1.9
+E010,Facebook,negative_affect,post,1.6
+E010,Facebook,positive_affect,pre,1.6
+E010,Facebook,positive_affect,post,1.5
+E011,Facebook,biss,pre,3.8333333333333335
+E011,Facebook,biss,post,3.8333333333333335
+E011,Facebook,negative_affect,pre,1.0
+E011,Facebook,negative_affect,post,1.1
+E011,Facebook,positive_affect,pre,2.5
+E011,Facebook,positive_affect,post,2.5
+E012,Facebook,biss,pre,6.833333333333333
+E012,Facebook,biss,post,6.666666666666667
+E012,Facebook,negative_affect,pre,1.7
+E012,Facebook,negative_affect,post,1.9
+E012,Facebook,positive_affect,pre,3.6
+E012,Facebook,positive_affect,post,3.9
+E013,Facebook,biss,pre,4.666666666666667
+E013,Facebook,biss,post,4.666666666666667
+E013,Facebook,negative_affect,pre,1.5
+E013,Facebook,negative_affect,post,1.2
+E013,Facebook,positive_affect,pre,2.9
+E013,Facebook,positive_affect,post,2.4
+E014,Facebook,biss,pre,3.6666666666666665
+E014,Facebook,biss,post,3.3333333333333335
+E014,Facebook,negative_affect,pre,1.1
+E014,Facebook,negative_affect,post,1.1
+E014,Facebook,positive_affect,pre,2.2
+E014,Facebook,positive_affect,post,1.5
+E015,Facebook,biss,pre,4.5
+E015,Facebook,biss,post,4.5
+E015,Facebook,negative_affect,pre,1.5
+E015,Facebook,negative_affect,post,1.3
+E015,Facebook,positive_affect,pre,2.6
+E015,Facebook,positive_affect,post,2.7
+E016,Facebook,biss,pre,4.0
+E016,Facebook,biss,post,5.166666666666667
+E016,Facebook,negative_affect,pre,1.0
+E016,Facebook,negative_affect,post,1.1
+E016,Facebook,positive_affect,pre,1.8
+E016,Facebook,positive_affect,post,1.8
+E017,Facebook,biss,pre,6.0
+E017,Facebook,biss,post,5.833333333333333
+E017,Facebook,negative_affect,pre,1.0
+E017,Facebook,negative_affect,post,1.2
+E017,Facebook,positive_affect,pre,2.8
+E017,Facebook,positive_affect,post,2.4
+E018,Facebook,biss,pre,3.8333333333333335
+E018,Facebook,biss,post,4.0
+E018,Facebook,negative_affect,pre,1.5
+E018,Facebook,negative_affect,post,1.4
+E018,Facebook,positive_affect,pre,1.3
+E018,Facebook,positive_affect,post,1.6
+E019,Facebook,biss,pre,5.833333333333333
+E019,Facebook,biss,post,6.166666666666667
+E019,Facebook,negative_affect,pre,1.4
+E019,Facebook,negative_affect,post,1.3
+E019,Facebook,positive_affect,pre,2.3
+E019,Facebook,positive_affect,post,1.8
+E020,Facebook,biss,pre,7.166666666666667
+E020,Facebook,biss,post,6.833333333333333
+E020,Facebook,negative_affect,pre,1.4
+E020,Facebook,negative_affect,post,1.5
+E020,Facebook,positive_affect,pre,2.1
+E020,Facebook,positive_affect,post,1.7
+E021,Facebook,biss,pre,5.333333333333333
+E021,Facebook,biss,post,4.666666666666667
+E021,Facebook,negative_affect,pre,1.4
+E021,Facebook,negative_affect,post,1.5
+E021,Facebook,positive_affect,pre,1.9
+E021,Facebook,positive_affect,post,2.9
+E022,Facebook,biss,pre,3.3333333333333335
+E022,Facebook,biss,post,3.6666666666666665
+E022,Facebook,negative_affect,pre,1.4
+E022,Facebook,negative_affect,post,1.6
+E022,Facebook,positive_affect,pre,2.0
+E022,Facebook,positive_affect,post,2.4
+E023,Facebook,biss,pre,7.0
+E023,Facebook,biss,post,7.166666666666667
+E023,Facebook,negative_affect,pre,1.2
+E023,Facebook,negative_affect,post,2.0
+E023,Facebook,positive_affect,pre,2.3
+E023,Facebook,positive_affect,post,1.6
+E024,Facebook,biss,pre,6.0
+E024,Facebook,biss,post,7.0
+E024,Facebook,negative_affect,pre,1.0
+E024,Facebook,negative_affect,post,1.1
+E024,Facebook,positive_affect,pre,3.3
+E024,Facebook,positive_affect,post,3.9
+E025,Facebook,biss,pre,4.833333333333333
+E025,Facebook,biss,post,4.166666666666667
+E025,Facebook,negative_affect,pre,1.0
+E025,Facebook,negative_affect,post,1.2
+E025,Facebook,positive_affect,pre,1.6
+E025,Facebook,positive_affect,post,1.8
+E026,Facebook,biss,pre,4.166666666666667
+E026,Facebook,biss,post,4.333333333333333
+E026,Facebook,negative_affect,pre,1.6
+E026,Facebook,negative_affect,post,1.1
+E026,Facebook,positive_affect,pre,1.8
+E026,Facebook,positive_affect,post,1.4
+E027,Facebook,biss,pre,4.666666666666667
+E027,Facebook,biss,post,4.166666666666667
+E027,Facebook,negative_affect,pre,1.5
+E027,Facebook,negative_affect,post,1.7
+E027,Facebook,positive_affect,pre,2.1
+E027,Facebook,positive_affect,post,3.2
+E028,Facebook,biss,pre,3.3333333333333335
+E028,Facebook,biss,post,4.166666666666667
+E028,Facebook,negative_affect,pre,1.6
+E028,Facebook,negative_affect,post,1.6
+E028,Facebook,positive_affect,pre,3.0
+E028,Facebook,positive_affect,post,2.7
+E029,Facebook,biss,pre,4.5
+E029,Facebook,biss,post,4.0
+E029,Facebook,negative_affect,pre,1.2
+E029,Facebook,negative_affect,post,1.1
+E029,Facebook,positive_affect,pre,3.1
+E029,Facebook,positive_affect,post,2.8
+E030,Facebook,biss,pre,4.5
+E030,Facebook,biss,post,4.0
+E030,Facebook,negative_affect,pre,1.0
+E030,Facebook,negative_affect,post,1.1
+E030,Facebook,positive_affect,pre,1.8
+E030,Facebook,positive_affect,post,1.8
+E031,Facebook,biss,pre,7.0
+E031,Facebook,biss,post,7.0
+E031,Facebook,negative_affect,pre,1.0
+E031,Facebook,negative_affect,post,1.1
+E031,Facebook,positive_affect,pre,3.1
+E031,Facebook,positive_affect,post,3.5
+E032,Facebook,biss,pre,6.5
+E032,Facebook,biss,post,5.5
+E032,Facebook,negative_affect,pre,1.3
+E032,Facebook,negative_affect,post,1.3
+E032,Facebook,positive_affect,pre,2.4
+E032,Facebook,positive_affect,post,2.3
+E033,Facebook,biss,pre,6.666666666666667
+E033,Facebook,biss,post,7.166666666666667
+E033,Facebook,negative_affect,pre,1.1
+E033,Facebook,negative_affect,post,1.1
+E033,Facebook,positive_affect,pre,2.0
+E033,Facebook,positive_affect,post,2.3
+E034,Facebook,biss,pre,6.333333333333333
+E034,Facebook,biss,post,6.666666666666667
+E034,Facebook,negative_affect,pre,1.2
+E034,Facebook,negative_affect,post,1.4
+E034,Facebook,positive_affect,pre,3.4
+E034,Facebook,positive_affect,post,3.6
+E035,Facebook,biss,pre,4.833333333333333
+E035,Facebook,biss,post,4.666666666666667
+E035,Facebook,negative_affect,pre,1.5
+E035,Facebook,negative_affect,post,1.5
+E035,Facebook,positive_affect,pre,2.1
+E035,Facebook,positive_affect,post,1.8
+E036,Facebook,biss,pre,5.5
+E036,Facebook,biss,post,6.5
+E036,Facebook,negative_affect,pre,1.0
+E036,Facebook,negative_affect,post,1.1
+E036,Facebook,positive_affect,pre,2.5
+E036,Facebook,positive_affect,post,2.0
+E037,Facebook,biss,pre,7.0
+E037,Facebook,biss,post,6.833333333333333
+E037,Facebook,negative_affect,pre,1.3
+E037,Facebook,negative_affect,post,1.2
+E037,Facebook,positive_affect,pre,2.0
+E037,Facebook,positive_affect,post,3.3
+E038,Facebook,biss,pre,7.166666666666667
+E038,Facebook,biss,post,6.0
+E038,Facebook,negative_affect,pre,1.1
+E038,Facebook,negative_affect,post,1.3
+E038,Facebook,positive_affect,pre,3.4
+E038,Facebook,positive_affect,post,3.1
+E039,Facebook,biss,pre,3.8333333333333335
+E039,Facebook,biss,post,4.5
+E039,Facebook,negative_affect,pre,1.3
+E039,Facebook,negative_affect,post,1.2
+E039,Facebook,positive_affect,pre,2.1
+E039,Facebook,positive_affect,post,2.3
+E040,Facebook,biss,pre,7.166666666666667
+E040,Facebook,biss,post,7.166666666666667
+E040,Facebook,negative_affect,pre,1.0
+E040,Facebook,negative_affect,post,1.1
+E040,Facebook,positive_affect,pre,2.0
+E040,Facebook,positive_affect,post,1.8
+E041,Facebook,biss,pre,4.666666666666667
+E041,Facebook,biss,post,4.833333333333333
+E041,Facebook,negative_affect,pre,1.2
+E041,Facebook,negative_affect,post,1.1
+E041,Facebook,positive_affect,pre,3.5
+E041,Facebook,positive_affect,post,3.4
+E042,Facebook,biss,pre,2.1666666666666665
+E042,Facebook,biss,post,2.3333333333333335
+E042,Facebook,negative_affect,pre,1.2
+E042,Facebook,negative_affect,post,1.4
+E042,Facebook,positive_affect,pre,2.3
+E042,Facebook,positive_affect,post,2.9
+E043,Facebook,biss,pre,3.1666666666666665
+E043,Facebook,biss,post,2.5
+E043,Facebook,negative_affect,pre,2.4
+E043,Facebook,negative_affect,post,2.0
+E043,Facebook,positive_affect,pre,2.2
+E043,Facebook,positive_affect,post,1.6
+E044,Facebook,biss,pre,3.3333333333333335
+E044,Facebook,biss,post,3.3333333333333335
+E044,Facebook,negative_affect,pre,1.5
+E044,Facebook,negative_affect,post,1.7
+E044,Facebook,positive_affect,pre,2.4
+E044,Facebook,positive_affect,post,2.0
+E045,Facebook,biss,pre,5.0
+E045,Facebook,biss,post,4.666666666666667
+E045,Facebook,negative_affect,pre,1.0
+E045,Facebook,negative_affect,post,1.1
+E045,Facebook,positive_affect,pre,2.1
+E045,Facebook,positive_affect,post,2.1
+E046,Facebook,biss,pre,6.166666666666667
+E046,Facebook,biss,post,5.5
+E046,Facebook,negative_affect,pre,1.0
+E046,Facebook,negative_affect,post,1.1
+E046,Facebook,positive_affect,pre,2.8
+E046,Facebook,positive_affect,post,3.0
+E047,Facebook,biss,pre,5.0
+E047,Facebook,biss,post,4.0
+E047,Facebook,negative_affect,pre,1.7
+E047,Facebook,negative_affect,post,1.9
+E047,Facebook,positive_affect,pre,1.9
+E047,Facebook,positive_affect,post,1.9
+E048,Facebook,biss,pre,4.666666666666667
+E048,Facebook,biss,post,4.166666666666667
+E048,Facebook,negative_affect,pre,1.4
+E048,Facebook,negative_affect,post,2.0
+E048,Facebook,positive_affect,pre,1.9
+E048,Facebook,positive_affect,post,1.4
+E049,Facebook,biss,pre,3.0
+E049,Facebook,biss,post,3.8333333333333335
+E049,Facebook,negative_affect,pre,1.4
+E049,Facebook,negative_affect,post,1.6
+E049,Facebook,positive_affect,pre,2.1
+E049,Facebook,positive_affect,post,3.1
+E050,Facebook,biss,pre,4.5
+E050,Facebook,biss,post,4.0
+E050,Facebook,negative_affect,pre,2.1
+E050,Facebook,negative_affect,post,2.2
+E050,Facebook,positive_affect,pre,2.3
+E050,Facebook,positive_affect,post,2.0
+E051,Facebook,biss,pre,3.8333333333333335
+E051,Facebook,biss,post,3.5
+E051,Facebook,negative_affect,pre,1.1
+E051,Facebook,negative_affect,post,1.1
+E051,Facebook,positive_affect,pre,2.8
+E051,Facebook,positive_affect,post,2.7
+E052,Facebook,biss,pre,5.166666666666667
+E052,Facebook,biss,post,5.666666666666667
+E052,Facebook,negative_affect,pre,1.4
+E052,Facebook,negative_affect,post,1.3
+E052,Facebook,positive_affect,pre,3.2
+E052,Facebook,positive_affect,post,1.9
+E053,Facebook,biss,pre,4.0
+E053,Facebook,biss,post,5.5
+E053,Facebook,negative_affect,pre,1.4
+E053,Facebook,negative_affect,post,1.9
+E053,Facebook,positive_affect,pre,2.2
+E053,Facebook,positive_affect,post,2.2
+E054,Facebook,biss,pre,6.666666666666667
+E054,Facebook,biss,post,5.833333333333333
+E054,Facebook,negative_affect,pre,1.1
+E054,Facebook,negative_affect,post,1.4
+E054,Facebook,positive_affect,pre,2.4
+E054,Facebook,positive_affect,post,2.7
+E055,Facebook,biss,pre,6.333333333333333
+E055,Facebook,biss,post,6.333333333333333
+E055,Facebook,negative_affect,pre,1.8
+E055,Facebook,negative_affect,post,1.4
+E055,Facebook,positive_affect,pre,3.2
+E055,Facebook,positive_affect,post,3.4
+E056,Facebook,biss,pre,4.166666666666667
+E056,Facebook,biss,post,4.5
+E056,Facebook,negative_affect,pre,1.1
+E056,Facebook,negative_affect,post,1.1
+E056,Facebook,positive_affect,pre,2.3
+E056,Facebook,positive_affect,post,1.1
+E057,Facebook,biss,pre,4.833333333333333
+E057,Facebook,biss,post,5.0
+E057,Facebook,negative_affect,pre,1.0
+E057,Facebook,negative_affect,post,1.1
+E057,Facebook,positive_affect,pre,2.5
+E057,Facebook,positive_affect,post,2.2
+E058,Facebook,biss,pre,6.333333333333333
+E058,Facebook,biss,post,6.333333333333333
+E058,Facebook,negative_affect,pre,1.3
+E058,Facebook,negative_affect,post,1.4
+E058,Facebook,positive_affect,pre,3.0
+E058,Facebook,positive_affect,post,2.6
+E059,Facebook,biss,pre,4.666666666666667
+E059,Facebook,biss,post,4.5
+E059,Facebook,negative_affect,pre,1.2
+E059,Facebook,negative_affect,post,1.1
+E059,Facebook,positive_affect,pre,2.5
+E059,Facebook,positive_affect,post,2.3
+E060,Facebook,biss,pre,5.0
+E060,Facebook,biss,post,4.333333333333333
+E060,Facebook,negative_affect,pre,2.2
+E060,Facebook,negative_affect,post,2.0
+E060,Facebook,positive_affect,pre,3.0
+E060,Facebook,positive_affect,post,3.1
+E061,Facebook,biss,pre,7.666666666666667
+E061,Facebook,biss,post,7.666666666666667
+E061,Facebook,negative_affect,pre,1.3
+E061,Facebook,negative_affect,post,1.3
+E061,Facebook,positive_affect,pre,2.9
+E061,Facebook,positive_affect,post,3.0
+E062,Facebook,biss,pre,
+E062,Facebook,biss,post,4.0
+E062,Facebook,negative_affect,pre,2.2
+E062,Facebook,negative_affect,post,1.6
+E062,Facebook,positive_affect,pre,2.2
+E062,Facebook,positive_affect,post,2.7
+E063,Facebook,biss,pre,7.0
+E063,Facebook,biss,post,6.666666666666667
+E063,Facebook,negative_affect,pre,1.8
+E063,Facebook,negative_affect,post,2.3
+E063,Facebook,positive_affect,pre,2.4
+E063,Facebook,positive_affect,post,2.6
+E064,Facebook,biss,pre,7.833333333333333
+E064,Facebook,biss,post,7.333333333333333
+E064,Facebook,negative_affect,pre,1.9
+E064,Facebook,negative_affect,post,1.9
+E064,Facebook,positive_affect,pre,3.8
+E064,Facebook,positive_affect,post,3.7
+E065,Facebook,biss,pre,5.833333333333333
+E065,Facebook,biss,post,5.666666666666667
+E065,Facebook,negative_affect,pre,1.0
+E065,Facebook,negative_affect,post,1.1
+E065,Facebook,positive_affect,pre,1.2
+E065,Facebook,positive_affect,post,1.1
+E066,Facebook,biss,pre,4.333333333333333
+E066,Facebook,biss,post,4.0
+E066,Facebook,negative_affect,pre,2.1
+E066,Facebook,negative_affect,post,2.2
+E066,Facebook,positive_affect,pre,1.8
+E066,Facebook,positive_affect,post,2.4
+E067,Facebook,biss,pre,4.666666666666667
+E067,Facebook,biss,post,4.333333333333333
+E067,Facebook,negative_affect,pre,1.1
+E067,Facebook,negative_affect,post,1.2
+E067,Facebook,positive_affect,pre,2.5
+E067,Facebook,positive_affect,post,1.8
+E068,Facebook,biss,pre,3.3333333333333335
+E068,Facebook,biss,post,3.1666666666666665
+E068,Facebook,negative_affect,pre,1.2
+E068,Facebook,negative_affect,post,1.2
+E068,Facebook,positive_affect,pre,1.6
+E068,Facebook,positive_affect,post,1.5
+E069,Facebook,biss,pre,1.8333333333333333
+E069,Facebook,biss,post,2.0
+E069,Facebook,negative_affect,pre,2.6
+E069,Facebook,negative_affect,post,2.1
+E069,Facebook,positive_affect,pre,2.6
+E069,Facebook,positive_affect,post,3.2
+E070,Facebook,biss,pre,4.666666666666667
+E070,Facebook,biss,post,5.0
+E070,Facebook,negative_affect,pre,1.0
+E070,Facebook,negative_affect,post,1.5
+E070,Facebook,positive_affect,pre,1.1
+E070,Facebook,positive_affect,post,1.3
+E071,Facebook,biss,pre,3.3333333333333335
+E071,Facebook,biss,post,3.8333333333333335
+E071,Facebook,negative_affect,pre,2.0
+E071,Facebook,negative_affect,post,2.0
+E071,Facebook,positive_affect,pre,3.0
+E071,Facebook,positive_affect,post,3.1
+E072,Facebook,biss,pre,5.5
+E072,Facebook,biss,post,5.333333333333333
+E072,Facebook,negative_affect,pre,1.0
+E072,Facebook,negative_affect,post,1.1
+E072,Facebook,positive_affect,pre,2.4
+E072,Facebook,positive_affect,post,2.3
+E073,Facebook,biss,pre,
+E073,Facebook,biss,post,5.5
+E073,Facebook,negative_affect,pre,2.1
+E073,Facebook,negative_affect,post,2.2
+E073,Facebook,positive_affect,pre,2.3
+E073,Facebook,positive_affect,post,2.4
+E074,Facebook,biss,pre,3.1666666666666665
+E074,Facebook,biss,post,3.0
+E074,Facebook,negative_affect,pre,1.0
+E074,Facebook,negative_affect,post,1.1
+E074,Facebook,positive_affect,pre,1.4
+E074,Facebook,positive_affect,post,1.6
+E075,Facebook,biss,pre,3.5
+E075,Facebook,biss,post,4.5
+E075,Facebook,negative_affect,pre,1.7
+E075,Facebook,negative_affect,post,1.3
+E075,Facebook,positive_affect,pre,2.5
+E075,Facebook,positive_affect,post,2.7
+E076,Facebook,biss,pre,4.5
+E076,Facebook,biss,post,5.0
+E076,Facebook,negative_affect,pre,2.2
+E076,Facebook,negative_affect,post,1.6
+E076,Facebook,positive_affect,pre,2.4
+E076,Facebook,positive_affect,post,3.2
+E077,Facebook,biss,pre,5.666666666666667
+E077,Facebook,biss,post,6.166666666666667
+E077,Facebook,negative_affect,pre,4.4
+E077,Facebook,negative_affect,post,5.0
+E077,Facebook,positive_affect,pre,2.6
+E077,Facebook,positive_affect,post,3.0
+E078,Facebook,biss,pre,
+E078,Facebook,biss,post,6.0
+E078,Facebook,negative_affect,pre,1.0
+E078,Facebook,negative_affect,post,1.1
+E078,Facebook,positive_affect,pre,2.7
+E078,Facebook,positive_affect,post,3.0
+E079,Facebook,biss,pre,4.333333333333333
+E079,Facebook,biss,post,5.5
+E079,Facebook,negative_affect,pre,1.4
+E079,Facebook,negative_affect,post,1.8
+E079,Facebook,positive_affect,pre,3.5
+E079,Facebook,positive_affect,post,4.5
+E080,Facebook,biss,pre,6.833333333333333
+E080,Facebook,biss,post,8.0
+E080,Facebook,negative_affect,pre,1.9
+E080,Facebook,negative_affect,post,2.2
+E080,Facebook,positive_affect,pre,4.0
+E080,Facebook,positive_affect,post,4.2
+E081,Facebook,biss,pre,5.5
+E081,Facebook,biss,post,5.833333333333333
+E081,Facebook,negative_affect,pre,2.2
+E081,Facebook,negative_affect,post,1.4
+E081,Facebook,positive_affect,pre,2.3
+E081,Facebook,positive_affect,post,3.2
+E082,Facebook,biss,pre,1.8333333333333333
+E082,Facebook,biss,post,1.8333333333333333
+E082,Facebook,negative_affect,pre,1.0
+E082,Facebook,negative_affect,post,1.1
+E082,Facebook,positive_affect,pre,3.2
+E082,Facebook,positive_affect,post,2.7
+E083,Facebook,biss,pre,4.0
+E083,Facebook,biss,post,4.166666666666667
+E083,Facebook,negative_affect,pre,1.5
+E083,Facebook,negative_affect,post,1.1
+E083,Facebook,positive_affect,pre,2.9
+E083,Facebook,positive_affect,post,2.8
+E084,Facebook,biss,pre,3.8333333333333335
+E084,Facebook,biss,post,3.5
+E084,Facebook,negative_affect,pre,1.2
+E084,Facebook,negative_affect,post,1.8
+E084,Facebook,positive_affect,pre,3.0
+E084,Facebook,positive_affect,post,3.4
+E085,Facebook,biss,pre,2.5
+E085,Facebook,biss,post,4.166666666666667
+E085,Facebook,negative_affect,pre,1.2
+E085,Facebook,negative_affect,post,1.3
+E085,Facebook,positive_affect,pre,1.9
+E085,Facebook,positive_affect,post,2.3
+E086,Facebook,biss,pre,4.666666666666667
+E086,Facebook,biss,post,4.333333333333333
+E086,Facebook,negative_affect,pre,1.8
+E086,Facebook,negative_affect,post,1.6
+E086,Facebook,positive_affect,pre,2.4
+E086,Facebook,positive_affect,post,1.3
+E087,Facebook,biss,pre,4.333333333333333
+E087,Facebook,biss,post,4.0
+E087,Facebook,negative_affect,pre,1.3
+E087,Facebook,negative_affect,post,1.8
+E087,Facebook,positive_affect,pre,4.0
+E087,Facebook,positive_affect,post,4.2
+E088,Facebook,biss,pre,3.8333333333333335
+E088,Facebook,biss,post,3.6666666666666665
+E088,Facebook,negative_affect,pre,1.1
+E088,Facebook,negative_affect,post,1.3
+E088,Facebook,positive_affect,pre,1.4
+E088,Facebook,positive_affect,post,1.5
+E089,Facebook,biss,pre,4.833333333333333
+E089,Facebook,biss,post,4.666666666666667
+E089,Facebook,negative_affect,pre,1.4
+E089,Facebook,negative_affect,post,1.3
+E089,Facebook,positive_affect,pre,1.4
+E089,Facebook,positive_affect,post,1.4
+E090,Facebook,biss,pre,4.833333333333333
+E090,Facebook,biss,post,4.166666666666667
+E090,Facebook,negative_affect,pre,2.2
+E090,Facebook,negative_affect,post,1.9
+E090,Facebook,positive_affect,pre,2.1
+E090,Facebook,positive_affect,post,2.2
+E091,Facebook,biss,pre,1.3333333333333333
+E091,Facebook,biss,post,1.0
+E091,Facebook,negative_affect,pre,2.6
+E091,Facebook,negative_affect,post,2.6
+E091,Facebook,positive_affect,pre,3.7
+E091,Facebook,positive_affect,post,2.9
+E092,Facebook,biss,pre,3.8333333333333335
+E092,Facebook,biss,post,4.666666666666667
+E092,Facebook,negative_affect,pre,1.1
+E092,Facebook,negative_affect,post,1.1
+E092,Facebook,positive_affect,pre,2.6
+E092,Facebook,positive_affect,post,3.0
+E093,Facebook,biss,pre,5.333333333333333
+E093,Facebook,biss,post,4.5
+E093,Facebook,negative_affect,pre,3.0
+E093,Facebook,negative_affect,post,2.4
+E093,Facebook,positive_affect,pre,2.5
+E093,Facebook,positive_affect,post,3.1
+E094,Facebook,biss,pre,4.166666666666667
+E094,Facebook,biss,post,2.8333333333333335
+E094,Facebook,negative_affect,pre,2.5
+E094,Facebook,negative_affect,post,2.9
+E094,Facebook,positive_affect,pre,2.5
+E094,Facebook,positive_affect,post,2.6
+E095,Facebook,biss,pre,4.166666666666667
+E095,Facebook,biss,post,4.166666666666667
+E095,Facebook,negative_affect,pre,1.5
+E095,Facebook,negative_affect,post,1.6
+E095,Facebook,positive_affect,pre,2.8
+E095,Facebook,positive_affect,post,1.1
+E096,Facebook,biss,pre,3.6666666666666665
+E096,Facebook,biss,post,3.1666666666666665
+E096,Facebook,negative_affect,pre,1.1
+E096,Facebook,negative_affect,post,2.0
+E096,Facebook,positive_affect,pre,4.0
+E096,Facebook,positive_affect,post,3.3
+E097,Facebook,biss,pre,6.333333333333333
+E097,Facebook,biss,post,6.0
+E097,Facebook,negative_affect,pre,1.5
+E097,Facebook,negative_affect,post,1.5
+E097,Facebook,positive_affect,pre,4.0
+E097,Facebook,positive_affect,post,3.9
+E098,Facebook,biss,pre,6.833333333333333
+E098,Facebook,biss,post,6.666666666666667
+E098,Facebook,negative_affect,pre,1.7
+E098,Facebook,negative_affect,post,1.3
+E098,Facebook,positive_affect,pre,3.4
+E098,Facebook,positive_affect,post,2.3
+E099,Facebook,biss,pre,4.166666666666667
+E099,Facebook,biss,post,4.833333333333333
+E099,Facebook,negative_affect,pre,1.6
+E099,Facebook,negative_affect,post,2.2
+E099,Facebook,positive_affect,pre,3.1
+E099,Facebook,positive_affect,post,3.8
+E100,Instagram,biss,pre,5.5
+E100,Instagram,biss,post,5.0
+E100,Instagram,negative_affect,pre,1.4
+E100,Instagram,negative_affect,post,1.4
+E100,Instagram,positive_affect,pre,2.6
+E100,Instagram,positive_affect,post,3.0
+E101,Instagram,biss,pre,6.166666666666667
+E101,Instagram,biss,post,6.166666666666667
+E101,Instagram,negative_affect,pre,1.0
+E101,Instagram,negative_affect,post,1.1
+E101,Instagram,positive_affect,pre,3.0
+E101,Instagram,positive_affect,post,3.1
+E102,Instagram,biss,pre,4.666666666666667
+E102,Instagram,biss,post,4.333333333333333
+E102,Instagram,negative_affect,pre,1.0
+E102,Instagram,negative_affect,post,1.1
+E102,Instagram,positive_affect,pre,2.8
+E102,Instagram,positive_affect,post,2.2
+E103,Instagram,biss,pre,5.5
+E103,Instagram,biss,post,5.333333333333333
+E103,Instagram,negative_affect,pre,1.4
+E103,Instagram,negative_affect,post,1.7
+E103,Instagram,positive_affect,pre,2.1
+E103,Instagram,positive_affect,post,2.9
+E104,Instagram,biss,pre,6.5
+E104,Instagram,biss,post,6.5
+E104,Instagram,negative_affect,pre,1.1
+E104,Instagram,negative_affect,post,1.1
+E104,Instagram,positive_affect,pre,1.8
+E104,Instagram,positive_affect,post,1.8
+E105,Instagram,biss,pre,3.6666666666666665
+E105,Instagram,biss,post,4.0
+E105,Instagram,negative_affect,pre,1.7
+E105,Instagram,negative_affect,post,1.8
+E105,Instagram,positive_affect,pre,2.9
+E105,Instagram,positive_affect,post,2.3
+E106,Instagram,biss,pre,6.0
+E106,Instagram,biss,post,5.333333333333333
+E106,Instagram,negative_affect,pre,1.3
+E106,Instagram,negative_affect,post,1.3
+E106,Instagram,positive_affect,pre,2.1
+E106,Instagram,positive_affect,post,1.4
+E107,Instagram,biss,pre,5.5
+E107,Instagram,biss,post,5.833333333333333
+E107,Instagram,negative_affect,pre,2.3
+E107,Instagram,negative_affect,post,1.8
+E107,Instagram,positive_affect,pre,4.1
+E107,Instagram,positive_affect,post,4.4
+E108,Instagram,biss,pre,3.8333333333333335
+E108,Instagram,biss,post,4.5
+E108,Instagram,negative_affect,pre,1.3
+E108,Instagram,negative_affect,post,1.4
+E108,Instagram,positive_affect,pre,3.3
+E108,Instagram,positive_affect,post,3.3
+E109,Instagram,biss,pre,5.166666666666667
+E109,Instagram,biss,post,5.166666666666667
+E109,Instagram,negative_affect,pre,2.9
+E109,Instagram,negative_affect,post,3.2
+E109,Instagram,positive_affect,pre,3.6
+E109,Instagram,positive_affect,post,3.8
+E110,Instagram,biss,pre,5.333333333333333
+E110,Instagram,biss,post,5.666666666666667
+E110,Instagram,negative_affect,pre,1.0
+E110,Instagram,negative_affect,post,1.1
+E110,Instagram,positive_affect,pre,3.9
+E110,Instagram,positive_affect,post,4.2
+E111,Instagram,biss,pre,5.5
+E111,Instagram,biss,post,4.833333333333333
+E111,Instagram,negative_affect,pre,2.3
+E111,Instagram,negative_affect,post,2.2
+E111,Instagram,positive_affect,pre,2.1
+E111,Instagram,positive_affect,post,1.5
+E112,Instagram,biss,pre,3.0
+E112,Instagram,biss,post,3.0
+E112,Instagram,negative_affect,pre,2.6
+E112,Instagram,negative_affect,post,1.3
+E112,Instagram,positive_affect,pre,2.2
+E112,Instagram,positive_affect,post,1.9
+E113,Instagram,biss,pre,7.166666666666667
+E113,Instagram,biss,post,7.5
+E113,Instagram,negative_affect,pre,1.0
+E113,Instagram,negative_affect,post,1.1
+E113,Instagram,positive_affect,pre,3.9
+E113,Instagram,positive_affect,post,4.4
+E114,Instagram,biss,pre,3.3333333333333335
+E114,Instagram,biss,post,3.3333333333333335
+E114,Instagram,negative_affect,pre,1.6
+E114,Instagram,negative_affect,post,1.8
+E114,Instagram,positive_affect,pre,1.9
+E114,Instagram,positive_affect,post,2.0
+E115,Instagram,biss,pre,6.0
+E115,Instagram,biss,post,7.0
+E115,Instagram,negative_affect,pre,1.4
+E115,Instagram,negative_affect,post,1.6
+E115,Instagram,positive_affect,pre,2.3
+E115,Instagram,positive_affect,post,2.3
+E116,Instagram,biss,pre,4.666666666666667
+E116,Instagram,biss,post,4.666666666666667
+E116,Instagram,negative_affect,pre,1.7
+E116,Instagram,negative_affect,post,1.3
+E116,Instagram,positive_affect,pre,1.6
+E116,Instagram,positive_affect,post,1.5
+E117,Instagram,biss,pre,6.833333333333333
+E117,Instagram,biss,post,6.666666666666667
+E117,Instagram,negative_affect,pre,2.0
+E117,Instagram,negative_affect,post,2.2
+E117,Instagram,positive_affect,pre,2.0
+E117,Instagram,positive_affect,post,2.4
+E118,Instagram,biss,pre,6.833333333333333
+E118,Instagram,biss,post,6.833333333333333
+E118,Instagram,negative_affect,pre,
+E118,Instagram,negative_affect,post,2.1
+E118,Instagram,positive_affect,pre,2.0
+E118,Instagram,positive_affect,post,1.5
+E119,Instagram,biss,pre,3.3333333333333335
+E119,Instagram,biss,post,4.5
+E119,Instagram,negative_affect,pre,2.3
+E119,Instagram,negative_affect,post,2.1
+E119,Instagram,positive_affect,pre,1.4
+E119,Instagram,positive_affect,post,1.4
+E120,Instagram,biss,pre,3.5
+E120,Instagram,biss,post,3.5
+E120,Instagram,negative_affect,pre,1.1
+E120,Instagram,negative_affect,post,1.4
+E120,Instagram,positive_affect,pre,1.8
+E120,Instagram,positive_affect,post,1.8
+E121,Instagram,biss,pre,4.0
+E121,Instagram,biss,post,3.8333333333333335
+E121,Instagram,negative_affect,pre,1.6
+E121,Instagram,negative_affect,post,1.3
+E121,Instagram,positive_affect,pre,1.5
+E121,Instagram,positive_affect,post,1.4
+E122,Instagram,biss,pre,
+E122,Instagram,biss,post,3.0
+E122,Instagram,negative_affect,pre,1.4
+E122,Instagram,negative_affect,post,1.5
+E122,Instagram,positive_affect,pre,3.2
+E122,Instagram,positive_affect,post,2.9
+E123,Instagram,biss,pre,7.333333333333333
+E123,Instagram,biss,post,6.166666666666667
+E123,Instagram,negative_affect,pre,1.2
+E123,Instagram,negative_affect,post,1.3
+E123,Instagram,positive_affect,pre,2.7
+E123,Instagram,positive_affect,post,3.1
+E124,Instagram,biss,pre,4.0
+E124,Instagram,biss,post,5.0
+E124,Instagram,negative_affect,pre,1.3
+E124,Instagram,negative_affect,post,1.2
+E124,Instagram,positive_affect,pre,2.0
+E124,Instagram,positive_affect,post,1.5
+E125,Instagram,biss,pre,8.5
+E125,Instagram,biss,post,7.166666666666667
+E125,Instagram,negative_affect,pre,3.1
+E125,Instagram,negative_affect,post,2.8
+E125,Instagram,positive_affect,pre,2.5
+E125,Instagram,positive_affect,post,2.9
+E126,Instagram,biss,pre,
+E126,Instagram,biss,post,4.5
+E126,Instagram,negative_affect,pre,2.0
+E126,Instagram,negative_affect,post,2.4
+E126,Instagram,positive_affect,pre,3.2
+E126,Instagram,positive_affect,post,2.9
+E127,Instagram,biss,pre,4.0
+E127,Instagram,biss,post,4.166666666666667
+E127,Instagram,negative_affect,pre,1.7
+E127,Instagram,negative_affect,post,1.1
+E127,Instagram,positive_affect,pre,1.5
+E127,Instagram,positive_affect,post,1.3
+E128,Instagram,biss,pre,4.0
+E128,Instagram,biss,post,4.333333333333333
+E128,Instagram,negative_affect,pre,1.3
+E128,Instagram,negative_affect,post,1.5
+E128,Instagram,positive_affect,pre,2.5
+E128,Instagram,positive_affect,post,1.8
+E129,Instagram,biss,pre,5.0
+E129,Instagram,biss,post,5.5
+E129,Instagram,negative_affect,pre,1.1
+E129,Instagram,negative_affect,post,1.1
+E129,Instagram,positive_affect,pre,1.1
+E129,Instagram,positive_affect,post,1.1
+E130,Instagram,biss,pre,
+E130,Instagram,biss,post,6.833333333333333
+E130,Instagram,negative_affect,pre,1.3
+E130,Instagram,negative_affect,post,1.3
+E130,Instagram,positive_affect,pre,2.1
+E130,Instagram,positive_affect,post,2.6
+E131,Instagram,biss,pre,3.6666666666666665
+E131,Instagram,biss,post,3.3333333333333335
+E131,Instagram,negative_affect,pre,1.7
+E131,Instagram,negative_affect,post,1.8
+E131,Instagram,positive_affect,pre,1.7
+E131,Instagram,positive_affect,post,1.4
+E132,Instagram,biss,pre,6.0
+E132,Instagram,biss,post,5.833333333333333
+E132,Instagram,negative_affect,pre,1.0
+E132,Instagram,negative_affect,post,1.5
+E132,Instagram,positive_affect,pre,3.3
+E132,Instagram,positive_affect,post,3.7
+E133,Instagram,biss,pre,3.3333333333333335
+E133,Instagram,biss,post,3.8333333333333335
+E133,Instagram,negative_affect,pre,1.1
+E133,Instagram,negative_affect,post,1.1
+E133,Instagram,positive_affect,pre,1.8
+E133,Instagram,positive_affect,post,1.7
+E134,Instagram,biss,pre,6.166666666666667
+E134,Instagram,biss,post,5.333333333333333
+E134,Instagram,negative_affect,pre,1.1
+E134,Instagram,negative_affect,post,1.1
+E134,Instagram,positive_affect,pre,1.7
+E134,Instagram,positive_affect,post,2.4
+E135,Instagram,biss,pre,3.1666666666666665
+E135,Instagram,biss,post,3.1666666666666665
+E135,Instagram,negative_affect,pre,2.3
+E135,Instagram,negative_affect,post,2.4
+E135,Instagram,positive_affect,pre,1.9
+E135,Instagram,positive_affect,post,1.8
+E136,Instagram,biss,pre,6.833333333333333
+E136,Instagram,biss,post,6.833333333333333
+E136,Instagram,negative_affect,pre,1.5
+E136,Instagram,negative_affect,post,1.7
+E136,Instagram,positive_affect,pre,2.3
+E136,Instagram,positive_affect,post,2.3
+E137,Instagram,biss,pre,4.5
+E137,Instagram,biss,post,4.166666666666667
+E137,Instagram,negative_affect,pre,1.3
+E137,Instagram,negative_affect,post,1.3
+E137,Instagram,positive_affect,pre,1.2
+E137,Instagram,positive_affect,post,1.5
+E138,Instagram,biss,pre,3.5
+E138,Instagram,biss,post,4.166666666666667
+E138,Instagram,negative_affect,pre,1.2
+E138,Instagram,negative_affect,post,1.1
+E138,Instagram,positive_affect,pre,1.8
+E138,Instagram,positive_affect,post,1.5
+E139,Instagram,biss,pre,6.5
+E139,Instagram,biss,post,5.833333333333333
+E139,Instagram,negative_affect,pre,1.6
+E139,Instagram,negative_affect,post,1.8
+E139,Instagram,positive_affect,pre,1.9
+E139,Instagram,positive_affect,post,2.3
+E140,Instagram,biss,pre,4.833333333333333
+E140,Instagram,biss,post,4.333333333333333
+E140,Instagram,negative_affect,pre,1.0
+E140,Instagram,negative_affect,post,1.2
+E140,Instagram,positive_affect,pre,1.7
+E140,Instagram,positive_affect,post,2.0
+E141,Instagram,biss,pre,7.166666666666667
+E141,Instagram,biss,post,7.0
+E141,Instagram,negative_affect,pre,1.3
+E141,Instagram,negative_affect,post,1.7
+E141,Instagram,positive_affect,pre,4.0
+E141,Instagram,positive_affect,post,4.5
+E142,Instagram,biss,pre,3.8333333333333335
+E142,Instagram,biss,post,4.0
+E142,Instagram,negative_affect,pre,1.1
+E142,Instagram,negative_affect,post,1.1
+E142,Instagram,positive_affect,pre,2.7
+E142,Instagram,positive_affect,post,2.0
+E143,Instagram,biss,pre,3.5
+E143,Instagram,biss,post,4.666666666666667
+E143,Instagram,negative_affect,pre,1.2
+E143,Instagram,negative_affect,post,1.6
+E143,Instagram,positive_affect,pre,2.0
+E143,Instagram,positive_affect,post,1.7
+E144,Instagram,biss,pre,7.333333333333333
+E144,Instagram,biss,post,7.333333333333333
+E144,Instagram,negative_affect,pre,1.1
+E144,Instagram,negative_affect,post,1.1
+E144,Instagram,positive_affect,pre,3.5
+E144,Instagram,positive_affect,post,3.2
+E145,Instagram,biss,pre,5.833333333333333
+E145,Instagram,biss,post,5.0
+E145,Instagram,negative_affect,pre,1.1
+E145,Instagram,negative_affect,post,1.2
+E145,Instagram,positive_affect,pre,2.6
+E145,Instagram,positive_affect,post,2.4
+E146,Instagram,biss,pre,2.8333333333333335
+E146,Instagram,biss,post,2.1666666666666665
+E146,Instagram,negative_affect,pre,2.0
+E146,Instagram,negative_affect,post,2.2
+E146,Instagram,positive_affect,pre,2.1
+E146,Instagram,positive_affect,post,1.5
+E147,Instagram,biss,pre,4.5
+E147,Instagram,biss,post,5.0
+E147,Instagram,negative_affect,pre,1.2
+E147,Instagram,negative_affect,post,1.5
+E147,Instagram,positive_affect,pre,1.7
+E147,Instagram,positive_affect,post,1.6
+E148,Instagram,biss,pre,4.833333333333333
+E148,Instagram,biss,post,4.333333333333333
+E148,Instagram,negative_affect,pre,1.2
+E148,Instagram,negative_affect,post,1.4
+E148,Instagram,positive_affect,pre,2.6
+E148,Instagram,positive_affect,post,2.4
+E149,Instagram,biss,pre,4.166666666666667
+E149,Instagram,biss,post,4.0
+E149,Instagram,negative_affect,pre,1.1
+E149,Instagram,negative_affect,post,1.4
+E149,Instagram,positive_affect,pre,2.3
+E149,Instagram,positive_affect,post,2.0
+E150,Instagram,biss,pre,6.166666666666667
+E150,Instagram,biss,post,5.833333333333333
+E150,Instagram,negative_affect,pre,1.3
+E150,Instagram,negative_affect,post,1.6
+E150,Instagram,positive_affect,pre,1.9
+E150,Instagram,positive_affect,post,1.3
+E151,Instagram,biss,pre,6.5
+E151,Instagram,biss,post,4.666666666666667
+E151,Instagram,negative_affect,pre,1.1
+E151,Instagram,negative_affect,post,1.5
+E151,Instagram,positive_affect,pre,3.6
+E151,Instagram,positive_affect,post,2.4
+E152,Instagram,biss,pre,4.666666666666667
+E152,Instagram,biss,post,4.333333333333333
+E152,Instagram,negative_affect,pre,1.4
+E152,Instagram,negative_affect,post,1.4
+E152,Instagram,positive_affect,pre,4.6
+E152,Instagram,positive_affect,post,4.9
+E153,Instagram,biss,pre,6.5
+E153,Instagram,biss,post,5.666666666666667
+E153,Instagram,negative_affect,pre,1.2
+E153,Instagram,negative_affect,post,1.2
+E153,Instagram,positive_affect,pre,3.2
+E153,Instagram,positive_affect,post,3.4
+E154,Instagram,biss,pre,4.166666666666667
+E154,Instagram,biss,post,4.0
+E154,Instagram,negative_affect,pre,1.2
+E154,Instagram,negative_affect,post,1.4
+E154,Instagram,positive_affect,pre,1.9
+E154,Instagram,positive_affect,post,3.3
+E155,Instagram,biss,pre,3.3333333333333335
+E155,Instagram,biss,post,3.6666666666666665
+E155,Instagram,negative_affect,pre,1.3
+E155,Instagram,negative_affect,post,1.6
+E155,Instagram,positive_affect,pre,1.8
+E155,Instagram,positive_affect,post,2.1
+E156,Instagram,biss,pre,4.0
+E156,Instagram,biss,post,4.666666666666667
+E156,Instagram,negative_affect,pre,1.2
+E156,Instagram,negative_affect,post,1.2
+E156,Instagram,positive_affect,pre,2.1
+E156,Instagram,positive_affect,post,1.6
+E157,Instagram,biss,pre,4.0
+E157,Instagram,biss,post,4.166666666666667
+E157,Instagram,negative_affect,pre,1.0
+E157,Instagram,negative_affect,post,1.1
+E157,Instagram,positive_affect,pre,2.1
+E157,Instagram,positive_affect,post,1.8
+E158,Instagram,biss,pre,4.666666666666667
+E158,Instagram,biss,post,5.166666666666667
+E158,Instagram,negative_affect,pre,2.0
+E158,Instagram,negative_affect,post,1.2
+E158,Instagram,positive_affect,pre,1.7
+E158,Instagram,positive_affect,post,1.5
+E159,Instagram,biss,pre,5.5
+E159,Instagram,biss,post,5.166666666666667
+E159,Instagram,negative_affect,pre,1.9
+E159,Instagram,negative_affect,post,2.3
+E159,Instagram,positive_affect,pre,2.8
+E159,Instagram,positive_affect,post,2.0
+E160,Instagram,biss,pre,5.833333333333333
+E160,Instagram,biss,post,6.833333333333333
+E160,Instagram,negative_affect,pre,1.0
+E160,Instagram,negative_affect,post,1.1
+E160,Instagram,positive_affect,pre,2.1
+E160,Instagram,positive_affect,post,2.6
+E161,Instagram,biss,pre,7.166666666666667
+E161,Instagram,biss,post,6.333333333333333
+E161,Instagram,negative_affect,pre,1.6
+E161,Instagram,negative_affect,post,2.6
+E161,Instagram,positive_affect,pre,2.1
+E161,Instagram,positive_affect,post,2.3
+E162,Instagram,biss,pre,4.5
+E162,Instagram,biss,post,4.166666666666667
+E162,Instagram,negative_affect,pre,2.1
+E162,Instagram,negative_affect,post,2.4
+E162,Instagram,positive_affect,pre,3.4
+E162,Instagram,positive_affect,post,3.6
+E163,Instagram,biss,pre,5.833333333333333
+E163,Instagram,biss,post,6.0
+E163,Instagram,negative_affect,pre,1.2
+E163,Instagram,negative_affect,post,1.1
+E163,Instagram,positive_affect,pre,2.8
+E163,Instagram,positive_affect,post,1.8
+E164,Instagram,biss,pre,5.666666666666667
+E164,Instagram,biss,post,5.666666666666667
+E164,Instagram,negative_affect,pre,1.1
+E164,Instagram,negative_affect,post,1.3
+E164,Instagram,positive_affect,pre,1.7
+E164,Instagram,positive_affect,post,1.7
+E165,Instagram,biss,pre,5.833333333333333
+E165,Instagram,biss,post,6.166666666666667
+E165,Instagram,negative_affect,pre,1.7
+E165,Instagram,negative_affect,post,2.2
+E165,Instagram,positive_affect,pre,2.6
+E165,Instagram,positive_affect,post,2.4
+E166,Instagram,biss,pre,4.5
+E166,Instagram,biss,post,4.666666666666667
+E166,Instagram,negative_affect,pre,1.5
+E166,Instagram,negative_affect,post,1.3
+E166,Instagram,positive_affect,pre,1.8
+E166,Instagram,positive_affect,post,1.5
+E167,Instagram,biss,pre,5.833333333333333
+E167,Instagram,biss,post,5.666666666666667
+E167,Instagram,negative_affect,pre,1.6
+E167,Instagram,negative_affect,post,1.7
+E167,Instagram,positive_affect,pre,2.1
+E167,Instagram,positive_affect,post,2.2
+E168,Instagram,biss,pre,5.0
+E168,Instagram,biss,post,4.5
+E168,Instagram,negative_affect,pre,1.5
+E168,Instagram,negative_affect,post,2.0
+E168,Instagram,positive_affect,pre,2.6
+E168,Instagram,positive_affect,post,3.0
+E169,Instagram,biss,pre,7.166666666666667
+E169,Instagram,biss,post,7.166666666666667
+E169,Instagram,negative_affect,pre,1.1
+E169,Instagram,negative_affect,post,1.5
+E169,Instagram,positive_affect,pre,2.1
+E169,Instagram,positive_affect,post,2.1
+E170,Instagram,biss,pre,5.666666666666667
+E170,Instagram,biss,post,4.166666666666667
+E170,Instagram,negative_affect,pre,1.0
+E170,Instagram,negative_affect,post,1.1
+E170,Instagram,positive_affect,pre,1.4
+E170,Instagram,positive_affect,post,1.3
+E171,Instagram,biss,pre,3.6666666666666665
+E171,Instagram,biss,post,4.0
+E171,Instagram,negative_affect,pre,1.2
+E171,Instagram,negative_affect,post,1.8
+E171,Instagram,positive_affect,pre,1.3
+E171,Instagram,positive_affect,post,1.7
+E172,Instagram,biss,pre,4.0
+E172,Instagram,biss,post,4.166666666666667
+E172,Instagram,negative_affect,pre,3.6
+E172,Instagram,negative_affect,post,4.4
+E172,Instagram,positive_affect,pre,2.7
+E172,Instagram,positive_affect,post,2.8
+E173,Instagram,biss,pre,4.0
+E173,Instagram,biss,post,3.6666666666666665
+E173,Instagram,negative_affect,pre,1.8
+E173,Instagram,negative_affect,post,2.7
+E173,Instagram,positive_affect,pre,2.2
+E173,Instagram,positive_affect,post,2.4
+E174,Instagram,biss,pre,4.5
+E174,Instagram,biss,post,4.166666666666667
+E174,Instagram,negative_affect,pre,1.8
+E174,Instagram,negative_affect,post,2.6
+E174,Instagram,positive_affect,pre,3.3
+E174,Instagram,positive_affect,post,2.7
+E175,Instagram,biss,pre,5.666666666666667
+E175,Instagram,biss,post,3.8333333333333335
+E175,Instagram,negative_affect,pre,2.3
+E175,Instagram,negative_affect,post,2.5
+E175,Instagram,positive_affect,pre,3.8
+E175,Instagram,positive_affect,post,1.9
+E176,Instagram,biss,pre,4.666666666666667
+E176,Instagram,biss,post,4.666666666666667
+E176,Instagram,negative_affect,pre,1.9
+E176,Instagram,negative_affect,post,1.9
+E176,Instagram,positive_affect,pre,3.2
+E176,Instagram,positive_affect,post,2.8
+E177,Instagram,biss,pre,7.333333333333333
+E177,Instagram,biss,post,6.833333333333333
+E177,Instagram,negative_affect,pre,1.8
+E177,Instagram,negative_affect,post,1.1
+E177,Instagram,positive_affect,pre,3.2
+E177,Instagram,positive_affect,post,1.4
+E178,Instagram,biss,pre,5.0
+E178,Instagram,biss,post,5.333333333333333
+E178,Instagram,negative_affect,pre,1.5
+E178,Instagram,negative_affect,post,1.4
+E178,Instagram,positive_affect,pre,2.1
+E178,Instagram,positive_affect,post,2.5
+E179,Instagram,biss,pre,6.166666666666667
+E179,Instagram,biss,post,4.666666666666667
+E179,Instagram,negative_affect,pre,1.2
+E179,Instagram,negative_affect,post,1.4
+E179,Instagram,positive_affect,pre,3.8
+E179,Instagram,positive_affect,post,3.3
+E180,Instagram,biss,pre,4.833333333333333
+E180,Instagram,biss,post,4.666666666666667
+E180,Instagram,negative_affect,pre,1.6
+E180,Instagram,negative_affect,post,1.3
+E180,Instagram,positive_affect,pre,2.3
+E180,Instagram,positive_affect,post,1.9
+E181,Instagram,biss,pre,4.833333333333333
+E181,Instagram,biss,post,3.5
+E181,Instagram,negative_affect,pre,1.1
+E181,Instagram,negative_affect,post,1.4
+E181,Instagram,positive_affect,pre,2.7
+E181,Instagram,positive_affect,post,2.1
+E182,Instagram,biss,pre,6.666666666666667
+E182,Instagram,biss,post,6.5
+E182,Instagram,negative_affect,pre,1.0
+E182,Instagram,negative_affect,post,1.3
+E182,Instagram,positive_affect,pre,2.9
+E182,Instagram,positive_affect,post,2.8
+E183,Instagram,biss,pre,3.8333333333333335
+E183,Instagram,biss,post,3.0
+E183,Instagram,negative_affect,pre,1.0
+E183,Instagram,negative_affect,post,2.0
+E183,Instagram,positive_affect,pre,2.2
+E183,Instagram,positive_affect,post,2.2
+E184,Instagram,biss,pre,6.0
+E184,Instagram,biss,post,5.0
+E184,Instagram,negative_affect,pre,1.2
+E184,Instagram,negative_affect,post,1.7
+E184,Instagram,positive_affect,pre,2.8
+E184,Instagram,positive_affect,post,2.8
+E186,Instagram,biss,pre,4.166666666666667
+E186,Instagram,biss,post,4.0
+E186,Instagram,negative_affect,pre,1.2
+E186,Instagram,negative_affect,post,1.4
+E186,Instagram,positive_affect,pre,2.5
+E186,Instagram,positive_affect,post,1.8
+E187,Instagram,biss,pre,6.0
+E187,Instagram,biss,post,5.333333333333333
+E187,Instagram,negative_affect,pre,1.0
+E187,Instagram,negative_affect,post,1.4
+E187,Instagram,positive_affect,pre,2.1
+E187,Instagram,positive_affect,post,2.0
+E188,Instagram,biss,pre,3.6666666666666665
+E188,Instagram,biss,post,3.3333333333333335
+E188,Instagram,negative_affect,pre,1.1
+E188,Instagram,negative_affect,post,1.1
+E188,Instagram,positive_affect,pre,2.7
+E188,Instagram,positive_affect,post,2.9
+E189,Instagram,biss,pre,6.833333333333333
+E189,Instagram,biss,post,6.833333333333333
+E189,Instagram,negative_affect,pre,1.0
+E189,Instagram,negative_affect,post,1.1
+E189,Instagram,positive_affect,pre,2.1
+E189,Instagram,positive_affect,post,2.0
+E190,Instagram,biss,pre,5.0
+E190,Instagram,biss,post,4.666666666666667
+E190,Instagram,negative_affect,pre,1.0
+E190,Instagram,negative_affect,post,1.1
+E190,Instagram,positive_affect,pre,1.7
+E190,Instagram,positive_affect,post,1.5
+E191,Instagram,biss,pre,5.166666666666667
+E191,Instagram,biss,post,5.0
+E191,Instagram,negative_affect,pre,1.1
+E191,Instagram,negative_affect,post,1.3
+E191,Instagram,positive_affect,pre,2.6
+E191,Instagram,positive_affect,post,3.8
+E192,Instagram,biss,pre,5.5
+E192,Instagram,biss,post,5.833333333333333
+E192,Instagram,negative_affect,pre,1.0
+E192,Instagram,negative_affect,post,1.5
+E192,Instagram,positive_affect,pre,2.7
+E192,Instagram,positive_affect,post,2.5
+E193,Instagram,biss,pre,4.166666666666667
+E193,Instagram,biss,post,3.6666666666666665
+E193,Instagram,negative_affect,pre,1.0
+E193,Instagram,negative_affect,post,1.7
+E193,Instagram,positive_affect,pre,2.7
+E193,Instagram,positive_affect,post,1.9
+E194,Instagram,biss,pre,4.333333333333333
+E194,Instagram,biss,post,4.166666666666667
+E194,Instagram,negative_affect,pre,1.7
+E194,Instagram,negative_affect,post,2.4
+E194,Instagram,positive_affect,pre,2.4
+E194,Instagram,positive_affect,post,2.3
+E195,Instagram,biss,pre,6.833333333333333
+E195,Instagram,biss,post,5.333333333333333
+E195,Instagram,negative_affect,pre,1.2
+E195,Instagram,negative_affect,post,1.1
+E195,Instagram,positive_affect,pre,2.2
+E195,Instagram,positive_affect,post,1.8
+E196,Instagram,biss,pre,4.166666666666667
+E196,Instagram,biss,post,3.1666666666666665
+E196,Instagram,negative_affect,pre,1.1
+E196,Instagram,negative_affect,post,1.5
+E196,Instagram,positive_affect,pre,2.9
+E196,Instagram,positive_affect,post,1.6
+E197,Instagram,biss,pre,3.5
+E197,Instagram,biss,post,3.8333333333333335
+E197,Instagram,negative_affect,pre,1.7
+E197,Instagram,negative_affect,post,2.2
+E197,Instagram,positive_affect,pre,2.5
+E197,Instagram,positive_affect,post,2.9
+E198,Instagram,biss,pre,2.6666666666666665
+E198,Instagram,biss,post,3.3333333333333335
+E198,Instagram,negative_affect,pre,2.3
+E198,Instagram,negative_affect,post,2.0
+E198,Instagram,positive_affect,pre,3.3
+E198,Instagram,positive_affect,post,2.8
+E199,Instagram,biss,pre,4.333333333333333
+E199,Instagram,biss,post,4.166666666666667
+E199,Instagram,negative_affect,pre,1.7
+E199,Instagram,negative_affect,post,2.1
+E199,Instagram,positive_affect,pre,2.7
+E199,Instagram,positive_affect,post,2.7
+E200,Instagram,biss,pre,4.0
+E200,Instagram,biss,post,1.8333333333333333
+E200,Instagram,negative_affect,pre,2.1
+E200,Instagram,negative_affect,post,3.3
+E200,Instagram,positive_affect,pre,2.6
+E200,Instagram,positive_affect,post,2.6
+E201,Instagram,biss,pre,2.1666666666666665
+E201,Instagram,biss,post,1.8333333333333333
+E201,Instagram,negative_affect,pre,2.2
+E201,Instagram,negative_affect,post,2.4
+E201,Instagram,positive_affect,pre,1.7
+E201,Instagram,positive_affect,post,1.4
+E202,Instagram,biss,pre,3.0
+E202,Instagram,biss,post,3.3333333333333335
+E202,Instagram,negative_affect,pre,2.8
+E202,Instagram,negative_affect,post,2.9
+E202,Instagram,positive_affect,pre,2.3
+E202,Instagram,positive_affect,post,1.5
+E203,Control (game),biss,pre,5.5
+E203,Control (game),biss,post,4.833333333333333
+E203,Control (game),negative_affect,pre,1.3
+E203,Control (game),negative_affect,post,2.6
+E203,Control (game),positive_affect,pre,2.6
+E203,Control (game),positive_affect,post,1.3
+E204,Control (game),biss,pre,5.666666666666667
+E204,Control (game),biss,post,6.166666666666667
+E204,Control (game),negative_affect,pre,1.4
+E204,Control (game),negative_affect,post,1.1
+E204,Control (game),positive_affect,pre,2.8
+E204,Control (game),positive_affect,post,3.2
+E205,Control (game),biss,pre,7.833333333333333
+E205,Control (game),biss,post,6.666666666666667
+E205,Control (game),negative_affect,pre,1.0
+E205,Control (game),negative_affect,post,2.1
+E205,Control (game),positive_affect,pre,3.1
+E205,Control (game),positive_affect,post,2.0
+E206,Control (game),biss,pre,4.5
+E206,Control (game),biss,post,4.5
+E206,Control (game),negative_affect,pre,1.0
+E206,Control (game),negative_affect,post,1.3
+E206,Control (game),positive_affect,pre,2.3
+E206,Control (game),positive_affect,post,2.0
+E207,Control (game),biss,pre,3.5
+E207,Control (game),biss,post,3.5
+E207,Control (game),negative_affect,pre,1.0
+E207,Control (game),negative_affect,post,1.1
+E207,Control (game),positive_affect,pre,1.4
+E207,Control (game),positive_affect,post,1.5
+E208,Control (game),biss,pre,5.5
+E208,Control (game),biss,post,5.5
+E208,Control (game),negative_affect,pre,1.1
+E208,Control (game),negative_affect,post,1.3
+E208,Control (game),positive_affect,pre,1.9
+E208,Control (game),positive_affect,post,2.7
+E209,Control (game),biss,pre,4.333333333333333
+E209,Control (game),biss,post,4.5
+E209,Control (game),negative_affect,pre,1.3
+E209,Control (game),negative_affect,post,1.3
+E209,Control (game),positive_affect,pre,1.9
+E209,Control (game),positive_affect,post,1.9
+E210,Control (game),biss,pre,4.0
+E210,Control (game),biss,post,4.0
+E210,Control (game),negative_affect,pre,1.9
+E210,Control (game),negative_affect,post,1.6
+E210,Control (game),positive_affect,pre,1.5
+E210,Control (game),positive_affect,post,1.1
+E211,Control (game),biss,pre,5.333333333333333
+E211,Control (game),biss,post,5.333333333333333
+E211,Control (game),negative_affect,pre,1.6
+E211,Control (game),negative_affect,post,1.4
+E211,Control (game),positive_affect,pre,2.3
+E211,Control (game),positive_affect,post,2.7
+E212,Control (game),biss,pre,7.166666666666667
+E212,Control (game),biss,post,7.333333333333333
+E212,Control (game),negative_affect,pre,1.0
+E212,Control (game),negative_affect,post,1.1
+E212,Control (game),positive_affect,pre,3.0
+E212,Control (game),positive_affect,post,3.1
+E213,Control (game),biss,pre,5.666666666666667
+E213,Control (game),biss,post,6.5
+E213,Control (game),negative_affect,pre,1.0
+E213,Control (game),negative_affect,post,1.3
+E213,Control (game),positive_affect,pre,1.9
+E213,Control (game),positive_affect,post,1.7
+E214,Control (game),biss,pre,5.0
+E214,Control (game),biss,post,6.5
+E214,Control (game),negative_affect,pre,1.1
+E214,Control (game),negative_affect,post,1.1
+E214,Control (game),positive_affect,pre,2.9
+E214,Control (game),positive_affect,post,3.1
+E215,Control (game),biss,pre,4.166666666666667
+E215,Control (game),biss,post,4.5
+E215,Control (game),negative_affect,pre,1.0
+E215,Control (game),negative_affect,post,1.3
+E215,Control (game),positive_affect,pre,2.5
+E215,Control (game),positive_affect,post,2.4
+E216,Control (game),biss,pre,5.5
+E216,Control (game),biss,post,5.833333333333333
+E216,Control (game),negative_affect,pre,1.5
+E216,Control (game),negative_affect,post,1.7
+E216,Control (game),positive_affect,pre,3.1
+E216,Control (game),positive_affect,post,4.9
+E217,Control (game),biss,pre,5.166666666666667
+E217,Control (game),biss,post,4.0
+E217,Control (game),negative_affect,pre,4.0
+E217,Control (game),negative_affect,post,4.1
+E217,Control (game),positive_affect,pre,2.0
+E217,Control (game),positive_affect,post,2.2
+E218,Control (game),biss,pre,3.0
+E218,Control (game),biss,post,2.1666666666666665
+E218,Control (game),negative_affect,pre,2.6
+E218,Control (game),negative_affect,post,2.8
+E218,Control (game),positive_affect,pre,1.6
+E218,Control (game),positive_affect,post,1.1
+E219,Control (game),biss,pre,4.333333333333333
+E219,Control (game),biss,post,4.5
+E219,Control (game),negative_affect,pre,1.4
+E219,Control (game),negative_affect,post,1.6
+E219,Control (game),positive_affect,pre,1.9
+E219,Control (game),positive_affect,post,1.7
+E220,Control (game),biss,pre,4.5
+E220,Control (game),biss,post,5.0
+E220,Control (game),negative_affect,pre,1.2
+E220,Control (game),negative_affect,post,1.3
+E220,Control (game),positive_affect,pre,3.4
+E220,Control (game),positive_affect,post,3.4
+E221,Control (game),biss,pre,3.0
+E221,Control (game),biss,post,3.0
+E221,Control (game),negative_affect,pre,1.2
+E221,Control (game),negative_affect,post,1.1
+E221,Control (game),positive_affect,pre,1.2
+E221,Control (game),positive_affect,post,1.8
+E222,Control (game),biss,pre,7.5
+E222,Control (game),biss,post,9.0
+E222,Control (game),negative_affect,pre,1.6
+E222,Control (game),negative_affect,post,1.3
+E222,Control (game),positive_affect,pre,2.3
+E222,Control (game),positive_affect,post,2.4
+E223,Control (game),biss,pre,5.166666666666667
+E223,Control (game),biss,post,5.5
+E223,Control (game),negative_affect,pre,2.4
+E223,Control (game),negative_affect,post,3.2
+E223,Control (game),positive_affect,pre,3.7
+E223,Control (game),positive_affect,post,4.3
+E224,Control (game),biss,pre,4.333333333333333
+E224,Control (game),biss,post,4.0
+E224,Control (game),negative_affect,pre,1.0
+E224,Control (game),negative_affect,post,1.1
+E224,Control (game),positive_affect,pre,2.6
+E224,Control (game),positive_affect,post,3.2
+E225,Control (game),biss,pre,4.0
+E225,Control (game),biss,post,4.666666666666667
+E225,Control (game),negative_affect,pre,1.1
+E225,Control (game),negative_affect,post,1.3
+E225,Control (game),positive_affect,pre,1.8
+E225,Control (game),positive_affect,post,2.2
+E226,Control (game),biss,pre,6.166666666666667
+E226,Control (game),biss,post,5.666666666666667
+E226,Control (game),negative_affect,pre,3.1
+E226,Control (game),negative_affect,post,2.8
+E226,Control (game),positive_affect,pre,2.2
+E226,Control (game),positive_affect,post,3.0
+E227,Control (game),biss,pre,6.0
+E227,Control (game),biss,post,6.0
+E227,Control (game),negative_affect,pre,1.5
+E227,Control (game),negative_affect,post,1.3
+E227,Control (game),positive_affect,pre,1.9
+E227,Control (game),positive_affect,post,1.5
+E228,Control (game),biss,pre,4.166666666666667
+E228,Control (game),biss,post,4.333333333333333
+E228,Control (game),negative_affect,pre,1.2
+E228,Control (game),negative_affect,post,1.4
+E228,Control (game),positive_affect,pre,3.5
+E228,Control (game),positive_affect,post,4.8
+E229,Control (game),biss,pre,3.8333333333333335
+E229,Control (game),biss,post,3.6666666666666665
+E229,Control (game),negative_affect,pre,2.8
+E229,Control (game),negative_affect,post,1.9
+E229,Control (game),positive_affect,pre,1.7
+E229,Control (game),positive_affect,post,1.1
+E230,Control (game),biss,pre,6.166666666666667
+E230,Control (game),biss,post,7.0
+E230,Control (game),negative_affect,pre,1.4
+E230,Control (game),negative_affect,post,1.7
+E230,Control (game),positive_affect,pre,1.7
+E230,Control (game),positive_affect,post,2.2
+E231,Control (game),biss,pre,2.8333333333333335
+E231,Control (game),biss,post,3.0
+E231,Control (game),negative_affect,pre,1.6
+E231,Control (game),negative_affect,post,2.0
+E231,Control (game),positive_affect,pre,2.7
+E231,Control (game),positive_affect,post,2.2
+E232,Control (game),biss,pre,4.333333333333333
+E232,Control (game),biss,post,4.333333333333333
+E232,Control (game),negative_affect,pre,1.7
+E232,Control (game),negative_affect,post,1.3
+E232,Control (game),positive_affect,pre,2.6
+E232,Control (game),positive_affect,post,2.8
+E233,Control (game),biss,pre,4.666666666666667
+E233,Control (game),biss,post,4.166666666666667
+E233,Control (game),negative_affect,pre,1.0
+E233,Control (game),negative_affect,post,1.1
+E233,Control (game),positive_affect,pre,3.7
+E233,Control (game),positive_affect,post,2.8
+E234,Control (game),biss,pre,4.5
+E234,Control (game),biss,post,4.333333333333333
+E234,Control (game),negative_affect,pre,1.4
+E234,Control (game),negative_affect,post,1.5
+E234,Control (game),positive_affect,pre,2.8
+E234,Control (game),positive_affect,post,2.1
+E235,Control (game),biss,pre,3.1666666666666665
+E235,Control (game),biss,post,4.166666666666667
+E235,Control (game),negative_affect,pre,1.1
+E235,Control (game),negative_affect,post,1.1
+E235,Control (game),positive_affect,pre,1.3
+E235,Control (game),positive_affect,post,2.6
+E236,Control (game),biss,pre,4.166666666666667
+E236,Control (game),biss,post,3.6666666666666665
+E236,Control (game),negative_affect,pre,2.0
+E236,Control (game),negative_affect,post,1.6
+E236,Control (game),positive_affect,pre,3.4
+E236,Control (game),positive_affect,post,4.0
+E237,Control (game),biss,pre,
+E237,Control (game),biss,post,1.8333333333333333
+E237,Control (game),negative_affect,pre,1.2
+E237,Control (game),negative_affect,post,2.0
+E237,Control (game),positive_affect,pre,1.2
+E237,Control (game),positive_affect,post,3.2
+E238,Control (game),biss,pre,5.5
+E238,Control (game),biss,post,6.666666666666667
+E238,Control (game),negative_affect,pre,1.6
+E238,Control (game),negative_affect,post,1.9
+E238,Control (game),positive_affect,pre,2.7
+E238,Control (game),positive_affect,post,2.7
+E239,Control (game),biss,pre,6.166666666666667
+E239,Control (game),biss,post,6.333333333333333
+E239,Control (game),negative_affect,pre,1.4
+E239,Control (game),negative_affect,post,1.3
+E239,Control (game),positive_affect,pre,1.8
+E239,Control (game),positive_affect,post,1.3
+E240,Control (game),biss,pre,6.5
+E240,Control (game),biss,post,4.5
+E240,Control (game),negative_affect,pre,1.0
+E240,Control (game),negative_affect,post,1.8
+E240,Control (game),positive_affect,pre,2.0
+E240,Control (game),positive_affect,post,1.3
+E241,Control (game),biss,pre,3.6666666666666665
+E241,Control (game),biss,post,3.6666666666666665
+E241,Control (game),negative_affect,pre,1.2
+E241,Control (game),negative_affect,post,1.3
+E241,Control (game),positive_affect,pre,1.9
+E241,Control (game),positive_affect,post,1.5
+E242,Control (game),biss,pre,5.666666666666667
+E242,Control (game),biss,post,6.333333333333333
+E242,Control (game),negative_affect,pre,1.9
+E242,Control (game),negative_affect,post,1.6
+E242,Control (game),positive_affect,pre,3.9
+E242,Control (game),positive_affect,post,4.2
+E243,Control (game),biss,pre,6.5
+E243,Control (game),biss,post,6.0
+E243,Control (game),negative_affect,pre,1.7
+E243,Control (game),negative_affect,post,1.5
+E243,Control (game),positive_affect,pre,2.1
+E243,Control (game),positive_affect,post,2.3
+E244,Control (game),biss,pre,6.833333333333333
+E244,Control (game),biss,post,6.833333333333333
+E244,Control (game),negative_affect,pre,1.1
+E244,Control (game),negative_affect,post,1.1
+E244,Control (game),positive_affect,pre,2.7
+E244,Control (game),positive_affect,post,3.2
+E245,Control (game),biss,pre,4.666666666666667
+E245,Control (game),biss,post,4.5
+E245,Control (game),negative_affect,pre,1.7
+E245,Control (game),negative_affect,post,1.8
+E245,Control (game),positive_affect,pre,1.9
+E245,Control (game),positive_affect,post,1.8
+E246,Control (game),biss,pre,6.833333333333333
+E246,Control (game),biss,post,6.333333333333333
+E246,Control (game),negative_affect,pre,3.2
+E246,Control (game),negative_affect,post,2.5
+E246,Control (game),positive_affect,pre,2.4
+E246,Control (game),positive_affect,post,2.8
+E247,Control (game),biss,pre,4.833333333333333
+E247,Control (game),biss,post,4.833333333333333
+E247,Control (game),negative_affect,pre,1.0
+E247,Control (game),negative_affect,post,1.1
+E247,Control (game),positive_affect,pre,1.9
+E247,Control (game),positive_affect,post,2.7
+E248,Control (game),biss,pre,5.5
+E248,Control (game),biss,post,5.5
+E248,Control (game),negative_affect,pre,1.0
+E248,Control (game),negative_affect,post,1.1
+E248,Control (game),positive_affect,pre,2.4
+E248,Control (game),positive_affect,post,1.8
+E249,Control (game),biss,pre,5.833333333333333
+E249,Control (game),biss,post,6.833333333333333
+E249,Control (game),negative_affect,pre,1.3
+E249,Control (game),negative_affect,post,1.4
+E249,Control (game),positive_affect,pre,2.9
+E249,Control (game),positive_affect,post,3.2
+E250,Control (game),biss,pre,
+E250,Control (game),biss,post,6.666666666666667
+E250,Control (game),negative_affect,pre,1.0
+E250,Control (game),negative_affect,post,1.1
+E250,Control (game),positive_affect,pre,2.4
+E250,Control (game),positive_affect,post,2.5
+E251,Control (game),biss,pre,4.333333333333333
+E251,Control (game),biss,post,4.333333333333333
+E251,Control (game),negative_affect,pre,1.0
+E251,Control (game),negative_affect,post,1.1
+E251,Control (game),positive_affect,pre,1.5
+E251,Control (game),positive_affect,post,2.0
+E252,Control (game),biss,pre,2.5
+E252,Control (game),biss,post,4.5
+E252,Control (game),negative_affect,pre,1.0
+E252,Control (game),negative_affect,post,1.3
+E252,Control (game),positive_affect,pre,3.1
+E252,Control (game),positive_affect,post,3.9
+E253,Control (game),biss,pre,6.166666666666667
+E253,Control (game),biss,post,5.666666666666667
+E253,Control (game),negative_affect,pre,1.3
+E253,Control (game),negative_affect,post,1.5
+E253,Control (game),positive_affect,pre,1.5
+E253,Control (game),positive_affect,post,1.9
+E254,Control (game),biss,pre,5.666666666666667
+E254,Control (game),biss,post,6.833333333333333
+E254,Control (game),negative_affect,pre,1.7
+E254,Control (game),negative_affect,post,1.7
+E254,Control (game),positive_affect,pre,3.0
+E254,Control (game),positive_affect,post,3.8
+E255,Control (game),biss,pre,6.166666666666667
+E255,Control (game),biss,post,6.5
+E255,Control (game),negative_affect,pre,1.4
+E255,Control (game),negative_affect,post,1.1
+E255,Control (game),positive_affect,pre,
+E255,Control (game),positive_affect,post,1.7
+E256,Control (game),biss,pre,1.8333333333333333
+E256,Control (game),biss,post,3.0
+E256,Control (game),negative_affect,pre,2.3
+E256,Control (game),negative_affect,post,2.3
+E256,Control (game),positive_affect,pre,2.0
+E256,Control (game),positive_affect,post,2.6
+E257,Control (game),biss,pre,7.666666666666667
+E257,Control (game),biss,post,7.666666666666667
+E257,Control (game),negative_affect,pre,1.0
+E257,Control (game),negative_affect,post,1.1
+E257,Control (game),positive_affect,pre,2.2
+E257,Control (game),positive_affect,post,2.5
+E258,Control (game),biss,pre,6.166666666666667
+E258,Control (game),biss,post,6.333333333333333
+E258,Control (game),negative_affect,pre,1.7
+E258,Control (game),negative_affect,post,1.3
+E258,Control (game),positive_affect,pre,2.6
+E258,Control (game),positive_affect,post,2.6
+E259,Control (game),biss,pre,6.5
+E259,Control (game),biss,post,6.666666666666667
+E259,Control (game),negative_affect,pre,1.1
+E259,Control (game),negative_affect,post,1.1
+E259,Control (game),positive_affect,pre,2.6
+E259,Control (game),positive_affect,post,3.1
+E260,Control (game),biss,pre,7.0
+E260,Control (game),biss,post,7.833333333333333
+E260,Control (game),negative_affect,pre,1.7
+E260,Control (game),negative_affect,post,1.8
+E260,Control (game),positive_affect,pre,4.3
+E260,Control (game),positive_affect,post,4.4
+E261,Control (game),biss,pre,6.833333333333333
+E261,Control (game),biss,post,6.333333333333333
+E261,Control (game),negative_affect,pre,1.2
+E261,Control (game),negative_affect,post,1.2
+E261,Control (game),positive_affect,pre,1.8
+E261,Control (game),positive_affect,post,1.8
+E262,Control (game),biss,pre,5.5
+E262,Control (game),biss,post,5.0
+E262,Control (game),negative_affect,pre,1.7
+E262,Control (game),negative_affect,post,1.5
+E262,Control (game),positive_affect,pre,2.7
+E262,Control (game),positive_affect,post,2.3
+E263,Control (game),biss,pre,3.8333333333333335
+E263,Control (game),biss,post,3.8333333333333335
+E263,Control (game),negative_affect,pre,1.0
+E263,Control (game),negative_affect,post,1.1
+E263,Control (game),positive_affect,pre,1.9
+E263,Control (game),positive_affect,post,1.9
+E264,Control (game),biss,pre,3.0
+E264,Control (game),biss,post,3.3333333333333335
+E264,Control (game),negative_affect,pre,4.5
+E264,Control (game),negative_affect,post,4.2
+E264,Control (game),positive_affect,pre,3.0
+E264,Control (game),positive_affect,post,2.2
+E265,Control (game),biss,pre,4.333333333333333
+E265,Control (game),biss,post,4.166666666666667
+E265,Control (game),negative_affect,pre,2.1
+E265,Control (game),negative_affect,post,1.8
+E265,Control (game),positive_affect,pre,2.5
+E265,Control (game),positive_affect,post,3.0
+E266,Control (game),biss,pre,4.5
+E266,Control (game),biss,post,5.166666666666667
+E266,Control (game),negative_affect,pre,2.8
+E266,Control (game),negative_affect,post,2.1
+E266,Control (game),positive_affect,pre,2.7
+E266,Control (game),positive_affect,post,4.9
+E267,Control (game),biss,pre,3.5
+E267,Control (game),biss,post,3.3333333333333335
+E267,Control (game),negative_affect,pre,3.6
+E267,Control (game),negative_affect,post,2.7
+E267,Control (game),positive_affect,pre,
+E267,Control (game),positive_affect,post,3.5
+E268,Control (game),biss,pre,5.5
+E268,Control (game),biss,post,5.0
+E268,Control (game),negative_affect,pre,1.0
+E268,Control (game),negative_affect,post,1.1
+E268,Control (game),positive_affect,pre,2.2
+E268,Control (game),positive_affect,post,2.1
+E269,Control (game),biss,pre,5.166666666666667
+E269,Control (game),biss,post,4.166666666666667
+E269,Control (game),negative_affect,pre,3.8
+E269,Control (game),negative_affect,post,3.0
+E269,Control (game),positive_affect,pre,2.5
+E269,Control (game),positive_affect,post,2.9
+E270,Control (game),biss,pre,7.833333333333333
+E270,Control (game),biss,post,7.666666666666667
+E270,Control (game),negative_affect,pre,1.2
+E270,Control (game),negative_affect,post,1.1
+E270,Control (game),positive_affect,pre,2.2
+E270,Control (game),positive_affect,post,1.4
+E271,Control (game),biss,pre,5.666666666666667
+E271,Control (game),biss,post,5.0
+E271,Control (game),negative_affect,pre,1.5
+E271,Control (game),negative_affect,post,1.6
+E271,Control (game),positive_affect,pre,2.3
+E271,Control (game),positive_affect,post,3.3
+E272,Control (game),biss,pre,4.5
+E272,Control (game),biss,post,4.666666666666667
+E272,Control (game),negative_affect,pre,1.9
+E272,Control (game),negative_affect,post,1.2
+E272,Control (game),positive_affect,pre,1.6
+E272,Control (game),positive_affect,post,1.3
+E273,Control (game),biss,pre,5.333333333333333
+E273,Control (game),biss,post,5.833333333333333
+E273,Control (game),negative_affect,pre,1.4
+E273,Control (game),negative_affect,post,1.7
+E273,Control (game),positive_affect,pre,2.1
+E273,Control (game),positive_affect,post,2.0
+E274,Control (game),biss,pre,4.166666666666667
+E274,Control (game),biss,post,4.666666666666667
+E274,Control (game),negative_affect,pre,1.5
+E274,Control (game),negative_affect,post,2.0
+E274,Control (game),positive_affect,pre,3.4
+E274,Control (game),positive_affect,post,2.9
+E275,Control (game),biss,pre,4.333333333333333
+E275,Control (game),biss,post,4.333333333333333
+E275,Control (game),negative_affect,pre,1.1
+E275,Control (game),negative_affect,post,1.1
+E275,Control (game),positive_affect,pre,1.9
+E275,Control (game),positive_affect,post,2.8
+E276,Control (game),biss,pre,4.666666666666667
+E276,Control (game),biss,post,4.5
+E276,Control (game),negative_affect,pre,1.1
+E276,Control (game),negative_affect,post,1.7
+E276,Control (game),positive_affect,pre,2.1
+E276,Control (game),positive_affect,post,2.4
+E277,Control (game),biss,pre,4.166666666666667
+E277,Control (game),biss,post,4.5
+E277,Control (game),negative_affect,pre,1.4
+E277,Control (game),negative_affect,post,1.2
+E277,Control (game),positive_affect,pre,2.7
+E277,Control (game),positive_affect,post,2.1
+E278,Control (game),biss,pre,3.1666666666666665
+E278,Control (game),biss,post,3.3333333333333335
+E278,Control (game),negative_affect,pre,1.2
+E278,Control (game),negative_affect,post,1.2
+E278,Control (game),positive_affect,pre,2.8
+E278,Control (game),positive_affect,post,3.2
+E279,Control (game),biss,pre,4.5
+E279,Control (game),biss,post,4.833333333333333
+E279,Control (game),negative_affect,pre,1.0
+E279,Control (game),negative_affect,post,1.1
+E279,Control (game),positive_affect,pre,2.5
+E279,Control (game),positive_affect,post,1.9
+E280,Control (game),biss,pre,6.833333333333333
+E280,Control (game),biss,post,5.833333333333333
+E280,Control (game),negative_affect,pre,1.2
+E280,Control (game),negative_affect,post,1.3
+E280,Control (game),positive_affect,pre,1.6
+E280,Control (game),positive_affect,post,1.3
+E281,Control (game),biss,pre,4.166666666666667
+E281,Control (game),biss,post,4.5
+E281,Control (game),negative_affect,pre,1.5
+E281,Control (game),negative_affect,post,1.5
+E281,Control (game),positive_affect,pre,1.9
+E281,Control (game),positive_affect,post,2.1
+E282,Control (game),biss,pre,4.333333333333333
+E282,Control (game),biss,post,4.833333333333333
+E282,Control (game),negative_affect,pre,1.0
+E282,Control (game),negative_affect,post,1.1
+E282,Control (game),positive_affect,pre,2.9
+E282,Control (game),positive_affect,post,2.5
+E283,Control (game),biss,pre,7.0
+E283,Control (game),biss,post,6.833333333333333
+E283,Control (game),negative_affect,pre,1.0
+E283,Control (game),negative_affect,post,1.1
+E283,Control (game),positive_affect,pre,2.4
+E283,Control (game),positive_affect,post,2.2
+E284,Control (game),biss,pre,5.666666666666667
+E284,Control (game),biss,post,5.666666666666667
+E284,Control (game),negative_affect,pre,1.1
+E284,Control (game),negative_affect,post,1.1
+E284,Control (game),positive_affect,pre,1.9
+E284,Control (game),positive_affect,post,1.3
+E285,Control (game),biss,pre,7.166666666666667
+E285,Control (game),biss,post,7.166666666666667
+E285,Control (game),negative_affect,pre,1.1
+E285,Control (game),negative_affect,post,1.1
+E285,Control (game),positive_affect,pre,3.0
+E285,Control (game),positive_affect,post,3.3
+E286,Control (game),biss,pre,6.333333333333333
+E286,Control (game),biss,post,6.166666666666667
+E286,Control (game),negative_affect,pre,1.0
+E286,Control (game),negative_affect,post,1.1
+E286,Control (game),positive_affect,pre,2.3
+E286,Control (game),positive_affect,post,2.2
+E287,Control (game),biss,pre,3.5
+E287,Control (game),biss,post,4.5
+E287,Control (game),negative_affect,pre,1.5
+E287,Control (game),negative_affect,post,1.5
+E287,Control (game),positive_affect,pre,1.4
+E287,Control (game),positive_affect,post,1.8
+E288,Control (game),biss,pre,5.166666666666667
+E288,Control (game),biss,post,5.333333333333333
+E288,Control (game),negative_affect,pre,2.1
+E288,Control (game),negative_affect,post,1.9
+E288,Control (game),positive_affect,pre,3.6
+E288,Control (game),positive_affect,post,4.1
+E289,Control (game),biss,pre,4.833333333333333
+E289,Control (game),biss,post,5.833333333333333
+E289,Control (game),negative_affect,pre,1.5
+E289,Control (game),negative_affect,post,1.4
+E289,Control (game),positive_affect,pre,3.2
+E289,Control (game),positive_affect,post,3.8
+E290,Control (game),biss,pre,4.0
+E290,Control (game),biss,post,4.0
+E290,Control (game),negative_affect,pre,1.6
+E290,Control (game),negative_affect,post,1.4
+E290,Control (game),positive_affect,pre,3.2
+E290,Control (game),positive_affect,post,2.6
+E291,Control (game),biss,pre,6.833333333333333
+E291,Control (game),biss,post,6.833333333333333
+E291,Control (game),negative_affect,pre,1.3
+E291,Control (game),negative_affect,post,2.2
+E291,Control (game),positive_affect,pre,3.1
+E291,Control (game),positive_affect,post,4.0
+E292,Control (game),biss,pre,4.833333333333333
+E292,Control (game),biss,post,4.333333333333333
+E292,Control (game),negative_affect,pre,1.3
+E292,Control (game),negative_affect,post,1.3
+E292,Control (game),positive_affect,pre,2.1
+E292,Control (game),positive_affect,post,2.2
+E293,Control (game),biss,pre,6.0
+E293,Control (game),biss,post,5.833333333333333
+E293,Control (game),negative_affect,pre,1.5
+E293,Control (game),negative_affect,post,1.4
+E293,Control (game),positive_affect,pre,2.6
+E293,Control (game),positive_affect,post,3.1
+E294,Control (game),biss,pre,4.166666666666667
+E294,Control (game),biss,post,4.333333333333333
+E294,Control (game),negative_affect,pre,1.4
+E294,Control (game),negative_affect,post,1.4
+E294,Control (game),positive_affect,pre,1.5
+E294,Control (game),positive_affect,post,1.5
+E295,Control (game),biss,pre,4.333333333333333
+E295,Control (game),biss,post,4.166666666666667
+E295,Control (game),negative_affect,pre,2.2
+E295,Control (game),negative_affect,post,2.4
+E295,Control (game),positive_affect,pre,2.0
+E295,Control (game),positive_affect,post,2.9
+E296,Control (game),biss,pre,4.5
+E296,Control (game),biss,post,4.833333333333333
+E296,Control (game),negative_affect,pre,3.0
+E296,Control (game),negative_affect,post,2.0
+E296,Control (game),positive_affect,pre,1.8
+E296,Control (game),positive_affect,post,2.4
+E297,Control (game),biss,pre,3.1666666666666665
+E297,Control (game),biss,post,3.1666666666666665
+E297,Control (game),negative_affect,pre,1.2
+E297,Control (game),negative_affect,post,1.5
+E297,Control (game),positive_affect,pre,3.1
+E297,Control (game),positive_affect,post,3.8
+E298,Control (game),biss,pre,3.8333333333333335
+E298,Control (game),biss,post,4.0
+E298,Control (game),negative_affect,pre,1.3
+E298,Control (game),negative_affect,post,2.0
+E298,Control (game),positive_affect,pre,2.4
+E298,Control (game),positive_affect,post,3.3
+E299,Control (game),biss,pre,8.0
+E299,Control (game),biss,post,8.0
+E299,Control (game),negative_affect,pre,1.4
+E299,Control (game),negative_affect,post,1.7
+E299,Control (game),positive_affect,pre,4.5
+E299,Control (game),positive_affect,post,5.0
+E300,Control (game),biss,pre,6.333333333333333
+E300,Control (game),biss,post,6.5
+E300,Control (game),negative_affect,pre,1.4
+E300,Control (game),negative_affect,post,1.1
+E300,Control (game),positive_affect,pre,3.4
+E300,Control (game),positive_affect,post,3.9
+E301,Control (game),biss,pre,5.166666666666667
+E301,Control (game),biss,post,5.0
+E301,Control (game),negative_affect,pre,1.1
+E301,Control (game),negative_affect,post,1.1
+E301,Control (game),positive_affect,pre,2.7
+E301,Control (game),positive_affect,post,2.3
+E302,Control (game),biss,pre,2.8333333333333335
+E302,Control (game),biss,post,4.0
+E302,Control (game),negative_affect,pre,2.5
+E302,Control (game),negative_affect,post,3.0
+E302,Control (game),positive_affect,pre,2.3
+E302,Control (game),positive_affect,post,3.2
+E303,Control (game),biss,pre,3.8333333333333335
+E303,Control (game),biss,post,4.333333333333333
+E303,Control (game),negative_affect,pre,1.1
+E303,Control (game),negative_affect,post,1.1
+E303,Control (game),positive_affect,pre,2.3
+E303,Control (game),positive_affect,post,3.0
+E304,Control (game),biss,pre,3.5
+E304,Control (game),biss,post,4.166666666666667
+E304,Control (game),negative_affect,pre,1.0
+E304,Control (game),negative_affect,post,1.1
+E304,Control (game),positive_affect,pre,1.4
+E304,Control (game),positive_affect,post,2.1
+E305,Control (game),biss,pre,5.666666666666667
+E305,Control (game),biss,post,5.666666666666667
+E305,Control (game),negative_affect,pre,1.2
+E305,Control (game),negative_affect,post,1.3
+E305,Control (game),positive_affect,pre,3.6
+E305,Control (game),positive_affect,post,3.9
+E306,Control (game),biss,pre,4.666666666666667
+E306,Control (game),biss,post,4.666666666666667
+E306,Control (game),negative_affect,pre,1.8
+E306,Control (game),negative_affect,post,1.8
+E306,Control (game),positive_affect,pre,2.1
+E306,Control (game),positive_affect,post,2.6
+E307,Control (game),biss,pre,4.833333333333333
+E307,Control (game),biss,post,5.0
+E307,Control (game),negative_affect,pre,1.6
+E307,Control (game),negative_affect,post,2.4
+E307,Control (game),positive_affect,pre,2.1
+E307,Control (game),positive_affect,post,2.7
+E308,Control (game),biss,pre,6.666666666666667
+E308,Control (game),biss,post,7.5
+E308,Control (game),negative_affect,pre,1.0
+E308,Control (game),negative_affect,post,1.1
+E308,Control (game),positive_affect,pre,1.8
+E308,Control (game),positive_affect,post,2.5
