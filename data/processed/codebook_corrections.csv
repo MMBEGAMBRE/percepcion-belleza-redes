@@ -1,0 +1,9 @@
+dataset,variables,original_labels,corrected_labels,evidence
+pritchard,q65_1 … q65_40 (PACS-R),1 Never · 2 Seldom · 3 Sometimes · 4 Often · 5 Always,0 Never · 1 Seldom · 2 Sometimes · 3 Often · 4 Always,PACSR es el promedio de 11 ítems con valores 0-4 (error 0)
+pritchard,q64_1 … q64_24 (OBCS),2 Strongly Disagree … 6 Strongly Agree,1 Strongly Disagree · 2 Disagree · 3 Neutral · 4 Agree · 5 Strongly Agree,BodySurv es el promedio de los ítems 1-8 con valores 1-5 (error 0)
+pritchard,"q15_1_0 … q15_22_0, q15_23 … q15_26 (EAT-26)",1 Always … 6 Never,Puntos ya calculados: 3 Always · 2 Usually · 1 Often · 0 Sometimes/Rarely/Never,Eat_26 es la suma de los 26 ítems con valores 0-3
+engeln,"biss4pre, biss4post",4 Moderately unattractive · 5 Slightly attractive · 6 Neither,1 Extremely attractive · 2 Very · 3 Moderately · 4 Slightly attractive · 5 Neither · 6 Slightly unattractive · 7 Moderately · 8 Very · 9 Extremely unattractive,El total de los autores trata los códigos como una escala ordenada de 1 a 9
+engeln,"biss5pre, biss5post",3 About the same · 4 Somewhat worse,1 A great deal worse · 2 Much worse · 3 Somewhat worse · 4 Just slightly worse · 5 About the same · 6 Just slightly better · 7 Somewhat better · 8 Much better · 9 A great deal better,El total de los autores trata los códigos como una escala ordenada de 1 a 9
+engeln,"bisstotalpre, bisstotalpost","Promedio con ítems 2, 4 y 6 invertidos como 9 − x (rango 0,5-8,5)","biss_pre, biss_post: ítems invertidos como 10 − x (rango 1-9)","lstsq: coeficientes ±1/6 e intercepto 4,5; biss = total de los autores + 0,5"
+engeln,appearancethoughts,Solo 1 y 7 etiquetados,1 No thought … 7 A lot of thought; 2-6 con su número,Escala anclada en los extremos; 173 respuestas usan los puntos 2 a 6
+pritchard,q23_1 … q23_7,1 Always … 6 Never,Sin corregir: no se usan en el análisis,"Datos 0-3; su suma no reproduce ningún puntaje del archivo, así que no se puede verificar"

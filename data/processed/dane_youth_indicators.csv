@@ -1,0 +1,7 @@
+group,n_sample,population,uses_social_media_pct,n_social_media_users,entertainment_influencers_pct,create_content_pct
+Total 18-25,17048.0,6391962.0,89.1,14369.0,84.5,32.2
+Hombre,7947.0,3097017.0,88.8,6660.0,84.2,29.6
+Mujer,9101.0,3294944.0,89.4,7709.0,84.8,34.6
+Cabecera,11222.0,4845554.0,91.7,10071.0,85.4,34.3
+Centro poblado,1849.0,530413.0,84.5,1476.0,84.4,24.7
+Rural disperso,3977.0,1015994.0,79.0,2822.0,79.9,25.1
