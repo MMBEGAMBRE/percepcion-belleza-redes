@@ -1,0 +1,11 @@
+dataset,step,rows,columns,nulls,empty_text,duplicated_rows,float64_columns,text_columns,memory_mb
+pritchard,0. original,404,246,3130,6041,0,221,25,1.15
+pritchard,"1. id propio, sin redundantes, nombres",404,246,3123,6041,0,219,26,1.15
+pritchard,2. textos vacíos a nulo,404,246,9164,0,0,219,26,1.15
+pritchard,3. códigos a Int8,404,246,9164,0,0,20,26,0.69
+engeln,0. original,308,70,982,0,0,70,0,0.16
+engeln,"1. id propio, nombres, códigos a Int8",308,71,982,0,0,13,1,0.07
+engeln,2. puntaje BISS corregido y marca de tarea,308,74,990,0,0,15,1,0.07
+dane,0. original (15 columnas),148700,15,302475,0,0,0,15,40.88
+dane,"1. nombres, territorio, factor y edad",148700,15,302475,0,0,1,13,38.28
+dane,2. códigos a categorías,148700,15,302475,0,0,1,5,29.39

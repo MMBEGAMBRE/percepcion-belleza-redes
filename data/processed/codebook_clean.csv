@@ -1,0 +1,1309 @@
+dataset,variable,code,label
+engeln,appearancethoughts,1,1. No thought about my appearance
+engeln,appearancethoughts,2,2
+engeln,appearancethoughts,3,3
+engeln,appearancethoughts,4,4
+engeln,appearancethoughts,5,5
+engeln,appearancethoughts,6,6
+engeln,appearancethoughts,7,7. A lot of thought about my appearance
+engeln,biss1post,1,Extremely dissatisfied with my physical appearance
+engeln,biss1post,2,Mostly dissatisfied with my physical appearance
+engeln,biss1post,3,Moderately dissatisfied with my physical appearance
+engeln,biss1post,4,Slightly dissatisfied with my physical appearance
+engeln,biss1post,5,Neither dissatisfied nor satisfied with my physical appearance
+engeln,biss1post,6,Slightly satisfied with my physical appearance
+engeln,biss1post,7,Moderately satisfied with my physical appearance
+engeln,biss1post,8,Mostly satisfied with my physical appearance
+engeln,biss1post,9,Extremely satisfied with my physical appearance
+engeln,biss1pre,1,Extremely dissatisfied with my physical appearance
+engeln,biss1pre,2,Mostly dissatisfied with my physical appearance
+engeln,biss1pre,3,Moderately dissatisfied with my physical appearance
+engeln,biss1pre,4,Slightly dissatisfied with my physical appearance
+engeln,biss1pre,5,Neither dissatisfied nor satisfied with my physical appearance
+engeln,biss1pre,6,Slightly satisfied with my physical appearance
+engeln,biss1pre,7,Moderately satisfied with my physical appearance
+engeln,biss1pre,8,Mostly satisfied with my physical appearance
+engeln,biss1pre,9,Extremely satisfied with my physical appearance
+engeln,biss2post,1,Extremely satisfied with my body size and shape
+engeln,biss2post,2,Mostly satisfied with my body size and shape
+engeln,biss2post,3,Moderately satisfied with my body size and shape
+engeln,biss2post,4,Slightly satisfied with my body size and shape
+engeln,biss2post,5,Neither dissatisfied nor satisfied with my body size and shape
+engeln,biss2post,6,Slightly dissatisfied with my body size and shape
+engeln,biss2post,7,Moderately dissatisfied with my body size and shape
+engeln,biss2post,8,Mostly dissatisfied with my body size and shape
+engeln,biss2post,9,Extremely dissatisfied with my body size and shape
+engeln,biss2pre,1,Extremely satisfied with my body size and shape
+engeln,biss2pre,2,Mostly satisfied with my body size and shape
+engeln,biss2pre,3,Moderately satisfied with my body size and shape
+engeln,biss2pre,4,Slightly satisfied with my body size and shape
+engeln,biss2pre,5,Neither dissatisfied nor satisfied with my body size and shape
+engeln,biss2pre,6,Slightly dissatisfied with my body size and shape
+engeln,biss2pre,7,Moderately dissatisfied with my body size and shape
+engeln,biss2pre,8,Mostly dissatisfied with my body size and shape
+engeln,biss2pre,9,Extremely dissatisfied with my body size and shape
+engeln,biss3post,1,Extremely dissatisfied with my weight
+engeln,biss3post,2,Mostly dissatisfied with my weight
+engeln,biss3post,3,Moderately dissatisfied with my weight
+engeln,biss3post,4,Slightly dissatisfied with my weight
+engeln,biss3post,5,Neither dissatisfied nor satisfied with my weight
+engeln,biss3post,6,Slightly satisfied with my weight
+engeln,biss3post,7,Moderately satisfied with my weight
+engeln,biss3post,8,Mostly satisfied with my weight
+engeln,biss3post,9,Extremely satisfied with my weight
+engeln,biss3pre,1,Extremely dissatisfied with my weight
+engeln,biss3pre,2,Mostly dissatisfied with my weight
+engeln,biss3pre,3,Moderately dissatisfied with my weight
+engeln,biss3pre,4,Slightly dissatisfied with my weight
+engeln,biss3pre,5,Neither dissatisfied nor satisfied with my weight
+engeln,biss3pre,6,Slightly satisfied with my weight
+engeln,biss3pre,7,Moderately satisfied with my weight
+engeln,biss3pre,8,Mostly satisfied with my weight
+engeln,biss3pre,9,Extremely satisfied with my weight
+engeln,biss4post,1,Extremely physically attractive
+engeln,biss4post,2,Very physically attractive
+engeln,biss4post,3,Moderately physically attractive
+engeln,biss4post,4,Slightly physically attractive
+engeln,biss4post,5,Neither attractive nor unattractive
+engeln,biss4post,6,Slightly physically unattractive
+engeln,biss4post,7,Moderately physically unattractive
+engeln,biss4post,8,Very physically unattractive
+engeln,biss4post,9,Extremely physically unattractive
+engeln,biss4pre,1,Extremely physically attractive
+engeln,biss4pre,2,Very physically attractive
+engeln,biss4pre,3,Moderately physically attractive
+engeln,biss4pre,4,Slightly physically attractive
+engeln,biss4pre,5,Neither attractive nor unattractive
+engeln,biss4pre,6,Slightly physically unattractive
+engeln,biss4pre,7,Moderately physically unattractive
+engeln,biss4pre,8,Very physically unattractive
+engeln,biss4pre,9,Extremely physically unattractive
+engeln,biss5post,1,A great deal worse about my looks than I usually feel
+engeln,biss5post,2,Much worse about my looks than I usually feel
+engeln,biss5post,3,Somewhat worse about my looks than I usually feel
+engeln,biss5post,4,Just slightly worse about my looks than I usually feel
+engeln,biss5post,5,About the same about my looks as usual
+engeln,biss5post,6,Just slightly better about my looks than I usually feel
+engeln,biss5post,7,Somewhat better about my looks than I usually feel
+engeln,biss5post,8,Much better about my looks than I usually feel
+engeln,biss5post,9,A great deal better about my looks than I usually feel
+engeln,biss5pre,1,A great deal worse about my looks than I usually feel
+engeln,biss5pre,2,Much worse about my looks than I usually feel
+engeln,biss5pre,3,Somewhat worse about my looks than I usually feel
+engeln,biss5pre,4,Just slightly worse about my looks than I usually feel
+engeln,biss5pre,5,About the same about my looks as usual
+engeln,biss5pre,6,Just slightly better about my looks than I usually feel
+engeln,biss5pre,7,Somewhat better about my looks than I usually feel
+engeln,biss5pre,8,Much better about my looks than I usually feel
+engeln,biss5pre,9,A great deal better about my looks than I usually feel
+engeln,biss6post,1,A great deal better than the average person looks
+engeln,biss6post,2,Much better than the average person looks
+engeln,biss6post,3,Somewhat better than the average person looks
+engeln,biss6post,4,Just slightly better than the average person looks
+engeln,biss6post,5,About the same as the average person looks
+engeln,biss6post,6,Just slightly worse than the average person looks
+engeln,biss6post,7,Somewhat worse than the average person looks
+engeln,biss6post,8,Much worse than the average person looks
+engeln,biss6post,9,A great deal worse than the average person looks
+engeln,biss6pre,1,A great deal better than the average person looks
+engeln,biss6pre,2,Much better than the average person looks
+engeln,biss6pre,3,Somewhat better than the average person looks
+engeln,biss6pre,4,Just slightly better than the average person looks
+engeln,biss6pre,5,About the same as the average person looks
+engeln,biss6pre,6,Just slightly worse than the average person looks
+engeln,biss6pre,7,Somewhat worse than the average person looks
+engeln,biss6pre,8,Much worse than the average person looks
+engeln,biss6pre,9,A great deal worse than the average person looks
+engeln,condition,1,Browsed Facebook
+engeln,condition,2,Browsed Instagram
+engeln,condition,3,Played Bejeweled
+engeln,na1,1,very slightly or not at all
+engeln,na1,2,a little
+engeln,na1,3,moderately
+engeln,na1,4,quite a bit
+engeln,na1,5,extremely
+engeln,na10,1,very slightly or not at all
+engeln,na10,2,a little
+engeln,na10,3,moderately
+engeln,na10,4,quite a bit
+engeln,na10,5,extremely
+engeln,na10post,1,very slightly or not at all
+engeln,na10post,2,a little
+engeln,na10post,3,moderately
+engeln,na10post,4,quite a bit
+engeln,na10post,5,extremely
+engeln,na1post,1,very slightly or not at all
+engeln,na1post,2,a little
+engeln,na1post,3,moderately
+engeln,na1post,4,quite a bit
+engeln,na1post,5,extremely
+engeln,na2,1,very slightly or not at all
+engeln,na2,2,a little
+engeln,na2,3,moderately
+engeln,na2,4,quite a bit
+engeln,na2,5,extremely
+engeln,na2post,1,very slightly or not at all
+engeln,na2post,2,a little
+engeln,na2post,3,moderately
+engeln,na2post,4,quite a bit
+engeln,na2post,5,extremely
+engeln,na3,1,very slightly or not at all
+engeln,na3,2,a little
+engeln,na3,3,moderately
+engeln,na3,4,quite a bit
+engeln,na3,5,extremely
+engeln,na3post,1,very slightly or not at all
+engeln,na3post,2,a little
+engeln,na3post,3,moderately
+engeln,na3post,4,quite a bit
+engeln,na3post,5,extremely
+engeln,na4,1,very slightly or not at all
+engeln,na4,2,a little
+engeln,na4,3,moderately
+engeln,na4,4,quite a bit
+engeln,na4,5,extremely
+engeln,na4post,1,very slightly or not at all
+engeln,na4post,2,a little
+engeln,na4post,3,moderately
+engeln,na4post,4,quite a bit
+engeln,na4post,5,extremely
+engeln,na5,1,very slightly or not at all
+engeln,na5,2,a little
+engeln,na5,3,moderately
+engeln,na5,4,quite a bit
+engeln,na5,5,extremely
+engeln,na5post,1,very slightly or not at all
+engeln,na5post,2,a little
+engeln,na5post,3,moderately
+engeln,na5post,4,quite a bit
+engeln,na5post,5,extremely
+engeln,na6,1,very slightly or not at all
+engeln,na6,2,a little
+engeln,na6,3,moderately
+engeln,na6,4,quite a bit
+engeln,na6,5,extremely
+engeln,na6post,1,very slightly or not at all
+engeln,na6post,2,a little
+engeln,na6post,3,moderately
+engeln,na6post,4,quite a bit
+engeln,na6post,5,extremely
+engeln,na7,1,very slightly or not at all
+engeln,na7,2,a little
+engeln,na7,3,moderately
+engeln,na7,4,quite a bit
+engeln,na7,5,extremely
+engeln,na7post,1,very slightly or not at all
+engeln,na7post,2,a little
+engeln,na7post,3,moderately
+engeln,na7post,4,quite a bit
+engeln,na7post,5,extremely
+engeln,na8,1,very slightly or not at all
+engeln,na8,2,a little
+engeln,na8,3,moderately
+engeln,na8,4,quite a bit
+engeln,na8,5,extremely
+engeln,na8post,1,very slightly or not at all
+engeln,na8post,2,a little
+engeln,na8post,3,moderately
+engeln,na8post,4,quite a bit
+engeln,na8post,5,extremely
+engeln,na9,1,very slightly or not at all
+engeln,na9,2,a little
+engeln,na9,3,moderately
+engeln,na9,4,quite a bit
+engeln,na9,5,extremely
+engeln,na9post,1,very slightly or not at all
+engeln,na9post,2,a little
+engeln,na9post,3,moderately
+engeln,na9post,4,quite a bit
+engeln,na9post,5,extremely
+engeln,overallappcompduringtask,1,1. No comparison
+engeln,overallappcompduringtask,2,2.
+engeln,overallappcompduringtask,3,3.
+engeln,overallappcompduringtask,4,4.
+engeln,overallappcompduringtask,5,5.
+engeln,overallappcompduringtask,6,6.
+engeln,overallappcompduringtask,7,7. A lot of comparison
+engeln,pa1,1,very slightly or not at all
+engeln,pa1,2,a little
+engeln,pa1,3,moderately
+engeln,pa1,4,quite a bit
+engeln,pa1,5,extremely
+engeln,pa10,1,very slightly or not at all
+engeln,pa10,2,a little
+engeln,pa10,3,moderately
+engeln,pa10,4,quite a bit
+engeln,pa10,5,extremely
+engeln,pa10post,1,very slightly or not at all
+engeln,pa10post,2,a little
+engeln,pa10post,3,moderately
+engeln,pa10post,4,quite a bit
+engeln,pa10post,5,extremely
+engeln,pa1post,1,very slightly or not at all
+engeln,pa1post,2,a little
+engeln,pa1post,3,moderately
+engeln,pa1post,4,quite a bit
+engeln,pa1post,5,extremely
+engeln,pa2,1,very slightly or not at all
+engeln,pa2,2,a little
+engeln,pa2,3,moderately
+engeln,pa2,4,quite a bit
+engeln,pa2,5,extremely
+engeln,pa2post,1,very slightly or not at all
+engeln,pa2post,2,a little
+engeln,pa2post,3,moderately
+engeln,pa2post,4,quite a bit
+engeln,pa2post,5,extremely
+engeln,pa3,1,very slightly or not at all
+engeln,pa3,2,a little
+engeln,pa3,3,moderately
+engeln,pa3,4,quite a bit
+engeln,pa3,5,extremely
+engeln,pa3post,1,very slightly or not at all
+engeln,pa3post,2,a little
+engeln,pa3post,3,moderately
+engeln,pa3post,4,quite a bit
+engeln,pa3post,5,extremely
+engeln,pa4,1,very slightly or not at all
+engeln,pa4,2,a little
+engeln,pa4,3,moderately
+engeln,pa4,4,quite a bit
+engeln,pa4,5,extremely
+engeln,pa4post,1,very slightly or not at all
+engeln,pa4post,2,a little
+engeln,pa4post,3,moderately
+engeln,pa4post,4,quite a bit
+engeln,pa4post,5,extremely
+engeln,pa5,1,very slightly or not at all
+engeln,pa5,2,a little
+engeln,pa5,3,moderately
+engeln,pa5,4,quite a bit
+engeln,pa5,5,extremely
+engeln,pa5post,1,very slightly or not at all
+engeln,pa5post,2,a little
+engeln,pa5post,3,moderately
+engeln,pa5post,4,quite a bit
+engeln,pa5post,5,extremely
+engeln,pa6,1,very slightly or not at all
+engeln,pa6,2,a little
+engeln,pa6,3,moderately
+engeln,pa6,4,quite a bit
+engeln,pa6,5,extremely
+engeln,pa6post,1,very slightly or not at all
+engeln,pa6post,2,a little
+engeln,pa6post,3,moderately
+engeln,pa6post,4,quite a bit
+engeln,pa6post,5,extremely
+engeln,pa7,1,very slightly or not at all
+engeln,pa7,2,a little
+engeln,pa7,3,moderately
+engeln,pa7,4,quite a bit
+engeln,pa7,5,extremely
+engeln,pa7post,1,very slightly or not at all
+engeln,pa7post,2,a little
+engeln,pa7post,3,moderately
+engeln,pa7post,4,quite a bit
+engeln,pa7post,5,extremely
+engeln,pa8,1,very slightly or not at all
+engeln,pa8,2,a little
+engeln,pa8,3,moderately
+engeln,pa8,4,quite a bit
+engeln,pa8,5,extremely
+engeln,pa8post,1,very slightly or not at all
+engeln,pa8post,2,a little
+engeln,pa8post,3,moderately
+engeln,pa8post,4,quite a bit
+engeln,pa8post,5,extremely
+engeln,pa9,1,very slightly or not at all
+engeln,pa9,2,a little
+engeln,pa9,3,moderately
+engeln,pa9,4,quite a bit
+engeln,pa9,5,extremely
+engeln,pa9post,1,very slightly or not at all
+engeln,pa9post,2,a little
+engeln,pa9post,3,moderately
+engeln,pa9post,4,quite a bit
+engeln,pa9post,5,extremely
+engeln,specbodypartcompduringtask,1,1. No comparison
+engeln,specbodypartcompduringtask,2,2.
+engeln,specbodypartcompduringtask,3,3.
+engeln,specbodypartcompduringtask,4,4.
+engeln,specbodypartcompduringtask,5,5.
+engeln,specbodypartcompduringtask,6,6.
+engeln,specbodypartcompduringtask,7,7. A lot of comparison
+pritchard,gender,1,Male
+pritchard,gender,2,Female
+pritchard,gender,3,Transgender
+pritchard,gender,4,Other
+pritchard,q13_1,1,Always
+pritchard,q13_1,2,Very Often
+pritchard,q13_1,3,Often
+pritchard,q13_1,4,Sometimes
+pritchard,q13_1,5,Rarely
+pritchard,q13_1,6,Never
+pritchard,q13_10,1,Always
+pritchard,q13_10,2,Very Often
+pritchard,q13_10,3,Often
+pritchard,q13_10,4,Sometimes
+pritchard,q13_10,5,Rarely
+pritchard,q13_10,6,Never
+pritchard,q13_11,1,Always
+pritchard,q13_11,2,Very Often
+pritchard,q13_11,3,Often
+pritchard,q13_11,4,Sometimes
+pritchard,q13_11,5,Rarely
+pritchard,q13_11,6,Never
+pritchard,q13_12,1,Always
+pritchard,q13_12,2,Very Often
+pritchard,q13_12,3,Often
+pritchard,q13_12,4,Sometimes
+pritchard,q13_12,5,Rarely
+pritchard,q13_12,6,Never
+pritchard,q13_13,1,Always
+pritchard,q13_13,2,Very Often
+pritchard,q13_13,3,Often
+pritchard,q13_13,4,Sometimes
+pritchard,q13_13,5,Rarely
+pritchard,q13_13,6,Never
+pritchard,q13_14,1,Always
+pritchard,q13_14,2,Very Often
+pritchard,q13_14,3,Often
+pritchard,q13_14,4,Sometimes
+pritchard,q13_14,5,Rarely
+pritchard,q13_14,6,Never
+pritchard,q13_15,1,Always
+pritchard,q13_15,2,Very Often
+pritchard,q13_15,3,Often
+pritchard,q13_15,4,Sometimes
+pritchard,q13_15,5,Rarely
+pritchard,q13_15,6,Never
+pritchard,q13_2,1,Always
+pritchard,q13_2,2,Very Often
+pritchard,q13_2,3,Often
+pritchard,q13_2,4,Sometimes
+pritchard,q13_2,5,Rarely
+pritchard,q13_2,6,Never
+pritchard,q13_3,1,Always
+pritchard,q13_3,2,Very Often
+pritchard,q13_3,3,Often
+pritchard,q13_3,4,Sometimes
+pritchard,q13_3,5,Rarely
+pritchard,q13_3,6,Never
+pritchard,q13_4,1,Always
+pritchard,q13_4,2,Very Often
+pritchard,q13_4,3,Often
+pritchard,q13_4,4,Sometimes
+pritchard,q13_4,5,Rarely
+pritchard,q13_4,6,Never
+pritchard,q13_5,1,Always
+pritchard,q13_5,2,Very Often
+pritchard,q13_5,3,Often
+pritchard,q13_5,4,Sometimes
+pritchard,q13_5,5,Rarely
+pritchard,q13_5,6,Never
+pritchard,q13_6,1,Always
+pritchard,q13_6,2,Very Often
+pritchard,q13_6,3,Often
+pritchard,q13_6,4,Sometimes
+pritchard,q13_6,5,Rarely
+pritchard,q13_6,6,Never
+pritchard,q13_7,1,Always
+pritchard,q13_7,2,Very Often
+pritchard,q13_7,3,Often
+pritchard,q13_7,4,Sometimes
+pritchard,q13_7,5,Rarely
+pritchard,q13_7,6,Never
+pritchard,q13_8,1,Always
+pritchard,q13_8,2,Very Often
+pritchard,q13_8,3,Often
+pritchard,q13_8,4,Sometimes
+pritchard,q13_8,5,Rarely
+pritchard,q13_8,6,Never
+pritchard,q13_9,1,Always
+pritchard,q13_9,2,Very Often
+pritchard,q13_9,3,Often
+pritchard,q13_9,4,Sometimes
+pritchard,q13_9,5,Rarely
+pritchard,q13_9,6,Never
+pritchard,q15_1,1,Definitely Disagree
+pritchard,q15_1,2,Mostly Disagree
+pritchard,q15_1,3,Neither Agree Nor Disagree
+pritchard,q15_1,4,Mostly Agree
+pritchard,q15_1,5,Definitely Agree
+pritchard,q15_10,1,Definitely Disagree
+pritchard,q15_10,2,Mostly Disagree
+pritchard,q15_10,3,Neither Agree Nor Disagree
+pritchard,q15_10,4,Mostly Agree
+pritchard,q15_10,5,Definitely Agree
+pritchard,q15_10_0,0,"Sometimes, Rarely or Never"
+pritchard,q15_10_0,1,Often
+pritchard,q15_10_0,2,Usually
+pritchard,q15_10_0,3,Always
+pritchard,q15_11,1,Definitely Disagree
+pritchard,q15_11,2,Mostly Disagree
+pritchard,q15_11,3,Neither Agree Nor Disagree
+pritchard,q15_11,4,Mostly Agree
+pritchard,q15_11,5,Definitely Agree
+pritchard,q15_11_0,0,"Sometimes, Rarely or Never"
+pritchard,q15_11_0,1,Often
+pritchard,q15_11_0,2,Usually
+pritchard,q15_11_0,3,Always
+pritchard,q15_12,1,Definitely Disagree
+pritchard,q15_12,2,Mostly Disagree
+pritchard,q15_12,3,Neither Agree Nor Disagree
+pritchard,q15_12,4,Mostly Agree
+pritchard,q15_12,5,Definitely Agree
+pritchard,q15_12_0,0,"Sometimes, Rarely or Never"
+pritchard,q15_12_0,1,Often
+pritchard,q15_12_0,2,Usually
+pritchard,q15_12_0,3,Always
+pritchard,q15_13,1,Definitely Disagree
+pritchard,q15_13,2,Mostly Disagree
+pritchard,q15_13,3,Neither Agree Nor Disagree
+pritchard,q15_13,4,Mostly Agree
+pritchard,q15_13,5,Definitely Agree
+pritchard,q15_13_0,0,"Sometimes, Rarely or Never"
+pritchard,q15_13_0,1,Often
+pritchard,q15_13_0,2,Usually
+pritchard,q15_13_0,3,Always
+pritchard,q15_14,1,Definitely Disagree
+pritchard,q15_14,2,Mostly Disagree
+pritchard,q15_14,3,Neither Agree Nor Disagree
+pritchard,q15_14,4,Mostly Agree
+pritchard,q15_14,5,Definitely Agree
+pritchard,q15_14_0,0,"Sometimes, Rarely or Never"
+pritchard,q15_14_0,1,Often
+pritchard,q15_14_0,2,Usually
+pritchard,q15_14_0,3,Always
+pritchard,q15_15,1,Definitely Disagree
+pritchard,q15_15,2,Mostly Disagree
+pritchard,q15_15,3,Neither Agree Nor Disagree
+pritchard,q15_15,4,Mostly Agree
+pritchard,q15_15,5,Definitely Agree
+pritchard,q15_15_0,0,"Sometimes, Rarely or Never"
+pritchard,q15_15_0,1,Often
+pritchard,q15_15_0,2,Usually
+pritchard,q15_15_0,3,Always
+pritchard,q15_16,1,Definitely Disagree
+pritchard,q15_16,2,Mostly Disagree
+pritchard,q15_16,3,Neither Agree Nor Disagree
+pritchard,q15_16,4,Mostly Agree
+pritchard,q15_16,5,Definitely Agree
+pritchard,q15_16_0,0,"Sometimes, Rarely or Never"
+pritchard,q15_16_0,1,Often
+pritchard,q15_16_0,2,Usually
+pritchard,q15_16_0,3,Always
+pritchard,q15_17,1,Definitely Disagree
+pritchard,q15_17,2,Mostly Disagree
+pritchard,q15_17,3,Neither Agree Nor Disagree
+pritchard,q15_17,4,Mostly Agree
+pritchard,q15_17,5,Definitely Agree
+pritchard,q15_17_0,0,"Sometimes, Rarely or Never"
+pritchard,q15_17_0,1,Often
+pritchard,q15_17_0,2,Usually
+pritchard,q15_17_0,3,Always
+pritchard,q15_18,1,Definitely Disagree
+pritchard,q15_18,2,Mostly Disagree
+pritchard,q15_18,3,Neither Agree Nor Disagree
+pritchard,q15_18,4,Mostly Agree
+pritchard,q15_18,5,Definitely Agree
+pritchard,q15_18_0,0,"Sometimes, Rarely or Never"
+pritchard,q15_18_0,1,Often
+pritchard,q15_18_0,2,Usually
+pritchard,q15_18_0,3,Always
+pritchard,q15_19,1,Definitely Disagree
+pritchard,q15_19,2,Mostly Disagree
+pritchard,q15_19,3,Neither Agree Nor Disagree
+pritchard,q15_19,4,Mostly Agree
+pritchard,q15_19,5,Definitely Agree
+pritchard,q15_19_0,0,"Sometimes, Rarely or Never"
+pritchard,q15_19_0,1,Often
+pritchard,q15_19_0,2,Usually
+pritchard,q15_19_0,3,Always
+pritchard,q15_1_0,0,"Sometimes, Rarely or Never"
+pritchard,q15_1_0,1,Often
+pritchard,q15_1_0,2,Usually
+pritchard,q15_1_0,3,Always
+pritchard,q15_2,1,Definitely Disagree
+pritchard,q15_2,2,Mostly Disagree
+pritchard,q15_2,3,Neither Agree Nor Disagree
+pritchard,q15_2,4,Mostly Agree
+pritchard,q15_2,5,Definitely Agree
+pritchard,q15_20,1,Definitely Disagree
+pritchard,q15_20,2,Mostly Disagree
+pritchard,q15_20,3,Neither Agree Nor Disagree
+pritchard,q15_20,4,Mostly Agree
+pritchard,q15_20,5,Definitely Agree
+pritchard,q15_20_0,0,"Sometimes, Rarely or Never"
+pritchard,q15_20_0,1,Often
+pritchard,q15_20_0,2,Usually
+pritchard,q15_20_0,3,Always
+pritchard,q15_21,1,Definitely Disagree
+pritchard,q15_21,2,Mostly Disagree
+pritchard,q15_21,3,Neither Agree Nor Disagree
+pritchard,q15_21,4,Mostly Agree
+pritchard,q15_21,5,Definitely Agree
+pritchard,q15_21_0,0,"Sometimes, Rarely or Never"
+pritchard,q15_21_0,1,Often
+pritchard,q15_21_0,2,Usually
+pritchard,q15_21_0,3,Always
+pritchard,q15_22,1,Definitely Disagree
+pritchard,q15_22,2,Mostly Disagree
+pritchard,q15_22,3,Neither Agree Nor Disagree
+pritchard,q15_22,4,Mostly Agree
+pritchard,q15_22,5,Definitely Agree
+pritchard,q15_22_0,0,"Sometimes, Rarely or Never"
+pritchard,q15_22_0,1,Often
+pritchard,q15_22_0,2,Usually
+pritchard,q15_22_0,3,Always
+pritchard,q15_23,0,"Sometimes, Rarely or Never"
+pritchard,q15_23,1,Often
+pritchard,q15_23,2,Usually
+pritchard,q15_23,3,Always
+pritchard,q15_24,0,"Sometimes, Rarely or Never"
+pritchard,q15_24,1,Often
+pritchard,q15_24,2,Usually
+pritchard,q15_24,3,Always
+pritchard,q15_25,0,"Sometimes, Rarely or Never"
+pritchard,q15_25,1,Often
+pritchard,q15_25,2,Usually
+pritchard,q15_25,3,Always
+pritchard,q15_26,0,"Sometimes, Rarely or Never"
+pritchard,q15_26,1,Often
+pritchard,q15_26,2,Usually
+pritchard,q15_26,3,Always
+pritchard,q15_2_0,0,"Sometimes, Rarely or Never"
+pritchard,q15_2_0,1,Often
+pritchard,q15_2_0,2,Usually
+pritchard,q15_2_0,3,Always
+pritchard,q15_3,1,Definitely Disagree
+pritchard,q15_3,2,Mostly Disagree
+pritchard,q15_3,3,Neither Agree Nor Disagree
+pritchard,q15_3,4,Mostly Agree
+pritchard,q15_3,5,Definitely Agree
+pritchard,q15_3_0,0,"Sometimes, Rarely or Never"
+pritchard,q15_3_0,1,Often
+pritchard,q15_3_0,2,Usually
+pritchard,q15_3_0,3,Always
+pritchard,q15_4,1,Definitely Disagree
+pritchard,q15_4,2,Mostly Disagree
+pritchard,q15_4,3,Neither Agree Nor Disagree
+pritchard,q15_4,4,Mostly Agree
+pritchard,q15_4,5,Definitely Agree
+pritchard,q15_4_0,0,"Sometimes, Rarely or Never"
+pritchard,q15_4_0,1,Often
+pritchard,q15_4_0,2,Usually
+pritchard,q15_4_0,3,Always
+pritchard,q15_5,1,Definitely Disagree
+pritchard,q15_5,2,Mostly Disagree
+pritchard,q15_5,3,Neither Agree Nor Disagree
+pritchard,q15_5,4,Mostly Agree
+pritchard,q15_5,5,Definitely Agree
+pritchard,q15_5_0,0,"Sometimes, Rarely or Never"
+pritchard,q15_5_0,1,Often
+pritchard,q15_5_0,2,Usually
+pritchard,q15_5_0,3,Always
+pritchard,q15_6,1,Definitely Disagree
+pritchard,q15_6,2,Mostly Disagree
+pritchard,q15_6,3,Neither Agree Nor Disagree
+pritchard,q15_6,4,Mostly Agree
+pritchard,q15_6,5,Definitely Agree
+pritchard,q15_6_0,0,"Sometimes, Rarely or Never"
+pritchard,q15_6_0,1,Often
+pritchard,q15_6_0,2,Usually
+pritchard,q15_6_0,3,Always
+pritchard,q15_7,1,Definitely Disagree
+pritchard,q15_7,2,Mostly Disagree
+pritchard,q15_7,3,Neither Agree Nor Disagree
+pritchard,q15_7,4,Mostly Agree
+pritchard,q15_7,5,Definitely Agree
+pritchard,q15_7_0,0,"Sometimes, Rarely or Never"
+pritchard,q15_7_0,1,Often
+pritchard,q15_7_0,2,Usually
+pritchard,q15_7_0,3,Always
+pritchard,q15_8,1,Definitely Disagree
+pritchard,q15_8,2,Mostly Disagree
+pritchard,q15_8,3,Neither Agree Nor Disagree
+pritchard,q15_8,4,Mostly Agree
+pritchard,q15_8,5,Definitely Agree
+pritchard,q15_8_0,0,"Sometimes, Rarely or Never"
+pritchard,q15_8_0,1,Often
+pritchard,q15_8_0,2,Usually
+pritchard,q15_8_0,3,Always
+pritchard,q15_9,1,Definitely Disagree
+pritchard,q15_9,2,Mostly Disagree
+pritchard,q15_9,3,Neither Agree Nor Disagree
+pritchard,q15_9,4,Mostly Agree
+pritchard,q15_9,5,Definitely Agree
+pritchard,q15_9_0,0,"Sometimes, Rarely or Never"
+pritchard,q15_9_0,1,Often
+pritchard,q15_9_0,2,Usually
+pritchard,q15_9_0,3,Always
+pritchard,q16,1,Yes
+pritchard,q16,2,No
+pritchard,q17,1,0-15 min
+pritchard,q17,2,15-30 min
+pritchard,q17,3,1-2 hr
+pritchard,q17,4,2-3 hr
+pritchard,q17,5,3-4 hr
+pritchard,q17,6,4-5 hr
+pritchard,q17,7,5-6 hr
+pritchard,q17,8,6-7 hr
+pritchard,q17,9,7-8 hr
+pritchard,q17,10,8-9 hr
+pritchard,q17,11,9-10 hr
+pritchard,q17,12,10 or more hours
+pritchard,q17_1,1,Never
+pritchard,q17_1,2,Once a month or less
+pritchard,q17_1,3,2-3 times a month
+pritchard,q17_1,4,Once a month
+pritchard,q17_1,5,2-6 times a week
+pritchard,q17_1,6,Once a day or more
+pritchard,q17_2,1,Never
+pritchard,q17_2,2,Once a month or less
+pritchard,q17_2,3,2-3 times a month
+pritchard,q17_2,4,Once a month
+pritchard,q17_2,5,2-6 times a week
+pritchard,q17_2,6,Once a day or more
+pritchard,q17_3,1,Never
+pritchard,q17_3,2,Once a month or less
+pritchard,q17_3,3,2-3 times a month
+pritchard,q17_3,4,Once a month
+pritchard,q17_3,5,2-6 times a week
+pritchard,q17_3,6,Once a day or more
+pritchard,q17_4,1,Never
+pritchard,q17_4,2,Once a month or less
+pritchard,q17_4,3,2-3 times a month
+pritchard,q17_4,4,Once a month
+pritchard,q17_4,5,2-6 times a week
+pritchard,q17_4,6,Once a day or more
+pritchard,q18,1,Hardly ever
+pritchard,q18,2,1-2 times
+pritchard,q18,3,3-5 times
+pritchard,q18,4,5-10 times
+pritchard,q18,5,11-15 times
+pritchard,q18,6,15-20 times
+pritchard,q18,7,More times than I can count
+pritchard,q19,1,Yes
+pritchard,q19,2,No
+pritchard,q19_1,1,Yes
+pritchard,q19_1,2,No
+pritchard,q19_2,1,Yes
+pritchard,q19_2,2,No
+pritchard,q21,1,Never
+pritchard,q21,2,Rarely
+pritchard,q21,3,Sometimes
+pritchard,q21,4,Frequently
+pritchard,q21,5,Every day
+pritchard,q23_1,1,Always
+pritchard,q23_1,2,Usually
+pritchard,q23_1,3,Often
+pritchard,q23_1,4,Sometimes
+pritchard,q23_1,5,Rarely
+pritchard,q23_1,6,Never
+pritchard,q23_2,1,Always
+pritchard,q23_2,2,Usually
+pritchard,q23_2,3,Often
+pritchard,q23_2,4,Sometimes
+pritchard,q23_2,5,Rarely
+pritchard,q23_2,6,Never
+pritchard,q23_3,1,Always
+pritchard,q23_3,2,Usually
+pritchard,q23_3,3,Often
+pritchard,q23_3,4,Sometimes
+pritchard,q23_3,5,Rarely
+pritchard,q23_3,6,Never
+pritchard,q23_4,1,Always
+pritchard,q23_4,2,Usually
+pritchard,q23_4,3,Often
+pritchard,q23_4,4,Sometimes
+pritchard,q23_4,5,Rarely
+pritchard,q23_4,6,Never
+pritchard,q23_5,1,Always
+pritchard,q23_5,2,Usually
+pritchard,q23_5,3,Often
+pritchard,q23_5,4,Sometimes
+pritchard,q23_5,5,Rarely
+pritchard,q23_5,6,Never
+pritchard,q23_6,1,Always
+pritchard,q23_6,2,Usually
+pritchard,q23_6,3,Often
+pritchard,q23_6,4,Sometimes
+pritchard,q23_6,5,Rarely
+pritchard,q23_6,6,Never
+pritchard,q23_7,1,Always
+pritchard,q23_7,2,Usually
+pritchard,q23_7,3,Often
+pritchard,q23_7,4,Sometimes
+pritchard,q23_7,5,Rarely
+pritchard,q23_7,6,Never
+pritchard,q24,1,Yes
+pritchard,q24,2,No
+pritchard,q24_1,1,Have strong negative feelings
+pritchard,q24_1,2,Have moderate negative feelings
+pritchard,q24_1,3,Have no feeling one way or the other
+pritchard,q24_1,4,Have moderate positive feelings
+pritchard,q24_1,5,Have strong positive feelings
+pritchard,q24_10,1,Have strong negative feelings
+pritchard,q24_10,2,Have moderate negative feelings
+pritchard,q24_10,3,Have no feeling one way or the other
+pritchard,q24_10,4,Have moderate positive feelings
+pritchard,q24_10,5,Have strong positive feelings
+pritchard,q24_11,1,Have strong negative feelings
+pritchard,q24_11,2,Have moderate negative feelings
+pritchard,q24_11,3,Have no feeling one way or the other
+pritchard,q24_11,4,Have moderate positive feelings
+pritchard,q24_11,5,Have strong positive feelings
+pritchard,q24_12,1,Have strong negative feelings
+pritchard,q24_12,2,Have moderate negative feelings
+pritchard,q24_12,3,Have no feeling one way or the other
+pritchard,q24_12,4,Have moderate positive feelings
+pritchard,q24_12,5,Have strong positive feelings
+pritchard,q24_13,1,Have strong negative feelings
+pritchard,q24_13,2,Have moderate negative feelings
+pritchard,q24_13,3,Have no feeling one way or the other
+pritchard,q24_13,4,Have moderate positive feelings
+pritchard,q24_13,5,Have strong positive feelings
+pritchard,q24_14,1,Have strong negative feelings
+pritchard,q24_14,2,Have moderate negative feelings
+pritchard,q24_14,3,Have no feeling one way or the other
+pritchard,q24_14,4,Have moderate positive feelings
+pritchard,q24_14,5,Have strong positive feelings
+pritchard,q24_15,1,Have strong negative feelings
+pritchard,q24_15,2,Have moderate negative feelings
+pritchard,q24_15,3,Have no feeling one way or the other
+pritchard,q24_15,4,Have moderate positive feelings
+pritchard,q24_15,5,Have strong positive feelings
+pritchard,q24_16,1,Have strong negative feelings
+pritchard,q24_16,2,Have moderate negative feelings
+pritchard,q24_16,3,Have no feeling one way or the other
+pritchard,q24_16,4,Have moderate positive feelings
+pritchard,q24_16,5,Have strong positive feelings
+pritchard,q24_17,1,Have strong negative feelings
+pritchard,q24_17,2,Have moderate negative feelings
+pritchard,q24_17,3,Have no feeling one way or the other
+pritchard,q24_17,4,Have moderate positive feelings
+pritchard,q24_17,5,Have strong positive feelings
+pritchard,q24_18,1,Have strong negative feelings
+pritchard,q24_18,2,Have moderate negative feelings
+pritchard,q24_18,3,Have no feeling one way or the other
+pritchard,q24_18,4,Have moderate positive feelings
+pritchard,q24_18,5,Have strong positive feelings
+pritchard,q24_19,1,Have strong negative feelings
+pritchard,q24_19,2,Have moderate negative feelings
+pritchard,q24_19,3,Have no feeling one way or the other
+pritchard,q24_19,4,Have moderate positive feelings
+pritchard,q24_19,5,Have strong positive feelings
+pritchard,q24_2,1,Have strong negative feelings
+pritchard,q24_2,2,Have moderate negative feelings
+pritchard,q24_2,3,Have no feeling one way or the other
+pritchard,q24_2,4,Have moderate positive feelings
+pritchard,q24_2,5,Have strong positive feelings
+pritchard,q24_20,1,Have strong negative feelings
+pritchard,q24_20,2,Have moderate negative feelings
+pritchard,q24_20,3,Have no feeling one way or the other
+pritchard,q24_20,4,Have moderate positive feelings
+pritchard,q24_20,5,Have strong positive feelings
+pritchard,q24_21,1,Have strong negative feelings
+pritchard,q24_21,2,Have moderate negative feelings
+pritchard,q24_21,3,Have no feeling one way or the other
+pritchard,q24_21,4,Have moderate positive feelings
+pritchard,q24_21,5,Have strong positive feelings
+pritchard,q24_22,1,Have strong negative feelings
+pritchard,q24_22,2,Have moderate negative feelings
+pritchard,q24_22,3,Have no feeling one way or the other
+pritchard,q24_22,4,Have moderate positive feelings
+pritchard,q24_22,5,Have strong positive feelings
+pritchard,q24_23,1,Have strong negative feelings
+pritchard,q24_23,2,Have moderate negative feelings
+pritchard,q24_23,3,Have no feeling one way or the other
+pritchard,q24_23,4,Have moderate positive feelings
+pritchard,q24_23,5,Have strong positive feelings
+pritchard,q24_24,1,Have strong negative feelings
+pritchard,q24_24,2,Have moderate negative feelings
+pritchard,q24_24,3,Have no feeling one way or the other
+pritchard,q24_24,4,Have moderate positive feelings
+pritchard,q24_24,5,Have strong positive feelings
+pritchard,q24_25,1,Have strong negative feelings
+pritchard,q24_25,2,Have moderate negative feelings
+pritchard,q24_25,3,Have no feeling one way or the other
+pritchard,q24_25,4,Have moderate positive feelings
+pritchard,q24_25,5,Have strong positive feelings
+pritchard,q24_26,1,Have strong negative feelings
+pritchard,q24_26,2,Have moderate negative feelings
+pritchard,q24_26,3,Have no feeling one way or the other
+pritchard,q24_26,4,Have moderate positive feelings
+pritchard,q24_26,5,Have strong positive feelings
+pritchard,q24_27,1,Have strong negative feelings
+pritchard,q24_27,2,Have moderate negative feelings
+pritchard,q24_27,3,Have no feeling one way or the other
+pritchard,q24_27,4,Have moderate positive feelings
+pritchard,q24_27,5,Have strong positive feelings
+pritchard,q24_28,1,Have strong negative feelings
+pritchard,q24_28,2,Have moderate negative feelings
+pritchard,q24_28,3,Have no feeling one way or the other
+pritchard,q24_28,4,Have moderate positive feelings
+pritchard,q24_28,5,Have strong positive feelings
+pritchard,q24_29,1,Have strong negative feelings
+pritchard,q24_29,2,Have moderate negative feelings
+pritchard,q24_29,3,Have no feeling one way or the other
+pritchard,q24_29,4,Have moderate positive feelings
+pritchard,q24_29,5,Have strong positive feelings
+pritchard,q24_3,1,Have strong negative feelings
+pritchard,q24_3,2,Have moderate negative feelings
+pritchard,q24_3,3,Have no feeling one way or the other
+pritchard,q24_3,4,Have moderate positive feelings
+pritchard,q24_3,5,Have strong positive feelings
+pritchard,q24_30,1,Have strong negative feelings
+pritchard,q24_30,2,Have moderate negative feelings
+pritchard,q24_30,3,Have no feeling one way or the other
+pritchard,q24_30,4,Have moderate positive feelings
+pritchard,q24_30,5,Have strong positive feelings
+pritchard,q24_31,1,Have strong negative feelings
+pritchard,q24_31,2,Have moderate negative feelings
+pritchard,q24_31,3,Have no feeling one way or the other
+pritchard,q24_31,4,Have moderate positive feelings
+pritchard,q24_31,5,Have strong positive feelings
+pritchard,q24_32,1,Have strong negative feelings
+pritchard,q24_32,2,Have moderate negative feelings
+pritchard,q24_32,3,Have no feeling one way or the other
+pritchard,q24_32,4,Have moderate positive feelings
+pritchard,q24_32,5,Have strong positive feelings
+pritchard,q24_33,1,Have strong negative feelings
+pritchard,q24_33,2,Have moderate negative feelings
+pritchard,q24_33,3,Have no feeling one way or the other
+pritchard,q24_33,4,Have moderate positive feelings
+pritchard,q24_33,5,Have strong positive feelings
+pritchard,q24_34,1,Have strong negative feelings
+pritchard,q24_34,2,Have moderate negative feelings
+pritchard,q24_34,3,Have no feeling one way or the other
+pritchard,q24_34,4,Have moderate positive feelings
+pritchard,q24_34,5,Have strong positive feelings
+pritchard,q24_35,1,Have strong negative feelings
+pritchard,q24_35,2,Have moderate negative feelings
+pritchard,q24_35,3,Have no feeling one way or the other
+pritchard,q24_35,4,Have moderate positive feelings
+pritchard,q24_35,5,Have strong positive feelings
+pritchard,q24_4,1,Have strong negative feelings
+pritchard,q24_4,2,Have moderate negative feelings
+pritchard,q24_4,3,Have no feeling one way or the other
+pritchard,q24_4,4,Have moderate positive feelings
+pritchard,q24_4,5,Have strong positive feelings
+pritchard,q24_5,1,Have strong negative feelings
+pritchard,q24_5,2,Have moderate negative feelings
+pritchard,q24_5,3,Have no feeling one way or the other
+pritchard,q24_5,4,Have moderate positive feelings
+pritchard,q24_5,5,Have strong positive feelings
+pritchard,q24_6,1,Have strong negative feelings
+pritchard,q24_6,2,Have moderate negative feelings
+pritchard,q24_6,3,Have no feeling one way or the other
+pritchard,q24_6,4,Have moderate positive feelings
+pritchard,q24_6,5,Have strong positive feelings
+pritchard,q24_7,1,Have strong negative feelings
+pritchard,q24_7,2,Have moderate negative feelings
+pritchard,q24_7,3,Have no feeling one way or the other
+pritchard,q24_7,4,Have moderate positive feelings
+pritchard,q24_7,5,Have strong positive feelings
+pritchard,q24_8,1,Have strong negative feelings
+pritchard,q24_8,2,Have moderate negative feelings
+pritchard,q24_8,3,Have no feeling one way or the other
+pritchard,q24_8,4,Have moderate positive feelings
+pritchard,q24_8,5,Have strong positive feelings
+pritchard,q24_9,1,Have strong negative feelings
+pritchard,q24_9,2,Have moderate negative feelings
+pritchard,q24_9,3,Have no feeling one way or the other
+pritchard,q24_9,4,Have moderate positive feelings
+pritchard,q24_9,5,Have strong positive feelings
+pritchard,q27,1,Yes
+pritchard,q27,2,No
+pritchard,q32,1,Yes
+pritchard,q32,2,No
+pritchard,q33,1,Yes
+pritchard,q33,2,No
+pritchard,q34,1,0-15 min
+pritchard,q34,2,15-30 min
+pritchard,q34,3,1-2 hr
+pritchard,q34,4,2-3 hr
+pritchard,q34,5,3-4 hr
+pritchard,q34,6,4-5 hr
+pritchard,q34,7,5-6 hr
+pritchard,q34,8,6-7 hr
+pritchard,q34,9,7-8 hr
+pritchard,q34,10,8-9 hr
+pritchard,q34,11,9-10 hr
+pritchard,q34,12,10 or more hours
+pritchard,q35,1,Hardly ever
+pritchard,q35,2,1-2 times
+pritchard,q35,3,3-5 times
+pritchard,q35,4,5-10 times
+pritchard,q35,5,11-15 times
+pritchard,q35,6,15-20 times
+pritchard,q35,7,More times than I can count
+pritchard,q38,1,Never
+pritchard,q38,2,Rarely
+pritchard,q38,3,Sometimes
+pritchard,q38,4,Frequently
+pritchard,q38,5,Every day
+pritchard,q41,1,Yes
+pritchard,q41,2,No
+pritchard,q44,1,Yes
+pritchard,q44,2,No
+pritchard,q49,1,Yes
+pritchard,q49,2,No
+pritchard,q50,1,0-15 min
+pritchard,q50,2,15-30 min
+pritchard,q50,3,1-2 hr
+pritchard,q50,4,2-3 hr
+pritchard,q50,5,3-4 hr
+pritchard,q50,6,4-5 hr
+pritchard,q50,7,5-6 hr
+pritchard,q50,8,6-7 hr
+pritchard,q50,9,7-8 hr
+pritchard,q50,10,8-9 hr
+pritchard,q50,11,9-10 hr
+pritchard,q50,12,10 or more hours
+pritchard,q51,1,Hardly ever
+pritchard,q51,2,1-2 times
+pritchard,q51,3,3-5 times
+pritchard,q51,4,5-10 times
+pritchard,q51,5,11-15 times
+pritchard,q51,6,15-20 times
+pritchard,q51,7,More times than I can count
+pritchard,q52,1,Yes
+pritchard,q52,2,No
+pritchard,q54,1,Never
+pritchard,q54,2,Rarely
+pritchard,q54,3,Sometimes
+pritchard,q54,4,Frequently
+pritchard,q54,5,Every day
+pritchard,q57,1,Yes
+pritchard,q57,2,No
+pritchard,q60,1,Yes
+pritchard,q60,2,No
+pritchard,q64_1,1,Strongly Disagree
+pritchard,q64_1,2,Disagree
+pritchard,q64_1,3,Neutral
+pritchard,q64_1,4,Agree
+pritchard,q64_1,5,Strongly Agree
+pritchard,q64_10,1,Strongly Disagree
+pritchard,q64_10,2,Disagree
+pritchard,q64_10,3,Neutral
+pritchard,q64_10,4,Agree
+pritchard,q64_10,5,Strongly Agree
+pritchard,q64_11,1,Strongly Disagree
+pritchard,q64_11,2,Disagree
+pritchard,q64_11,3,Neutral
+pritchard,q64_11,4,Agree
+pritchard,q64_11,5,Strongly Agree
+pritchard,q64_12,1,Strongly Disagree
+pritchard,q64_12,2,Disagree
+pritchard,q64_12,3,Neutral
+pritchard,q64_12,4,Agree
+pritchard,q64_12,5,Strongly Agree
+pritchard,q64_13,1,Strongly Disagree
+pritchard,q64_13,2,Disagree
+pritchard,q64_13,3,Neutral
+pritchard,q64_13,4,Agree
+pritchard,q64_13,5,Strongly Agree
+pritchard,q64_14,1,Strongly Disagree
+pritchard,q64_14,2,Disagree
+pritchard,q64_14,3,Neutral
+pritchard,q64_14,4,Agree
+pritchard,q64_14,5,Strongly Agree
+pritchard,q64_15,1,Strongly Disagree
+pritchard,q64_15,2,Disagree
+pritchard,q64_15,3,Neutral
+pritchard,q64_15,4,Agree
+pritchard,q64_15,5,Strongly Agree
+pritchard,q64_16,1,Strongly Disagree
+pritchard,q64_16,2,Disagree
+pritchard,q64_16,3,Neutral
+pritchard,q64_16,4,Agree
+pritchard,q64_16,5,Strongly Agree
+pritchard,q64_17,1,Strongly Disagree
+pritchard,q64_17,2,Disagree
+pritchard,q64_17,3,Neutral
+pritchard,q64_17,4,Agree
+pritchard,q64_17,5,Strongly Agree
+pritchard,q64_18,1,Strongly Disagree
+pritchard,q64_18,2,Disagree
+pritchard,q64_18,3,Neutral
+pritchard,q64_18,4,Agree
+pritchard,q64_18,5,Strongly Agree
+pritchard,q64_19,1,Strongly Disagree
+pritchard,q64_19,2,Disagree
+pritchard,q64_19,3,Neutral
+pritchard,q64_19,4,Agree
+pritchard,q64_19,5,Strongly Agree
+pritchard,q64_2,1,Strongly Disagree
+pritchard,q64_2,2,Disagree
+pritchard,q64_2,3,Neutral
+pritchard,q64_2,4,Agree
+pritchard,q64_2,5,Strongly Agree
+pritchard,q64_20,1,Strongly Disagree
+pritchard,q64_20,2,Disagree
+pritchard,q64_20,3,Neutral
+pritchard,q64_20,4,Agree
+pritchard,q64_20,5,Strongly Agree
+pritchard,q64_21,1,Strongly Disagree
+pritchard,q64_21,2,Disagree
+pritchard,q64_21,3,Neutral
+pritchard,q64_21,4,Agree
+pritchard,q64_21,5,Strongly Agree
+pritchard,q64_22,1,Strongly Disagree
+pritchard,q64_22,2,Disagree
+pritchard,q64_22,3,Neutral
+pritchard,q64_22,4,Agree
+pritchard,q64_22,5,Strongly Agree
+pritchard,q64_23,1,Strongly Disagree
+pritchard,q64_23,2,Disagree
+pritchard,q64_23,3,Neutral
+pritchard,q64_23,4,Agree
+pritchard,q64_23,5,Strongly Agree
+pritchard,q64_24,1,Strongly Disagree
+pritchard,q64_24,2,Disagree
+pritchard,q64_24,3,Neutral
+pritchard,q64_24,4,Agree
+pritchard,q64_24,5,Strongly Agree
+pritchard,q64_3,1,Strongly Disagree
+pritchard,q64_3,2,Disagree
+pritchard,q64_3,3,Neutral
+pritchard,q64_3,4,Agree
+pritchard,q64_3,5,Strongly Agree
+pritchard,q64_4,1,Strongly Disagree
+pritchard,q64_4,2,Disagree
+pritchard,q64_4,3,Neutral
+pritchard,q64_4,4,Agree
+pritchard,q64_4,5,Strongly Agree
+pritchard,q64_5,1,Strongly Disagree
+pritchard,q64_5,2,Disagree
+pritchard,q64_5,3,Neutral
+pritchard,q64_5,4,Agree
+pritchard,q64_5,5,Strongly Agree
+pritchard,q64_6,1,Strongly Disagree
+pritchard,q64_6,2,Disagree
+pritchard,q64_6,3,Neutral
+pritchard,q64_6,4,Agree
+pritchard,q64_6,5,Strongly Agree
+pritchard,q64_7,1,Strongly Disagree
+pritchard,q64_7,2,Disagree
+pritchard,q64_7,3,Neutral
+pritchard,q64_7,4,Agree
+pritchard,q64_7,5,Strongly Agree
+pritchard,q64_8,1,Strongly Disagree
+pritchard,q64_8,2,Disagree
+pritchard,q64_8,3,Neutral
+pritchard,q64_8,4,Agree
+pritchard,q64_8,5,Strongly Agree
+pritchard,q64_9,1,Strongly Disagree
+pritchard,q64_9,2,Disagree
+pritchard,q64_9,3,Neutral
+pritchard,q64_9,4,Agree
+pritchard,q64_9,5,Strongly Agree
+pritchard,q65_1,0,Never
+pritchard,q65_1,1,Seldom
+pritchard,q65_1,2,Sometimes
+pritchard,q65_1,3,Often
+pritchard,q65_1,4,Always
+pritchard,q65_10,0,Never
+pritchard,q65_10,1,Seldom
+pritchard,q65_10,2,Sometimes
+pritchard,q65_10,3,Often
+pritchard,q65_10,4,Always
+pritchard,q65_11,0,Never
+pritchard,q65_11,1,Seldom
+pritchard,q65_11,2,Sometimes
+pritchard,q65_11,3,Often
+pritchard,q65_11,4,Always
+pritchard,q65_12,0,Never
+pritchard,q65_12,1,Seldom
+pritchard,q65_12,2,Sometimes
+pritchard,q65_12,3,Often
+pritchard,q65_12,4,Always
+pritchard,q65_13,0,Never
+pritchard,q65_13,1,Seldom
+pritchard,q65_13,2,Sometimes
+pritchard,q65_13,3,Often
+pritchard,q65_13,4,Always
+pritchard,q65_14,0,Never
+pritchard,q65_14,1,Seldom
+pritchard,q65_14,2,Sometimes
+pritchard,q65_14,3,Often
+pritchard,q65_14,4,Always
+pritchard,q65_15,0,Never
+pritchard,q65_15,1,Seldom
+pritchard,q65_15,2,Sometimes
+pritchard,q65_15,3,Often
+pritchard,q65_15,4,Always
+pritchard,q65_16,0,Never
+pritchard,q65_16,1,Seldom
+pritchard,q65_16,2,Sometimes
+pritchard,q65_16,3,Often
+pritchard,q65_16,4,Always
+pritchard,q65_17,0,Never
+pritchard,q65_17,1,Seldom
+pritchard,q65_17,2,Sometimes
+pritchard,q65_17,3,Often
+pritchard,q65_17,4,Always
+pritchard,q65_18,0,Never
+pritchard,q65_18,1,Seldom
+pritchard,q65_18,2,Sometimes
+pritchard,q65_18,3,Often
+pritchard,q65_18,4,Always
+pritchard,q65_19,0,Never
+pritchard,q65_19,1,Seldom
+pritchard,q65_19,2,Sometimes
+pritchard,q65_19,3,Often
+pritchard,q65_19,4,Always
+pritchard,q65_2,0,Never
+pritchard,q65_2,1,Seldom
+pritchard,q65_2,2,Sometimes
+pritchard,q65_2,3,Often
+pritchard,q65_2,4,Always
+pritchard,q65_20,0,Never
+pritchard,q65_20,1,Seldom
+pritchard,q65_20,2,Sometimes
+pritchard,q65_20,3,Often
+pritchard,q65_20,4,Always
+pritchard,q65_21,0,Never
+pritchard,q65_21,1,Seldom
+pritchard,q65_21,2,Sometimes
+pritchard,q65_21,3,Often
+pritchard,q65_21,4,Always
+pritchard,q65_22,0,Never
+pritchard,q65_22,1,Seldom
+pritchard,q65_22,2,Sometimes
+pritchard,q65_22,3,Often
+pritchard,q65_22,4,Always
+pritchard,q65_23,0,Never
+pritchard,q65_23,1,Seldom
+pritchard,q65_23,2,Sometimes
+pritchard,q65_23,3,Often
+pritchard,q65_23,4,Always
+pritchard,q65_24,0,Never
+pritchard,q65_24,1,Seldom
+pritchard,q65_24,2,Sometimes
+pritchard,q65_24,3,Often
+pritchard,q65_24,4,Always
+pritchard,q65_25,0,Never
+pritchard,q65_25,1,Seldom
+pritchard,q65_25,2,Sometimes
+pritchard,q65_25,3,Often
+pritchard,q65_25,4,Always
+pritchard,q65_26,0,Never
+pritchard,q65_26,1,Seldom
+pritchard,q65_26,2,Sometimes
+pritchard,q65_26,3,Often
+pritchard,q65_26,4,Always
+pritchard,q65_27,0,Never
+pritchard,q65_27,1,Seldom
+pritchard,q65_27,2,Sometimes
+pritchard,q65_27,3,Often
+pritchard,q65_27,4,Always
+pritchard,q65_28,0,Never
+pritchard,q65_28,1,Seldom
+pritchard,q65_28,2,Sometimes
+pritchard,q65_28,3,Often
+pritchard,q65_28,4,Always
+pritchard,q65_29,0,Never
+pritchard,q65_29,1,Seldom
+pritchard,q65_29,2,Sometimes
+pritchard,q65_29,3,Often
+pritchard,q65_29,4,Always
+pritchard,q65_3,0,Never
+pritchard,q65_3,1,Seldom
+pritchard,q65_3,2,Sometimes
+pritchard,q65_3,3,Often
+pritchard,q65_3,4,Always
+pritchard,q65_30,0,Never
+pritchard,q65_30,1,Seldom
+pritchard,q65_30,2,Sometimes
+pritchard,q65_30,3,Often
+pritchard,q65_30,4,Always
+pritchard,q65_31,0,Never
+pritchard,q65_31,1,Seldom
+pritchard,q65_31,2,Sometimes
+pritchard,q65_31,3,Often
+pritchard,q65_31,4,Always
+pritchard,q65_32,0,Never
+pritchard,q65_32,1,Seldom
+pritchard,q65_32,2,Sometimes
+pritchard,q65_32,3,Often
+pritchard,q65_32,4,Always
+pritchard,q65_33,0,Never
+pritchard,q65_33,1,Seldom
+pritchard,q65_33,2,Sometimes
+pritchard,q65_33,3,Often
+pritchard,q65_33,4,Always
+pritchard,q65_34,0,Never
+pritchard,q65_34,1,Seldom
+pritchard,q65_34,2,Sometimes
+pritchard,q65_34,3,Often
+pritchard,q65_34,4,Always
+pritchard,q65_35,0,Never
+pritchard,q65_35,1,Seldom
+pritchard,q65_35,2,Sometimes
+pritchard,q65_35,3,Often
+pritchard,q65_35,4,Always
+pritchard,q65_36,0,Never
+pritchard,q65_36,1,Seldom
+pritchard,q65_36,2,Sometimes
+pritchard,q65_36,3,Often
+pritchard,q65_36,4,Always
+pritchard,q65_37,0,Never
+pritchard,q65_37,1,Seldom
+pritchard,q65_37,2,Sometimes
+pritchard,q65_37,3,Often
+pritchard,q65_37,4,Always
+pritchard,q65_38,0,Never
+pritchard,q65_38,1,Seldom
+pritchard,q65_38,2,Sometimes
+pritchard,q65_38,3,Often
+pritchard,q65_38,4,Always
+pritchard,q65_39,0,Never
+pritchard,q65_39,1,Seldom
+pritchard,q65_39,2,Sometimes
+pritchard,q65_39,3,Often
+pritchard,q65_39,4,Always
+pritchard,q65_4,0,Never
+pritchard,q65_4,1,Seldom
+pritchard,q65_4,2,Sometimes
+pritchard,q65_4,3,Often
+pritchard,q65_4,4,Always
+pritchard,q65_40,0,Never
+pritchard,q65_40,1,Seldom
+pritchard,q65_40,2,Sometimes
+pritchard,q65_40,3,Often
+pritchard,q65_40,4,Always
+pritchard,q65_5,0,Never
+pritchard,q65_5,1,Seldom
+pritchard,q65_5,2,Sometimes
+pritchard,q65_5,3,Often
+pritchard,q65_5,4,Always
+pritchard,q65_6,0,Never
+pritchard,q65_6,1,Seldom
+pritchard,q65_6,2,Sometimes
+pritchard,q65_6,3,Often
+pritchard,q65_6,4,Always
+pritchard,q65_7,0,Never
+pritchard,q65_7,1,Seldom
+pritchard,q65_7,2,Sometimes
+pritchard,q65_7,3,Often
+pritchard,q65_7,4,Always
+pritchard,q65_8,0,Never
+pritchard,q65_8,1,Seldom
+pritchard,q65_8,2,Sometimes
+pritchard,q65_8,3,Often
+pritchard,q65_8,4,Always
+pritchard,q65_9,0,Never
+pritchard,q65_9,1,Seldom
+pritchard,q65_9,2,Sometimes
+pritchard,q65_9,3,Often
+pritchard,q65_9,4,Always
+pritchard,race,1,Black/African-American
+pritchard,race,2,Native American
+pritchard,race,3,Hispanic
+pritchard,race,4,Oriental
+pritchard,race,5,White/Caucasian
+pritchard,race,6,Mixed
+pritchard,race,7,Other
