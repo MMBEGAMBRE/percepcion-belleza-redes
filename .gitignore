@@ -8,3 +8,7 @@ data/raw/dane/
 
 # Respuestas de la encuesta propia: no se publican hasta revisar anonimización
 data/raw/encuesta/
+
+# Microdatos del DANE ya procesados: misma restricción que el CSV original
+data/processed/dane_clean.parquet
+data/processed/dane_youth.parquet

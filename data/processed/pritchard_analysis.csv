@@ -1,0 +1,393 @@
+participant_id,original_id,original_id_repeated,age,gender,race,uses_instagram,instagram_time_code,instagram_time,instagram_visits,exposure_group,edits_photos,appearance_comparison,comparison_level,media_pressure,peer_pressure,family_pressure,thin_ideal,muscular_ideal,body_surveillance,body_shame,physical_attractiveness
+P001,10708,False,18,Female,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,No,1.8181818181818181,media,3.0,1.25,1.0,1.5,1.4,3.375,1.625,39.0
+P003,10661,False,18,Female,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,Yes,3.272727272727273,alta,5.0,3.25,2.0,5.0,4.4,4.375,3.25,27.0
+P004,10658,False,18,Male,White/Caucasian,Yes,2,15-30 min,3-5 times,baja,No,2.272727272727273,alta,3.0,1.0,5.0,3.75,3.8,3.0,1.875,35.0
+P005,10656,False,19,Female,White/Caucasian,Yes,1,0-15 min,1-2 times,baja,Yes,2.5454545454545454,alta,3.5,2.0,2.25,4.25,3.8,3.0,3.0,32.0
+P006,10678,False,18,Female,White/Caucasian,Yes,4,2-3 hr,5-10 times,media,No,4.0,alta,5.0,3.75,2.25,4.0,1.2,3.875,3.875,28.0
+P008,10714,False,18,Male,White/Caucasian,Yes,4,2-3 hr,11-15 times,media,Yes,1.8,media,3.0,3.0,3.0,1.75,4.6,3.625,2.375,42.0
+P009,10668,False,18,Female,Mixed,Yes,3,1-2 hr,5-10 times,media,Yes,1.1818181818181819,media,2.75,1.25,1.25,2.25,2.6,3.75,2.142857142857143,31.0
+P010,10681,False,18,Female,White/Caucasian,Yes,2,15-30 min,1-2 times,baja,Yes,2.0,alta,2.5,1.0,1.25,4.0,4.2,3.5,2.875,32.0
+P011,10650,False,18,Female,Oriental,Yes,2,15-30 min,3-5 times,baja,Yes,1.7272727272727273,media,3.25,1.0,1.5,2.0,1.8,3.0,1.5,41.0
+P012,10651,False,18,Female,White/Caucasian,Yes,2,15-30 min,3-5 times,baja,Yes,0.18181818181818182,baja,3.0,1.0,1.0,3.5,3.4,3.0,2.375,42.0
+P013,10722,False,18,Female,Mixed,Yes,2,15-30 min,3-5 times,baja,Yes,1.0909090909090908,media,2.5,1.0,3.75,4.0,3.2,3.625,3.25,34.0
+P014,10700,False,18,Female,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,Yes,1.8181818181818181,media,5.0,2.75,1.25,2.5,4.8,3.125,1.75,33.0
+P015,10614,False,24,Female,White/Caucasian,Yes,2,15-30 min,1-2 times,baja,Yes,2.0,alta,5.0,3.75,2.0,4.75,2.6,4.625,4.0,29.0
+P016,10723,False,18,Female,White/Caucasian,Yes,2,15-30 min,5-10 times,baja,No,3.4545454545454546,alta,5.0,3.5,4.5,4.25,3.4,4.0,3.625,38.0
+P017,10726,False,18,Female,White/Caucasian,Yes,4,2-3 hr,5-10 times,media,Yes,1.0,media,1.0,1.0,1.0,1.5,1.0,2.0,2.0,43.0
+P018,10721,False,18,Female,Hispanic,Yes,2,15-30 min,3-5 times,baja,Yes,0.0,baja,3.0,3.0,2.0,3.75,3.6,2.25,,52.0
+P019,10731,False,18,Female,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,Yes,2.727272727272727,alta,4.25,1.0,1.0,3.5,2.6,3.625,2.5,30.0
+P020,10728,False,18,Female,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,Yes,1.3636363636363635,media,3.5,3.25,3.0,4.0,3.8,3.75,2.142857142857143,45.0
+P021,10699,False,18,Female,White/Caucasian,Yes,1,0-15 min,Hardly ever,baja,Yes,3.909090909090909,alta,4.75,3.5,4.25,5.0,3.6,4.0,3.625,32.0
+P022,10734,False,18,Female,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,Yes,2.0,alta,3.5,1.0,1.0,2.25,3.0,3.0,,48.0
+P023,10697,False,22,Female,White/Caucasian,Yes,5,3-4 hr,15-20 times,alta,Yes,4.0,alta,4.5,1.0,1.75,4.5,3.4,4.375,3.375,27.0
+P024,10730,False,18,Male,White/Caucasian,No,,,,,,2.090909090909091,alta,3.5,3.25,3.0,3.25,2.8,3.25,2.625,43.0
+P025,10615,False,18,Female,White/Caucasian,Yes,5,3-4 hr,More times than I can count,alta,Yes,1.3636363636363635,media,2.75,1.0,1.5,2.5,4.6,3.375,1.25,45.0
+P026,10738,False,18,Female,White/Caucasian,Yes,6,4-5 hr,11-15 times,alta,Yes,3.0,alta,5.0,5.0,5.0,5.0,4.8,4.25,4.0,30.0
+P027,10739,False,20,Female,White/Caucasian,Yes,4,2-3 hr,5-10 times,media,Yes,,,3.75,1.0,1.0,5.0,3.6,2.875,2.0,41.0
+P028,10744,False,18,Male,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,No,1.0,media,1.75,1.0,1.0,2.5,3.4,3.0,1.7142857142857142,45.0
+P029,10745,False,18,Female,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,No,2.0,alta,5.0,1.5,3.0,4.75,3.4,3.0,3.125,33.0
+P030,10716,False,18,Female,White/Caucasian,Yes,2,15-30 min,5-10 times,baja,Yes,2.0,alta,4.0,2.5,2.25,3.25,3.6,3.5,2.875,47.0
+P031,10696,False,18,Female,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,Yes,2.090909090909091,alta,4.0,3.5,3.25,4.0,3.2,4.5,3.125,33.0
+P032,10748,False,18,Female,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,Yes,0.9090909090909091,baja,2.0,2.5,3.25,3.5,2.6,2.625,2.5,34.0
+P033,10749,False,18,,Other,Yes,3,1-2 hr,3-5 times,media,Yes,0.5454545454545454,baja,2.0,2.0,1.5,1.25,3.2,2.25,1.5,39.0
+P034,10750,False,18,Male,Hispanic,Yes,3,1-2 hr,15-20 times,media,No,0.36363636363636365,baja,2.0,1.5,1.25,3.25,4.2,3.125,2.125,39.0
+P035,10751,False,18,Female,White/Caucasian,Yes,3,1-2 hr,15-20 times,media,Yes,1.2727272727272727,media,2.25,1.0,1.5,4.0,1.4,3.75,2.0,46.0
+P036,10754,False,18,Male,White/Caucasian,Yes,2,15-30 min,3-5 times,baja,Yes,2.8181818181818183,alta,2.75,1.0,1.0,2.5,4.6,,3.25,45.0
+P037,10676,False,18,Female,White/Caucasian,Yes,1,0-15 min,1-2 times,baja,Yes,2.272727272727273,alta,1.75,1.5,1.0,3.0,3.2,3.625,2.125,31.0
+P038,10662,False,18,Female,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,No,2.8181818181818183,alta,3.25,1.5,2.0,4.0,4.2,3.25,1.75,44.0
+P039,10763,False,19,Female,White/Caucasian,Yes,2,15-30 min,1-2 times,baja,Yes,2.727272727272727,alta,3.75,1.0,2.75,3.5,1.4,3.25,1.625,34.0
+P040,10767,False,18,Male,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,Yes,2.090909090909091,alta,3.0,3.0,2.0,3.0,4.0,4.0,2.625,44.0
+P041,10755,False,18,Female,White/Caucasian,Yes,2,15-30 min,,baja,Yes,0.09090909090909091,baja,3.5,1.0,1.0,2.75,2.6,2.5,1.625,50.0
+P042,10756,False,18,Female,White/Caucasian,Yes,2,15-30 min,5-10 times,baja,Yes,2.0,alta,5.0,1.5,2.0,4.0,4.2,3.125,2.875,34.0
+P043,10713,False,18,Female,White/Caucasian,Yes,2,15-30 min,,baja,Yes,2.0,alta,2.75,1.5,1.25,2.5,3.4,3.5,3.0,36.0
+P045,10771,False,18,Female,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,Yes,1.0,media,3.0,1.6666666666666667,4.0,3.25,3.2,4.0,3.0,33.0
+P046,10753,False,18,Female,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,Yes,2.909090909090909,alta,5.0,3.75,3.75,3.0,3.0,3.25,3.0,42.0
+P047,10791,False,18,Male,White/Caucasian,Yes,2,15-30 min,3-5 times,baja,Yes,2.0,alta,4.75,3.75,3.25,3.0,4.0,3.5,3.375,33.0
+P048,10783,False,18,Female,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,Yes,2.1818181818181817,alta,3.25,1.0,1.0,4.25,4.0,4.0,2.5,38.0
+P049,10790,False,18,Female,Mixed,Yes,1,0-15 min,Hardly ever,baja,Yes,3.0,alta,4.0,1.0,1.25,4.5,3.4,4.5,3.375,32.0
+P050,10792,False,18,Female,White/Caucasian,Yes,3,1-2 hr,11-15 times,media,No,2.1818181818181817,alta,4.0,2.0,1.25,3.5,3.0,3.625,2.875,35.0
+P051,10796,False,20,Female,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,Yes,3.0,alta,4.5,2.25,1.0,3.25,3.4,4.125,2.625,38.0
+P052,10797,False,18,Female,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,Yes,0.5454545454545454,baja,4.0,3.5,4.5,3.75,3.2,3.5,3.0,32.0
+P054,10781,False,18,Female,White/Caucasian,Yes,2,15-30 min,3-5 times,baja,Yes,1.7272727272727273,media,5.0,3.75,5.0,3.75,2.8,3.0,2.25,32.0
+P055,10800,False,18,Female,White/Caucasian,Yes,4,2-3 hr,More times than I can count,media,Yes,2.0,alta,5.0,3.75,4.25,4.75,4.2,3.75,3.75,24.0
+P056,10801,False,18,Female,White/Caucasian,Yes,3,1-2 hr,More times than I can count,media,Yes,4.0,alta,4.75,2.5,1.5,4.75,4.4,4.5,3.625,27.0
+P057,10802,False,19,Female,White/Caucasian,Yes,3,1-2 hr,11-15 times,media,No,0.9090909090909091,baja,2.0,1.5,5.0,1.75,2.8,2.875,2.125,36.0
+P058,10780,False,18,Male,Black/African-American,Yes,3,1-2 hr,5-10 times,media,Yes,1.0,media,2.75,2.5,2.5,2.5,3.6,3.0,3.0,36.0
+P059,10803,False,18,Female,White/Caucasian,No,,,,,,1.3,media,3.5,1.5,1.0,4.0,3.8,2.75,2.0,51.0
+P060,10805,False,18,Female,White/Caucasian,Yes,2,15-30 min,3-5 times,baja,Yes,2.8181818181818183,alta,3.25,3.0,3.75,2.5,2.0,2.625,,35.0
+P061,10770,False,18,Female,White/Caucasian,Yes,5,3-4 hr,5-10 times,alta,Yes,3.5454545454545454,alta,5.0,5.0,5.0,5.0,4.8,4.0,2.25,36.0
+P062,10809,False,18,Female,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,Yes,1.2727272727272727,media,2.5,2.5,1.25,3.25,3.8,3.5,2.5,49.0
+P063,10811,False,18,Female,White/Caucasian,Yes,2,15-30 min,15-20 times,baja,Yes,3.3636363636363638,alta,5.0,3.75,2.0,5.0,4.6,4.875,4.375,41.0
+P064,10655,False,18,Female,White/Caucasian,Yes,2,15-30 min,5-10 times,baja,No,0.0,baja,1.0,1.0,1.0,1.0,1.0,1.75,1.4285714285714286,47.0
+P065,10804,False,18,Female,White/Caucasian,Yes,3,1-2 hr,More times than I can count,media,No,3.0,alta,2.5,1.0,1.0,1.5,2.2,3.625,1.625,36.0
+P066,10736,False,20,Female,White/Caucasian,Yes,2,15-30 min,3-5 times,baja,No,1.0,media,3.0,1.0,2.0,3.0,2.4,3.375,2.375,41.0
+P068,10680,False,19,Female,White/Caucasian,Yes,2,15-30 min,3-5 times,baja,Yes,3.5454545454545454,alta,5.0,3.0,1.5,5.0,3.6,4.125,4.0,33.0
+P069,10795,False,18,Female,White/Caucasian,Yes,7,5-6 hr,More times than I can count,alta,Yes,1.9090909090909092,media,2.25,2.5,3.0,3.5,3.4,3.5,2.25,34.0
+P070,10818,False,22,Female,White/Caucasian,Yes,1,0-15 min,1-2 times,baja,No,3.1818181818181817,alta,4.25,1.0,1.5,4.0,3.0,3.625,2.857142857142857,37.0
+P071,10806,False,18,Female,Other,Yes,1,0-15 min,1-2 times,baja,Yes,2.0,alta,3.0,2.0,4.0,4.25,3.4,,3.875,33.0
+P072,10813,False,18,Female,Mixed,Yes,3,1-2 hr,1-2 times,media,Yes,1.7272727272727273,media,1.5,1.25,4.0,1.5,3.0,2.125,1.7142857142857142,38.0
+P073,10823,False,18,Female,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,No,3.0,alta,4.75,3.25,2.5,4.0,4.2,4.125,3.0,31.0
+P074,10822,False,19,Female,Mixed,Yes,4,2-3 hr,5-10 times,media,Yes,1.6363636363636365,media,5.0,2.75,5.0,4.0,3.2,2.875,2.25,32.0
+P075,10824,False,18,Female,White/Caucasian,Yes,5,3-4 hr,15-20 times,alta,Yes,3.727272727272727,alta,5.0,4.75,5.0,5.0,3.6,4.375,3.875,35.0
+P076,10785,False,18,Female,White/Caucasian,Yes,3,1-2 hr,15-20 times,media,,0.7272727272727273,baja,5.0,1.0,3.0,3.25,4.2,3.875,2.857142857142857,37.0
+P077,10787,False,18,Female,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,Yes,2.0,alta,4.0,2.25,2.5,4.0,4.0,3.875,3.125,33.0
+P078,10819,False,18,Female,White/Caucasian,Yes,3,1-2 hr,15-20 times,media,Yes,2.727272727272727,alta,2.75,2.25,2.5,3.75,4.0,4.5,1.375,47.0
+P079,10827,False,18,Female,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,Yes,2.6363636363636362,alta,5.0,2.0,1.25,3.25,3.8,4.125,3.125,32.0
+P080,10834,False,18,Female,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,Yes,2.909090909090909,alta,3.0,2.0,5.0,2.0,3.8,4.875,3.375,38.0
+P081,10835,False,18,Male,White/Caucasian,Yes,1,0-15 min,3-5 times,baja,,0.45454545454545453,baja,2.25,2.0,1.0,2.25,3.2,3.625,,36.0
+P082,10683,False,20,Male,White/Caucasian,Yes,1,0-15 min,,baja,Yes,1.9090909090909092,media,4.0,3.0,2.0,2.0,3.0,2.5,1.75,32.0
+P083,10618,False,18,Male,White/Caucasian,Yes,1,0-15 min,1-2 times,baja,,0.18181818181818182,baja,2.75,2.75,3.0,2.75,2.4,2.5,2.125,46.0
+P084,10616,False,18,Female,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,Yes,2.272727272727273,alta,3.25,1.75,1.25,3.75,4.0,2.875,2.75,36.0
+P085,10842,False,18,Female,White/Caucasian,Yes,2,15-30 min,15-20 times,baja,Yes,3.0,alta,4.0,2.75,5.0,3.25,3.6,3.5,3.375,35.0
+P086,10844,False,18,Female,White/Caucasian,Yes,3,1-2 hr,11-15 times,media,No,0.09090909090909091,baja,1.0,1.25,1.0,2.5,1.2,2.625,1.375,36.0
+P087,10639,False,19,Male,White/Caucasian,No,,,,,,1.4545454545454546,media,4.0,2.25,2.0,3.25,3.8,3.0,2.4285714285714284,39.0
+P088,10849,False,21,Male,White/Caucasian,Yes,3,1-2 hr,11-15 times,media,Yes,1.6363636363636365,media,3.75,3.75,1.25,3.0,4.8,3.0,3.375,41.0
+P089,10839,False,18,Female,White/Caucasian,Yes,3,1-2 hr,11-15 times,media,Yes,1.0,media,4.0,1.5,1.25,3.25,3.6,3.875,2.625,36.0
+P090,10853,False,19,Male,White/Caucasian,Yes,2,15-30 min,5-10 times,baja,Yes,1.8181818181818181,media,2.5,2.0,1.5,2.5,3.8,3.25,,52.0
+P091,10854,False,18,Male,White/Caucasian,Yes,5,3-4 hr,More times than I can count,alta,No,1.2727272727272727,media,1.25,1.0,1.0,3.25,4.6,4.0,2.875,46.0
+P092,10720,True,18,Female,Oriental,Yes,5,3-4 hr,5-10 times,alta,,,,,,,,,,,
+P093,10720,True,18,Female,Oriental,Yes,5,3-4 hr,3-5 times,alta,,3.0,alta,4.0,4.0,5.0,4.0,1.6,3.875,1.875,27.0
+P094,10860,False,19,Female,White/Caucasian,Yes,3,1-2 hr,1-2 times,media,No,2.6363636363636362,alta,4.0,3.25,3.75,3.25,4.2,2.75,3.375,46.0
+P095,10622,False,18,Male,White/Caucasian,Yes,2,15-30 min,3-5 times,baja,No,1.0,media,2.5,2.0,2.75,3.25,3.8,4.0,1.625,40.0
+P096,10864,False,18,Female,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,Yes,1.7272727272727273,media,2.5,1.25,1.0,3.0,2.6,4.0,2.375,35.0
+P097,10798,False,19,Female,White/Caucasian,Yes,4,2-3 hr,5-10 times,media,Yes,2.0,alta,4.0,2.75,4.0,3.0,3.6,3.25,2.875,45.0
+P098,10866,False,18,Female,White/Caucasian,Yes,2,15-30 min,1-2 times,baja,Yes,2.8181818181818183,alta,5.0,2.0,4.0,3.75,2.8,3.625,2.375,34.0
+P099,10867,False,18,Female,White/Caucasian,Yes,2,15-30 min,5-10 times,baja,Yes,4.0,alta,5.0,3.75,4.0,3.75,1.6,4.625,4.25,32.0
+P100,10634,False,18,Male,White/Caucasian,Yes,2,15-30 min,3-5 times,baja,No,1.5454545454545454,media,3.0,2.25,2.5,4.25,4.4,3.125,2.625,37.0
+P101,10694,False,20,Female,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,No,1.0909090909090908,media,2.0,1.0,1.25,2.5,3.0,3.125,1.625,38.0
+P102,10846,False,18,Female,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,,1.3636363636363635,media,2.5,3.0,3.5,3.0,1.6,3.5,2.875,27.0
+P103,10869,False,18,Female,Hispanic,Yes,3,1-2 hr,5-10 times,media,Yes,3.6363636363636362,alta,5.0,4.25,5.0,5.0,2.4,4.25,3.5,23.0
+P104,10692,False,18,Female,White/Caucasian,Yes,3,1-2 hr,11-15 times,media,Yes,4.0,alta,3.5,1.0,1.0,5.0,4.0,4.5,3.75,34.0
+P105,10871,False,18,Female,White/Caucasian,Yes,3,1-2 hr,,media,Yes,2.090909090909091,alta,4.5,3.75,2.25,3.5,3.4,3.5,2.375,33.0
+P106,10740,False,18,Female,White/Caucasian,Yes,4,2-3 hr,15-20 times,media,Yes,1.9090909090909092,media,4.5,2.25,1.5,3.75,3.8,2.75,2.875,36.0
+P107,10873,False,18,Male,White/Caucasian,No,,,,,,0.0,baja,1.0,2.0,1.5,3.5,2.0,1.5,2.0,32.0
+P108,10741,False,18,Female,White/Caucasian,Yes,1,0-15 min,3-5 times,baja,Yes,1.3636363636363635,media,4.0,3.0,3.0,2.5,1.8,3.875,3.125,33.0
+P109,10874,False,18,Female,White/Caucasian,Yes,3,1-2 hr,More times than I can count,media,Yes,4.0,alta,5.0,2.25,3.25,4.75,2.6,4.375,3.375,35.0
+P110,10766,False,19,Female,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,No,1.1818181818181819,media,5.0,3.0,3.75,3.5,3.2,2.75,1.75,37.0
+P111,10868,False,18,Female,Mixed,Yes,3,1-2 hr,5-10 times,media,,4.0,alta,5.0,3.25,2.5,4.5,1.6,4.0,2.75,41.0
+P112,10686,False,18,Female,White/Caucasian,Yes,3,1-2 hr,1-2 times,media,Yes,2.0,alta,5.0,1.5,2.5,1.75,1.0,3.875,2.125,33.0
+P113,10765,False,18,Female,White/Caucasian,Yes,2,15-30 min,3-5 times,baja,No,0.09090909090909091,baja,3.25,1.0,2.0,3.25,3.4,2.25,1.625,51.0
+P114,10851,False,18,Female,White/Caucasian,Yes,6,4-5 hr,More times than I can count,alta,Yes,4.0,alta,5.0,2.5,3.5,5.0,4.4,3.75,4.0,35.0
+P115,10649,False,21,Male,Mixed,Yes,1,0-15 min,Hardly ever,baja,Yes,4.0,alta,5.0,3.5,3.5,5.0,3.2,,,32.0
+P116,10877,False,18,Female,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,Yes,1.7272727272727273,media,4.5,1.5,1.75,3.0,2.8,3.125,1.625,35.0
+P117,10879,False,18,Female,Oriental,Yes,6,4-5 hr,More times than I can count,alta,Yes,2.909090909090909,alta,5.0,1.75,3.5,4.5,3.8,4.5,3.5,44.0
+P118,10840,False,18,Female,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,No,0.18181818181818182,baja,3.0,1.0,1.0,2.0,1.4,3.857142857142857,,41.0
+P119,10880,False,18,Female,White/Caucasian,Yes,4,2-3 hr,15-20 times,media,Yes,4.0,alta,5.0,3.25,4.0,3.75,3.2,4.125,3.5,40.0
+P120,10773,False,19,Male,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,No,0.7272727272727273,baja,1.5,1.25,1.0,3.75,2.4,3.625,2.375,32.0
+P121,10887,False,19,Male,White/Caucasian,Yes,2,15-30 min,3-5 times,baja,Yes,1.9090909090909092,media,2.25,1.75,1.0,4.75,4.8,3.875,1.875,41.0
+P122,10774,False,18,Male,White/Caucasian,Yes,3,1-2 hr,More times than I can count,media,No,0.18181818181818182,baja,1.25,1.75,2.0,4.75,4.6,4.0,2.7142857142857144,36.0
+P123,10775,False,18,Female,White/Caucasian,Yes,3,1-2 hr,11-15 times,media,Yes,2.0,alta,2.25,1.0,1.0,2.25,3.0,3.0,3.0,43.0
+P124,10789,False,19,Male,White/Caucasian,Yes,2,15-30 min,3-5 times,baja,Yes,0.0,baja,1.25,1.0,1.25,3.75,3.6,,,51.0
+P125,10884,False,18,Female,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,Yes,1.1818181818181819,media,4.0,1.0,1.0,3.5,3.0,3.0,2.75,30.0
+P126,10890,False,18,Male,White/Caucasian,Yes,6,4-5 hr,More times than I can count,alta,Yes,0.5454545454545454,baja,3.0,3.75,5.0,4.0,3.8,3.25,3.25,44.0
+P127,10891,False,18,Female,White/Caucasian,Yes,4,2-3 hr,More times than I can count,media,Yes,0.0,baja,4.0,2.0,3.0,3.5,3.4,2.5,,55.0
+P128,10647,False,18,Female,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,Yes,3.0,alta,4.0,1.75,1.25,3.75,3.8,,,32.0
+P129,10885,False,18,Female,Mixed,Yes,3,1-2 hr,3-5 times,media,Yes,2.8181818181818183,alta,5.0,1.75,3.0,5.0,5.0,3.75,2.5,35.0
+P130,10888,False,18,Male,White/Caucasian,Yes,3,1-2 hr,More times than I can count,media,Yes,2.0,alta,1.75,1.5,1.0,2.25,4.6,3.75,1.4285714285714286,46.0
+P131,10894,False,18,Female,White/Caucasian,Yes,4,2-3 hr,More times than I can count,media,Yes,2.909090909090909,alta,4.0,4.0,3.75,4.25,3.6,4.375,3.7142857142857144,41.0
+P132,10895,False,18,Female,White/Caucasian,Yes,2,15-30 min,3-5 times,baja,Yes,0.0,baja,2.0,1.0,1.0,3.0,2.4,2.5,3.125,49.0
+P133,10861,False,18,Female,White/Caucasian,Yes,1,0-15 min,1-2 times,baja,No,0.7272727272727273,baja,2.75,1.25,1.5,3.5,5.0,2.875,1.625,37.0
+P134,10641,False,19,Female,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,Yes,4.0,alta,5.0,1.5,4.0,5.0,3.8,3.375,3.875,34.0
+P135,10893,False,18,Female,White/Caucasian,Yes,2,15-30 min,5-10 times,baja,Yes,2.0,alta,4.75,2.0,1.0,3.5,4.8,4.125,2.0,38.0
+P136,10897,False,18,Female,White/Caucasian,Yes,5,3-4 hr,,alta,Yes,3.909090909090909,alta,3.75,3.25,2.75,2.25,3.0,4.0,3.5,23.0
+P137,10886,False,18,Female,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,Yes,4.0,alta,4.25,3.5,3.5,4.0,2.4,4.875,4.0,14.0
+P138,10776,False,18,Female,Other,Yes,3,1-2 hr,3-5 times,media,Yes,1.0,media,2.75,2.0,1.0,2.0,2.4,2.5,2.125,42.0
+P139,10899,False,18,Female,White/Caucasian,Yes,8,6-7 hr,More times than I can count,alta,Yes,2.5454545454545454,alta,4.0,2.5,3.0,3.5,3.2,4.625,2.625,33.0
+P140,10892,False,18,Female,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,Yes,0.5454545454545454,baja,2.25,1.5,1.5,1.75,2.4,2.75,,50.0
+P141,10898,False,24,Female,White/Caucasian,No,,,,,,4.0,alta,4.75,3.0,4.5,4.5,2.4,4.0,4.375,32.0
+P142,10901,False,18,Female,Hispanic,Yes,5,3-4 hr,5-10 times,alta,Yes,2.0,alta,1.25,2.0,5.0,1.5,2.0,3.625,1.5,43.0
+P143,10900,False,19,Female,White/Caucasian,Yes,3,1-2 hr,11-15 times,media,Yes,4.0,alta,4.0,2.75,3.25,5.0,4.2,4.375,4.0,35.0
+P144,10902,False,18,Male,White/Caucasian,Yes,2,15-30 min,3-5 times,baja,Yes,2.090909090909091,alta,3.5,2.5,3.0,3.75,4.2,3.875,2.75,34.0
+P145,10858,False,18,Female,White/Caucasian,Yes,3,1-2 hr,1-2 times,media,No,2.6363636363636362,alta,5.0,2.75,3.25,3.0,4.0,3.25,2.125,45.0
+P146,10872,False,24,Male,White/Caucasian,Yes,3,1-2 hr,15-20 times,media,No,1.0,media,1.0,1.25,1.0,2.5,4.4,3.625,,55.0
+P147,10778,False,18,Female,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,Yes,4.0,alta,5.0,2.5,3.0,5.0,4.5,4.0,3.125,37.0
+P148,10793,False,18,Female,White/Caucasian,Yes,3,1-2 hr,11-15 times,media,Yes,4.0,alta,1.0,2.0,4.0,1.0,3.4,4.857142857142857,2.5,33.0
+P150,10810,False,18,Female,White/Caucasian,Yes,2,15-30 min,3-5 times,baja,No,3.0,alta,4.0,1.0,1.0,5.0,4.0,4.875,3.0,42.0
+P151,10883,False,19,Female,Hispanic,Yes,2,15-30 min,5-10 times,baja,No,0.6363636363636364,baja,2.75,1.0,4.25,1.75,3.2,2.875,2.375,31.0
+P152,10910,False,18,Female,White/Caucasian,Yes,3,1-2 hr,More times than I can count,media,Yes,1.4545454545454546,media,4.0,2.0,3.5,3.75,2.8,2.5,2.625,39.0
+P153,10875,False,18,Female,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,No,2.6363636363636362,alta,2.0,3.25,2.5,5.0,3.6,3.5,3.875,30.0
+P154,10612,False,18,Female,White/Caucasian,Yes,1,0-15 min,Hardly ever,baja,No,3.0,alta,5.0,4.75,4.0,5.0,4.8,3.875,4.375,40.0
+P155,10712,False,18,Female,Mixed,Yes,2,15-30 min,1-2 times,baja,Yes,4.0,alta,2.0,1.0,5.0,5.0,4.8,3.625,2.375,47.0
+P157,10820,False,18,Female,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,No,2.3636363636363638,alta,5.0,2.5,1.5,3.75,2.8,4.75,4.0,36.0
+P158,10911,False,19,Male,White/Caucasian,Yes,1,0-15 min,Hardly ever,baja,,0.0,baja,1.0,1.0,1.0,3.25,1.0,1.625,1.375,31.0
+P159,10908,False,18,Male,White/Caucasian,Yes,3,1-2 hr,15-20 times,media,No,1.6363636363636365,media,4.25,4.5,3.0,3.25,3.0,4.125,2.125,35.0
+P160,10915,False,18,Female,Mixed,Yes,3,1-2 hr,3-5 times,media,Yes,4.0,alta,4.0,2.5,4.5,5.0,5.0,4.0,4.25,41.0
+P161,10916,False,18,Female,White/Caucasian,Yes,2,15-30 min,3-5 times,baja,Yes,4.0,alta,5.0,3.75,3.0,4.25,3.6,4.125,3.75,24.0
+P162,10918,False,22,Female,White/Caucasian,Yes,1,0-15 min,3-5 times,baja,Yes,4.0,alta,5.0,4.0,5.0,3.5,4.6,4.0,5.0,18.0
+P163,10837,False,18,Female,Hispanic,Yes,3,1-2 hr,11-15 times,media,Yes,4.0,alta,3.25,3.5,5.0,4.75,3.8,4.625,4.5,18.0
+P165,10921,False,19,Male,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,Yes,0.0,baja,1.0,1.0,1.0,2.5,3.4,3.0,2.25,30.0
+P166,10830,False,18,Female,White/Caucasian,Yes,4,2-3 hr,11-15 times,media,Yes,3.4545454545454546,alta,4.75,5.0,5.0,5.0,4.8,2.375,3.375,46.0
+P167,10701,False,18,Male,White/Caucasian,Yes,3,1-2 hr,More times than I can count,media,Yes,0.5454545454545454,baja,1.0,1.0,1.0,3.25,5.0,1.625,1.75,52.0
+P168,10669,False,18,Female,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,No,1.2727272727272727,media,4.0,2.0,1.25,3.25,4.0,3.75,2.25,26.0
+P169,10924,False,22,Male,White/Caucasian,Yes,2,15-30 min,3-5 times,baja,Yes,3.0,alta,3.5,1.0,1.0,2.75,4.0,3.25,2.75,41.0
+P171,10870,False,18,Female,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,No,2.090909090909091,alta,3.75,4.0,2.0,4.25,3.0,4.125,3.4285714285714284,34.0
+P172,10929,False,18,Female,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,Yes,1.9090909090909092,media,2.5,3.75,2.75,3.0,1.6,3.875,2.5,36.0
+P173,10930,False,18,Female,White/Caucasian,Yes,5,3-4 hr,More times than I can count,alta,Yes,2.0,alta,4.0,2.0,1.0,4.0,4.0,4.75,2.0,53.0
+P174,10926,False,19,Male,Hispanic,No,,,,,,1.1818181818181819,media,3.25,3.75,1.5,3.0,4.0,3.5,2.0,33.0
+P175,10928,False,18,Female,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,Yes,1.1818181818181819,media,2.25,1.0,1.5,2.5,2.6,3.75,3.125,34.0
+P176,10845,False,18,Female,White/Caucasian,Yes,2,15-30 min,3-5 times,baja,Yes,3.0,alta,5.0,4.75,3.25,4.75,3.2,4.375,4.125,32.0
+P177,10672,False,18,Male,White/Caucasian,Yes,3,1-2 hr,15-20 times,media,No,1.0,media,2.0,1.0,1.0,2.25,3.0,2.375,2.125,33.0
+P178,10856,False,19,Female,Black/African-American,Yes,3,1-2 hr,5-10 times,media,No,0.2727272727272727,baja,4.25,4.0,4.5,2.0,1.75,2.375,2.75,33.0
+P179,10935,False,18,Female,Hispanic,Yes,4,2-3 hr,3-5 times,media,Yes,2.5,alta,4.0,3.25,5.0,3.75,2.4,2.5,2.75,37.0
+P180,10922,False,18,Female,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,Yes,2.727272727272727,alta,5.0,2.75,4.25,4.5,2.8,3.875,4.0,32.0
+P181,10940,False,22,Female,White/Caucasian,Yes,5,3-4 hr,5-10 times,alta,Yes,,,2.5,1.0,1.0,,4.4,2.875,1.875,42.0
+P182,10942,False,18,Male,White/Caucasian,Yes,2,15-30 min,3-5 times,baja,No,1.0,media,5.0,5.0,4.75,3.5,3.8,3.375,2.0,35.0
+P183,10923,False,18,Female,Hispanic,Yes,2,15-30 min,5-10 times,baja,Yes,2.090909090909091,alta,3.75,1.25,2.0,3.5,4.0,3.25,2.0,44.0
+P184,10943,False,18,Female,White/Caucasian,No,,,,,,4.0,alta,5.0,4.75,4.5,5.0,4.2,4.375,4.25,24.0
+P185,10927,False,18,Male,Hispanic,Yes,2,15-30 min,3-5 times,baja,No,0.9090909090909091,baja,3.0,2.0,1.75,2.75,4.2,3.125,,37.0
+P186,10932,False,18,Female,White/Caucasian,Yes,3,1-2 hr,15-20 times,media,Yes,1.9090909090909092,media,3.0,2.0,1.75,3.25,2.2,4.0,2.375,32.0
+P187,10946,False,18,Male,White/Caucasian,Yes,3,1-2 hr,15-20 times,media,No,2.0,alta,4.25,4.25,1.0,3.5,3.4,3.375,3.5,40.0
+P188,10939,False,19,Male,Hispanic,Yes,1,0-15 min,3-5 times,baja,,1.0909090909090908,media,1.75,1.0,4.0,2.75,1.8,3.25,,36.0
+P189,10764,False,21,Female,White/Caucasian,Yes,1,0-15 min,1-2 times,baja,No,0.09090909090909091,baja,1.25,1.25,1.0,1.75,1.2,2.125,1.5,41.0
+P190,10684,False,18,Female,White/Caucasian,Yes,1,0-15 min,1-2 times,baja,Yes,1.7272727272727273,media,2.5,1.0,1.0,2.5,3.6,3.75,,36.0
+P191,10814,False,22,Male,Mixed,Yes,1,0-15 min,3-5 times,baja,Yes,1.9090909090909092,media,3.25,3.0,4.25,4.25,4.0,3.25,2.75,35.0
+P192,10624,False,18,Male,Hispanic,Yes,2,15-30 min,3-5 times,baja,No,1.2727272727272727,media,1.0,2.0,1.75,2.25,2.4,2.375,1.625,44.0
+P193,10952,False,19,Female,White/Caucasian,Yes,4,2-3 hr,3-5 times,media,Yes,2.1818181818181817,alta,4.25,3.0,4.5,3.5,4.0,3.625,3.25,32.0
+P194,10949,False,18,Female,White/Caucasian,Yes,3,1-2 hr,15-20 times,media,Yes,0.18181818181818182,baja,1.5,1.25,1.75,2.25,2.4,3.75,1.625,46.0
+P195,10630,False,18,Female,Hispanic,Yes,5,3-4 hr,5-10 times,alta,Yes,0.45454545454545453,baja,2.0,1.0,1.0,2.0,1.4,3.5,2.25,49.0
+P196,10772,False,18,Female,White/Caucasian,Yes,5,3-4 hr,More times than I can count,alta,No,0.45454545454545453,baja,3.75,5.0,5.0,,2.4,,2.142857142857143,30.0
+P197,10954,False,19,Female,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,Yes,0.09090909090909091,baja,2.0,1.0,1.0,2.75,4.0,3.125,2.25,55.0
+P198,10956,False,19,Female,White/Caucasian,Yes,4,2-3 hr,5-10 times,media,Yes,2.090909090909091,alta,5.0,1.5,2.0,4.0,3.4,4.5,2.0,20.0
+P199,10937,False,18,Male,White/Caucasian,No,,,,,,0.09090909090909091,baja,1.0,1.0,1.0,1.0,2.2,1.625,1.0,34.0
+P200,10817,False,19,Female,White/Caucasian,Yes,5,3-4 hr,11-15 times,alta,Yes,2.727272727272727,alta,5.0,3.5,2.0,5.0,3.8,3.5,3.5,38.0
+P201,10704,False,19,Female,White/Caucasian,Yes,4,2-3 hr,5-10 times,media,No,0.45454545454545453,baja,5.0,3.5,2.0,3.25,2.4,2.875,1.625,43.0
+P202,10659,False,18,Female,Hispanic,Yes,3,1-2 hr,5-10 times,media,Yes,3.272727272727273,alta,5.0,4.75,1.5,4.0,4.4,4.625,3.25,31.0
+P203,10958,False,20,Female,White/Caucasian,Yes,2,15-30 min,5-10 times,baja,Yes,4.0,alta,5.0,3.75,3.5,5.0,5.0,,,29.0
+P204,10959,False,18,Female,White/Caucasian,Yes,3,1-2 hr,11-15 times,media,Yes,2.0,alta,4.0,1.0,1.25,4.75,4.4,2.75,3.375,34.0
+P205,10960,False,18,Female,White/Caucasian,Yes,3,1-2 hr,More times than I can count,media,Yes,2.6363636363636362,alta,3.0,1.0,1.0,3.75,3.2,3.375,3.0,30.0
+P206,10962,False,22,Female,White/Caucasian,Yes,2,15-30 min,1-2 times,baja,Yes,0.09090909090909091,baja,1.5,1.0,1.0,2.75,4.2,2.375,,39.0
+P207,10963,False,18,Female,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,Yes,0.8181818181818182,baja,2.75,2.5,3.0,4.0,3.2,3.125,2.875,30.0
+P208,10964,False,21,Female,White/Caucasian,No,,,,,,2.6363636363636362,alta,5.0,4.0,2.5,3.5,2.6,4.25,4.125,29.0
+P209,10769,False,18,Male,White/Caucasian,Yes,2,15-30 min,3-5 times,baja,No,1.0,media,2.0,3.0,3.5,2.75,4.0,3.125,,46.0
+P210,10913,False,18,Female,White/Caucasian,Yes,2,15-30 min,3-5 times,baja,Yes,1.2727272727272727,media,3.25,2.5,1.5,4.0,2.8,3.0,,42.0
+P211,10777,False,18,Female,White/Caucasian,Yes,2,15-30 min,3-5 times,baja,Yes,3.8181818181818183,alta,5.0,1.0,1.0,4.5,1.8,4.25,3.625,32.0
+P212,10758,False,18,Female,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,Yes,1.4545454545454546,media,3.0,1.5,1.0,3.75,3.6,3.75,3.375,34.0
+P213,10829,False,18,Male,White/Caucasian,Yes,3,1-2 hr,15-20 times,media,No,0.5454545454545454,baja,1.0,1.0,1.0,1.0,1.8,1.875,1.1428571428571428,36.0
+P214,10972,False,18,Male,White/Caucasian,Yes,4,2-3 hr,More times than I can count,media,Yes,0.7272727272727273,baja,3.5,2.25,1.5,3.5,4.8,3.125,2.125,42.0
+P215,10948,False,18,Female,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,No,2.8181818181818183,alta,5.0,3.25,3.25,3.25,4.4,2.875,2.5,40.0
+P216,10698,False,18,Female,White/Caucasian,Yes,3,1-2 hr,11-15 times,media,No,0.2727272727272727,baja,4.0,3.0,1.25,4.75,4.2,2.875,2.375,45.0
+P217,10971,False,18,Female,White/Caucasian,Yes,2,15-30 min,3-5 times,baja,Yes,2.8181818181818183,alta,2.5,2.0,3.0,3.25,1.2,2.75,4.0,45.0
+P218,10976,False,18,Female,White/Caucasian,Yes,5,3-4 hr,11-15 times,alta,Yes,2.0,alta,4.0,3.5,3.25,4.25,3.8,3.5,3.0,31.0
+P219,10836,False,18,Female,White/Caucasian,Yes,1,0-15 min,Hardly ever,baja,No,0.9090909090909091,baja,1.5,2.5,1.5,3.25,3.0,3.125,2.375,44.0
+P220,10977,False,18,Female,White/Caucasian,Yes,4,2-3 hr,11-15 times,media,Yes,2.272727272727273,alta,5.0,3.0,1.5,2.25,2.2,4.625,2.0,30.0
+P221,10980,False,18,Female,White/Caucasian,Yes,1,0-15 min,Hardly ever,baja,Yes,1.0909090909090908,media,3.75,3.25,3.75,3.75,3.4,3.375,2.75,35.0
+P222,10821,False,18,Female,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,No,2.090909090909091,alta,4.0,1.0,2.25,2.75,3.8,3.5,2.375,52.0
+P223,10982,False,18,Female,White/Caucasian,Yes,2,15-30 min,1-2 times,baja,Yes,3.909090909090909,alta,5.0,4.0,4.0,4.0,2.6,4.375,1.75,35.0
+P224,10786,False,18,Female,White/Caucasian,Yes,2,15-30 min,1-2 times,baja,Yes,1.9090909090909092,media,4.0,2.75,2.5,3.75,3.6,2.875,2.75,38.0
+P225,10987,False,18,Female,White/Caucasian,Yes,7,5-6 hr,More times than I can count,alta,Yes,4.0,alta,4.0,1.25,1.5,3.25,3.2,2.875,3.0,32.0
+P226,10609,False,18,Female,White/Caucasian,Yes,4,2-3 hr,11-15 times,media,Yes,2.727272727272727,alta,1.0,1.75,1.75,4.0,3.0,2.75,3.375,25.0
+P227,10991,False,18,Female,Mixed,Yes,2,15-30 min,Hardly ever,baja,Yes,2.0,alta,4.75,1.0,2.0,2.0,2.8,3.125,1.875,32.0
+P228,10989,False,20,Female,Hispanic,Yes,3,1-2 hr,,media,Yes,3.909090909090909,alta,5.0,4.25,1.25,5.0,4.0,4.625,3.5,36.0
+P229,10995,False,18,Female,Hispanic,Yes,7,5-6 hr,5-10 times,alta,No,0.9090909090909091,baja,1.5,1.0,1.0,1.0,2.0,3.125,1.875,47.0
+P230,10997,False,18,Male,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,No,0.5454545454545454,baja,3.0,3.75,3.0,3.5,3.6,2.875,1.375,35.0
+P231,10957,False,19,Male,White/Caucasian,Yes,3,1-2 hr,11-15 times,media,Yes,1.3636363636363635,media,1.0,1.0,1.0,1.5,3.6,3.125,2.0,36.0
+P232,10961,False,18,Female,Mixed,Yes,3,1-2 hr,15-20 times,media,Yes,1.9090909090909092,media,3.0,3.75,1.75,4.0,3.8,3.25,2.875,37.0
+P233,10998,False,18,Female,White/Caucasian,Yes,3,1-2 hr,11-15 times,media,No,3.0,alta,4.0,2.0,2.0,3.75,3.2,4.0,3.375,32.0
+P234,10826,False,18,Female,White/Caucasian,Yes,2,15-30 min,11-15 times,baja,Yes,4.0,alta,5.0,4.75,2.75,4.25,3.4,3.875,3.375,32.0
+P236,10969,False,18,Female,White/Caucasian,Yes,3,1-2 hr,11-15 times,media,Yes,,,1.0,1.75,1.5,3.0,2.0,3.0,2.625,40.0
+P237,10666,False,18,Female,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,Yes,4.0,alta,2.5,3.75,5.0,3.75,2.4,4.125,3.125,25.0
+P238,11002,False,18,Female,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,No,2.909090909090909,alta,5.0,1.0,1.0,2.75,2.6,4.25,2.5,32.0
+P239,11003,False,19,Male,White/Caucasian,Yes,2,15-30 min,,baja,No,1.0,media,2.0,1.0,1.5,2.5,2.6,2.625,1.5,40.0
+P240,11005,False,19,Male,White/Caucasian,Yes,1,0-15 min,1-2 times,baja,,0.0,baja,1.0,1.0,1.0,1.0,1.0,1.875,1.0,45.0
+P241,11000,False,18,Male,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,Yes,0.36363636363636365,baja,1.5,1.0,1.0,3.25,2.8,2.625,2.0,41.0
+P242,11008,False,18,Female,White/Caucasian,Yes,4,2-3 hr,More times than I can count,media,Yes,3.0,alta,4.0,2.75,2.25,4.0,4.0,4.125,2.875,30.0
+P243,10635,False,18,Female,White/Caucasian,Yes,3,1-2 hr,15-20 times,media,Yes,0.0,baja,2.0,3.5,1.25,3.25,3.2,2.625,1.8571428571428572,42.0
+P244,10905,False,18,Female,Mixed,Yes,3,1-2 hr,11-15 times,media,Yes,4.0,alta,4.75,3.75,4.0,5.0,3.0,4.25,4.375,23.0
+P245,11010,False,18,Female,White/Caucasian,Yes,5,3-4 hr,11-15 times,alta,Yes,1.6363636363636365,media,4.0,2.0,3.0,4.0,3.8,3.75,2.75,43.0
+P246,11011,False,18,Female,White/Caucasian,Yes,6,4-5 hr,5-10 times,alta,Yes,3.0,alta,3.75,1.0,3.25,3.75,4.0,3.25,3.375,29.0
+P247,10973,False,18,Male,Black/African-American,Yes,3,1-2 hr,5-10 times,media,No,,,2.75,1.0,1.5,3.0,3.2,,,49.0
+P248,11012,False,18,Female,White/Caucasian,Yes,3,1-2 hr,More times than I can count,media,Yes,4.0,alta,5.0,3.0,4.0,4.5,2.4,4.5,4.75,22.0
+P249,10983,False,19,Female,White/Caucasian,Yes,5,3-4 hr,More times than I can count,alta,Yes,1.5,media,2.5,2.0,1.75,3.75,4.2,3.625,3.0,46.0
+P250,11016,False,18,Female,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,Yes,0.0,baja,2.5,1.5,2.5,3.5,3.8,3.0,2.25,53.0
+P251,10784,False,18,Male,White/Caucasian,Yes,2,15-30 min,1-2 times,baja,No,3.0,alta,3.0,2.0,3.25,,2.6,3.625,2.75,37.0
+P252,10670,False,18,Female,White/Caucasian,Yes,3,1-2 hr,15-20 times,media,Yes,3.090909090909091,alta,5.0,4.5,3.0,4.75,3.6,4.625,4.25,35.0
+P253,10847,False,18,Female,White/Caucasian,Yes,3,1-2 hr,,media,Yes,1.3,media,3.75,1.0,1.0,1.0,2.2,3.5,2.75,38.0
+P254,11019,False,20,Transgender,White/Caucasian,No,,,,,,1.0909090909090908,media,2.5,1.0,1.0,3.0,1.8,3.0,1.5714285714285714,38.0
+P255,10673,False,18,Female,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,Yes,1.0,media,4.0,3.5,1.75,3.25,3.0,3.0,2.25,29.0
+P256,10988,False,18,Male,White/Caucasian,Yes,3,1-2 hr,11-15 times,media,Yes,1.4545454545454546,media,2.0,1.0,1.5,3.5,4.2,3.0,3.25,32.0
+P257,11020,False,18,Female,White/Caucasian,Yes,6,4-5 hr,More times than I can count,alta,Yes,1.9090909090909092,media,5.0,1.0,1.5,5.0,4.2,3.625,3.375,29.0
+P258,10725,False,18,Female,White/Caucasian,Yes,2,15-30 min,5-10 times,baja,Yes,4.0,alta,5.0,3.5,1.5,5.0,3.4,3.75,4.0,17.0
+P259,10737,False,19,Female,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,Yes,2.8181818181818183,alta,3.25,1.75,2.0,4.5,4.6,4.0,2.5,37.0
+P260,10617,False,18,Female,Native American,Yes,12,10 or more hours,11-15 times,alta,Yes,4.0,alta,5.0,5.0,5.0,5.0,5.0,4.5,4.5,13.0
+P261,10752,False,19,Male,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,Yes,2.4545454545454546,alta,4.25,3.25,2.25,3.25,4.6,4.625,3.375,38.0
+P262,11024,False,18,Female,Mixed,Yes,6,4-5 hr,5-10 times,alta,Yes,2.090909090909091,alta,3.5,1.0,1.0,2.25,3.4,2.5,2.625,37.0
+P263,11025,False,18,Female,White/Caucasian,Yes,3,1-2 hr,More times than I can count,media,Yes,0.2727272727272727,baja,3.5,1.0,1.0,1.5,1.6,3.5,1.5,23.0
+P264,11026,False,18,Male,White/Caucasian,No,,,,,,0.6363636363636364,baja,2.0,4.0,3.0,3.25,2.8,3.75,,37.0
+P265,10715,False,18,Female,White/Caucasian,Yes,4,2-3 hr,5-10 times,media,Yes,2.0,alta,3.75,1.0,3.5,3.5,4.0,3.125,4.0,35.0
+P266,10636,False,19,Male,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,Yes,0.8181818181818182,baja,1.25,1.5,2.0,3.5,3.4,4.0,,40.0
+P267,10709,False,18,Female,White/Caucasian,Yes,3,1-2 hr,,media,Yes,3.6363636363636362,alta,5.0,4.5,4.0,5.0,5.0,3.75,2.625,55.0
+P268,10967,False,18,Female,Hispanic,No,,,,,,2.3636363636363638,alta,3.25,3.25,3.0,3.0,1.4,2.875,2.125,42.0
+P269,11027,False,18,Female,Hispanic,Yes,5,3-4 hr,11-15 times,alta,Yes,1.5454545454545454,media,3.5,1.0,2.0,4.75,3.0,4.5,2.625,38.0
+P270,10623,False,18,Male,Hispanic,Yes,4,2-3 hr,15-20 times,media,Yes,2.9,alta,4.0,3.0,3.0,4.5,4.8,2.875,2.75,44.0
+P271,11001,False,18,Male,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,,0.36363636363636365,baja,3.5,1.5,1.5,3.5,3.4,2.0,1.375,36.0
+P272,11028,False,21,Male,White/Caucasian,Yes,2,15-30 min,,baja,No,2.1818181818181817,alta,1.75,1.0,1.5,2.5,3.8,3.142857142857143,2.5714285714285716,43.0
+P273,11030,False,19,Female,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,No,2.909090909090909,alta,4.75,3.0,3.0,4.0,2.0,4.0,3.25,32.0
+P274,11029,False,19,Female,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,Yes,0.18181818181818182,baja,1.5,1.75,1.0,2.75,2.6,2.75,,37.0
+P275,11032,False,18,Female,White/Caucasian,Yes,4,2-3 hr,11-15 times,media,,1.5454545454545454,media,5.0,1.0,1.0,4.0,3.0,2.5,3.25,36.0
+P276,10896,False,18,Female,White/Caucasian,Yes,2,15-30 min,5-10 times,baja,Yes,2.0,alta,2.25,1.0,1.0,3.75,4.8,3.5,,36.0
+P277,10863,False,18,Male,White/Caucasian,Yes,2,15-30 min,3-5 times,baja,No,0.0,baja,1.0,1.0,1.0,2.5,3.2,2.75,1.8571428571428572,39.0
+P278,10931,False,19,Male,White/Caucasian,Yes,1,0-15 min,1-2 times,baja,Yes,1.0,media,3.5,1.25,2.0,3.0,3.8,3.625,1.875,41.0
+P279,11034,False,18,Male,White/Caucasian,Yes,2,15-30 min,1-2 times,baja,No,0.0,baja,1.0,1.0,1.0,1.5,2.0,2.0,1.875,42.0
+P280,10925,False,18,Male,White/Caucasian,Yes,2,15-30 min,11-15 times,baja,,0.0,baja,1.25,2.0,3.75,2.25,3.8,3.5,2.5,43.0
+P281,11036,False,20,Female,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,No,0.36363636363636365,baja,3.0,1.0,2.0,2.25,2.8,2.125,1.25,35.0
+P282,10990,False,18,Male,White/Caucasian,Yes,2,15-30 min,3-5 times,baja,Yes,0.18181818181818182,baja,3.25,1.25,1.5,2.25,3.0,3.375,2.2857142857142856,42.0
+P283,11046,False,19,Male,Hispanic,Yes,2,15-30 min,,baja,No,,,1.0,1.0,1.0,2.5,4.4,3.0,,46.0
+P284,10633,False,19,Male,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,No,1.2727272727272727,media,2.25,2.5,2.75,3.0,3.2,2.875,2.75,40.0
+P285,11052,False,18,Male,White/Caucasian,Yes,1,0-15 min,1-2 times,baja,No,1.2727272727272727,media,2.0,2.75,1.75,3.75,4.2,,3.375,50.0
+P286,10832,False,21,Male,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,No,2.3636363636363638,alta,2.75,2.0,2.75,3.0,3.6,3.125,2.375,37.0
+P287,11055,False,21,Male,White/Caucasian,Yes,2,15-30 min,1-2 times,baja,Yes,1.1818181818181819,media,2.0,3.25,2.0,2.75,3.0,3.25,2.125,35.0
+P288,11048,False,18,Male,White/Caucasian,Yes,3,1-2 hr,11-15 times,media,,4.0,alta,5.0,4.0,3.25,3.25,2.8,3.625,3.375,31.0
+P289,11056,False,18,Male,White/Caucasian,Yes,5,3-4 hr,More times than I can count,alta,Yes,0.45454545454545453,baja,1.0,2.5,1.0,3.0,2.4,3.25,2.125,51.0
+P290,11017,False,20,Male,White/Caucasian,Yes,2,15-30 min,3-5 times,baja,,0.0,baja,1.0,1.0,1.75,1.25,1.4,2.625,,54.0
+P291,11060,False,18,Male,White/Caucasian,Yes,3,1-2 hr,11-15 times,media,No,1.9090909090909092,media,1.0,2.0,3.25,3.25,4.6,3.5,2.375,49.0
+P292,11061,False,21,Male,White/Caucasian,Yes,4,2-3 hr,5-10 times,media,Yes,1.0,media,2.0,2.0,2.0,3.0,2.6,3.25,1.875,45.0
+P293,11062,False,18,Male,White/Caucasian,Yes,2,15-30 min,5-10 times,baja,Yes,2.0,alta,3.0,3.0,3.0,2.0,3.8,,,49.0
+P294,11063,False,18,Female,White/Caucasian,Yes,4,2-3 hr,3-5 times,media,Yes,3.0,alta,4.0,2.0,2.0,4.0,3.2,4.25,3.875,29.0
+P295,10852,False,18,Male,White/Caucasian,Yes,3,1-2 hr,More times than I can count,media,,2.3636363636363638,alta,1.0,3.5,2.25,2.25,2.0,4.0,2.0,43.0
+P296,10762,False,18,Male,White/Caucasian,Yes,2,15-30 min,5-10 times,baja,No,0.0,baja,2.0,1.25,2.0,2.5,3.6,2.625,3.0,35.0
+P297,11022,False,18,Male,White/Caucasian,Yes,3,1-2 hr,More times than I can count,media,No,2.6363636363636362,alta,4.0,3.0,2.0,4.0,3.0,4.25,4.285714285714286,24.0
+P299,11009,False,18,Male,White/Caucasian,Yes,2,15-30 min,3-5 times,baja,No,2.3636363636363638,alta,3.5,4.25,3.0,4.25,4.2,4.0,,30.0
+P300,10881,False,21,Male,White/Caucasian,Yes,2,15-30 min,3-5 times,baja,No,0.45454545454545453,baja,2.0,1.0,1.0,1.5,2.8,1.875,1.2857142857142858,35.0
+P301,10645,False,25,Male,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,No,0.0,baja,2.0,1.0,1.0,2.0,2.8,1.375,1.125,41.0
+P302,11072,False,23,Female,Hispanic,Yes,3,1-2 hr,3-5 times,media,Yes,3.8181818181818183,alta,4.0,4.0,2.0,3.75,2.8,4.25,3.5,49.0
+P303,11044,False,19,Female,White/Caucasian,Yes,3,1-2 hr,15-20 times,media,Yes,1.2727272727272727,media,3.75,1.0,1.25,,1.8,4.0,,37.0
+P304,11074,False,25,Male,White/Caucasian,No,,,,,,2.272727272727273,alta,3.5,3.75,2.25,3.25,3.6,3.125,2.625,22.0
+P305,10953,False,19,Female,White/Caucasian,Yes,6,4-5 hr,More times than I can count,alta,No,4.0,alta,5.0,1.75,2.5,4.75,3.8,4.125,3.625,26.0
+P306,10917,False,18,Female,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,Yes,1.0909090909090908,media,5.0,4.666666666666667,2.5,4.0,3.4,3.375,1.5,42.0
+P307,10951,False,18,Female,White/Caucasian,Yes,8,6-7 hr,11-15 times,alta,,0.0,baja,1.0,1.0,1.75,1.25,4.0,1.5,,50.0
+P308,10693,False,18,Female,White/Caucasian,Yes,3,1-2 hr,11-15 times,media,Yes,,,4.0,2.25,2.0,3.0,1.4,3.125,2.875,38.0
+P309,11023,False,18,Female,White/Caucasian,Yes,4,2-3 hr,11-15 times,media,No,1.6363636363636365,media,5.0,2.75,2.5,2.5,3.4,2.5,3.5,29.0
+P310,10934,False,19,Male,Mixed,Yes,3,1-2 hr,5-10 times,media,Yes,2.0,alta,2.75,2.0,2.25,2.75,4.0,3.25,2.125,39.0
+P311,10933,False,18,Female,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,Yes,2.0,alta,2.5,1.0,1.0,3.0,3.2,2.75,2.125,40.0
+P312,10667,False,19,Female,White/Caucasian,Yes,1,0-15 min,Hardly ever,baja,Yes,1.1818181818181819,media,4.5,2.5,1.25,2.5,2.6,3.875,3.0,32.0
+P313,10970,False,18,Female,White/Caucasian,Yes,3,1-2 hr,11-15 times,media,Yes,3.0,alta,1.0,1.75,2.25,4.5,2.6,4.625,3.375,31.0
+P314,11071,False,18,Male,Oriental,Yes,3,1-2 hr,3-5 times,media,No,1.0,media,1.0,1.0,1.0,3.0,3.4,2.0,2.0,34.0
+P315,10627,False,20,Male,Hispanic,Yes,3,1-2 hr,15-20 times,media,No,1.3636363636363635,media,4.5,1.5,2.75,2.25,4.0,2.5,2.125,32.0
+P316,11078,False,19,Male,White/Caucasian,Yes,1,0-15 min,1-2 times,baja,Yes,0.36363636363636365,baja,2.0,2.75,2.5,2.5,2.4,3.375,2.0,39.0
+P317,11057,False,18,Male,Mixed,Yes,2,15-30 min,5-10 times,baja,Yes,1.0909090909090908,media,4.0,2.25,2.5,3.5,3.8,3.375,2.0,37.0
+P318,10825,False,20,Male,White/Caucasian,Yes,2,15-30 min,3-5 times,baja,Yes,1.6363636363636365,media,2.5,2.5,1.75,3.0,3.2,3.75,3.0,31.0
+P319,11084,False,19,Male,White/Caucasian,Yes,5,3-4 hr,3-5 times,alta,No,2.0,alta,3.75,1.0,1.0,2.0,3.6,1.875,2.25,50.0
+P320,11085,False,22,Male,Hispanic,Yes,1,0-15 min,1-2 times,baja,No,0.0,baja,1.0,1.0,1.5,2.5,2.8,2.125,2.0,34.0
+P321,11089,False,18,Male,White/Caucasian,Yes,4,2-3 hr,3-5 times,media,No,0.2727272727272727,baja,2.25,1.0,2.0,3.0,4.4,2.25,,54.0
+P322,11080,False,18,Male,Hispanic,Yes,3,1-2 hr,11-15 times,media,Yes,,,2.0,2.75,2.5,2.25,3.6,3.0,1.7142857142857142,35.0
+P323,11095,False,20,Male,Black/African-American,Yes,3,1-2 hr,3-5 times,media,Yes,0.0,baja,1.0,1.0,1.0,2.5,4.4,3.2857142857142856,2.4285714285714284,40.0
+P324,10707,False,19,Male,White/Caucasian,Yes,4,2-3 hr,15-20 times,media,Yes,0.0,baja,1.0,1.0,1.0,1.0,1.0,1.75,1.375,33.0
+P325,10993,False,19,Female,Black/African-American,Yes,3,1-2 hr,3-5 times,media,Yes,0.0,baja,3.0,3.0,3.0,3.0,3.0,,,11.0
+P326,11093,False,19,Male,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,,2.090909090909091,alta,4.25,4.25,3.25,4.5,4.6,3.625,3.625,40.0
+P327,11097,False,19,Male,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,No,1.3636363636363635,media,4.0,1.0,1.0,2.5,4.0,2.625,,33.0
+P328,10619,False,18,Male,White/Caucasian,Yes,1,0-15 min,Hardly ever,baja,,3.1,alta,3.25,1.0,1.0,4.75,5.0,3.0,2.875,44.0
+P329,10907,False,21,Male,Mixed,Yes,1,0-15 min,1-2 times,baja,Yes,0.5454545454545454,baja,3.75,2.0,2.75,2.75,4.6,3.5,3.75,39.0
+P330,10663,False,24,Male,Mixed,Yes,2,15-30 min,Hardly ever,baja,No,3.0,alta,5.0,4.0,5.0,3.0,3.8,4.0,3.5,36.0
+P331,10833,False,18,Male,,Yes,3,1-2 hr,11-15 times,media,No,0.36363636363636365,baja,1.0,1.25,1.5,2.5,3.6,3.125,2.0,37.0
+P332,11108,False,18,Male,White/Caucasian,Yes,2,15-30 min,5-10 times,baja,No,,,1.75,2.25,1.0,2.0,2.8,2.2857142857142856,1.875,31.0
+P333,11109,False,20,Male,Hispanic,Yes,3,1-2 hr,3-5 times,media,Yes,2.0,alta,3.25,5.0,2.0,5.0,5.0,3.4285714285714284,,33.0
+P334,11112,False,20,Male,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,No,1.8181818181818181,media,2.5,3.5,3.75,3.25,3.2,2.375,2.375,33.0
+P335,11114,False,20,Male,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,No,0.7272727272727273,baja,1.5,1.0,1.75,1.75,3.0,2.875,,33.0
+P336,10974,False,18,Male,White/Caucasian,Yes,2,15-30 min,More times than I can count,baja,No,0.9090909090909091,baja,2.5,2.75,3.0,1.75,2.4,4.0,1.625,35.0
+P337,11122,False,18,Male,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,No,0.0,baja,1.0,1.0,2.25,1.5,1.0,1.7142857142857142,,37.0
+P338,10981,False,18,Male,White/Caucasian,Yes,4,2-3 hr,15-20 times,media,,1.3636363636363635,media,4.0,2.25,1.0,3.0,2.8,3.75,2.25,32.0
+P339,10733,False,19,Male,White/Caucasian,Yes,3,1-2 hr,,media,No,2.090909090909091,alta,5.0,5.0,5.0,5.0,5.0,3.0,3.0,35.0
+P340,11128,False,18,Male,White/Caucasian,No,,,,,,2.727272727272727,alta,1.0,1.0,2.0,2.5,4.2,2.875,2.0,50.0
+P341,11129,False,19,Male,Mixed,Yes,3,1-2 hr,,media,Yes,0.2727272727272727,baja,3.5,2.0,1.75,3.25,4.6,3.125,3.5,35.0
+P342,11135,False,22,Male,White/Caucasian,Yes,1,0-15 min,5-10 times,baja,No,2.1818181818181817,alta,1.0,1.0,1.0,2.75,2.4,3.25,1.75,44.0
+P344,10718,False,22,Male,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,Yes,1.2727272727272727,media,4.0,1.0,1.25,2.25,2.8,3.75,,37.0
+P345,11140,False,21,Male,White/Caucasian,No,,,,,,1.9090909090909092,media,2.75,2.5,2.0,2.75,3.4,3.0,2.5,38.0
+P346,10690,False,18,Male,White/Caucasian,Yes,2,15-30 min,1-2 times,baja,No,1.1818181818181819,media,3.75,1.0,2.0,2.75,3.2,2.125,2.25,35.0
+P347,11145,False,18,Male,Hispanic,Yes,4,2-3 hr,More times than I can count,media,Yes,2.8181818181818183,alta,5.0,5.0,4.25,4.0,4.0,3.875,2.125,48.0
+P348,11146,False,19,Male,White/Caucasian,Yes,3,1-2 hr,More times than I can count,media,No,2.3636363636363638,alta,3.5,3.5,3.75,2.5,2.2,2.75,3.5,44.0
+P349,11147,False,20,Male,Mixed,Yes,3,1-2 hr,5-10 times,media,No,0.0,baja,2.0,1.0,1.25,1.75,2.6,2.125,2.375,33.0
+P350,11152,False,25,Male,White/Caucasian,No,,,,,,0.6363636363636364,baja,3.0,1.0,2.0,4.0,3.0,1.875,1.625,41.0
+P351,11161,False,19,Male,Hispanic,Yes,2,15-30 min,1-2 times,baja,Yes,4.0,alta,4.75,2.0,4.5,5.0,3.4,4.625,5.0,29.0
+P352,11165,False,19,Male,Hispanic,Yes,3,1-2 hr,5-10 times,media,,1.7,media,3.25,2.75,2.25,2.0,4.0,,,30.0
+P353,10675,False,18,Male,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,Yes,0.09090909090909091,baja,4.25,3.0,4.0,3.0,4.6,3.625,3.125,42.0
+P354,11148,False,19,Male,White/Caucasian,Yes,3,1-2 hr,15-20 times,media,Yes,3.727272727272727,alta,3.0,2.5,1.75,1.75,4.8,4.625,2.875,36.0
+P355,11170,False,18,Male,White/Caucasian,Yes,4,2-3 hr,15-20 times,media,No,0.0,baja,3.0,1.0,1.0,2.0,3.4,3.5,1.375,39.0
+P356,11018,False,18,Male,White/Caucasian,Yes,1,0-15 min,3-5 times,baja,Yes,2.0,alta,3.0,3.0,3.0,2.75,3.0,3.0,3.0,33.0
+P357,11107,False,19,Male,Other,Yes,1,0-15 min,3-5 times,baja,No,0.45454545454545453,baja,1.5,1.5,1.0,,2.0,2.25,,52.0
+P358,10706,False,21,Male,Other,Yes,2,15-30 min,3-5 times,baja,No,2.6363636363636362,alta,2.0,3.75,3.0,3.75,2.8,4.25,3.375,38.0
+P359,11181,False,18,Male,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,No,1.3636363636363635,media,2.5,2.0,1.5,1.0,3.6,4.125,,32.0
+P360,11105,False,19,Male,Black/African-American,Yes,3,1-2 hr,5-10 times,media,Yes,2.727272727272727,alta,3.0,4.0,1.0,5.0,4.6,3.875,3.75,46.0
+P361,11182,False,19,Male,White/Caucasian,Yes,1,0-15 min,,baja,Yes,2.8181818181818183,alta,4.5,3.5,2.75,3.25,5.0,4.625,4.375,33.0
+P362,11143,False,19,Male,White/Caucasian,Yes,5,3-4 hr,11-15 times,alta,Yes,2.909090909090909,alta,4.75,2.25,2.0,,1.8,4.875,3.875,28.0
+P363,10965,False,20,Male,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,Yes,0.9090909090909091,baja,2.0,1.5,1.75,2.25,2.8,3.125,1.75,53.0
+P364,11087,False,19,Male,White/Caucasian,No,,,,,,0.5454545454545454,baja,1.25,1.5,1.0,3.0,4.2,2.125,2.625,47.0
+P365,11103,False,20,Male,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,No,1.6363636363636365,media,3.5,2.75,4.0,3.0,5.0,3.75,2.5,43.0
+P366,11077,False,19,Male,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,,1.3636363636363635,media,1.0,3.75,3.0,3.0,2.8,3.125,3.0,42.0
+P367,11194,False,18,Male,White/Caucasian,Yes,4,2-3 hr,More times than I can count,media,No,1.1,media,1.25,1.25,2.25,3.25,1.4,3.875,2.625,34.0
+P368,11196,False,18,Male,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,Yes,0.18181818181818182,baja,1.0,1.0,1.0,2.0,3.2,3.142857142857143,1.0,39.0
+P369,11176,False,18,Male,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,No,0.0,baja,3.0,3.0,3.0,3.0,3.0,2.25,4.0,33.0
+P370,11198,False,18,Male,Hispanic,Yes,5,3-4 hr,More times than I can count,alta,No,0.0,baja,1.0,1.5,1.5,4.0,3.0,3.875,2.75,47.0
+P371,11201,False,18,Male,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,,1.0,media,2.5,1.0,1.0,2.5,2.4,2.375,2.0,38.0
+P372,11091,False,18,Male,White/Caucasian,Yes,2,15-30 min,3-5 times,baja,No,1.4545454545454546,media,1.0,1.5,2.0,2.5,2.4,3.0,1.375,35.0
+P373,11202,False,18,Male,White/Caucasian,Yes,5,3-4 hr,More times than I can count,alta,Yes,1.0,media,1.0,3.0,2.5,2.5,4.0,3.875,2.75,39.0
+P374,11204,False,18,Male,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,No,1.3636363636363635,media,1.75,2.0,2.0,3.0,4.0,3.375,1.25,45.0
+P375,10719,False,21,Male,White/Caucasian,Yes,2,15-30 min,3-5 times,baja,Yes,0.0,baja,3.0,1.75,2.5,2.25,2.4,2.2857142857142856,2.2857142857142856,45.0
+P376,11210,False,18,Female,Mixed,Yes,2,15-30 min,1-2 times,baja,Yes,4.0,alta,4.0,2.0,2.5,3.5,2.8,2.875,4.375,42.0
+P377,11208,False,18,Male,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,No,0.09090909090909091,baja,2.75,3.5,4.25,2.75,4.2,1.25,2.375,44.0
+P378,11207,False,18,Male,White/Caucasian,Yes,4,2-3 hr,3-5 times,media,No,1.0,media,3.0,3.25,2.0,2.75,4.8,3.25,2.4285714285714284,37.0
+P379,11212,False,19,Female,White/Caucasian,Yes,12,10 or more hours,More times than I can count,alta,Yes,1.5454545454545454,media,5.0,5.0,5.0,5.0,4.2,2.2857142857142856,,54.0
+P380,11213,False,19,Male,Hispanic,Yes,4,2-3 hr,3-5 times,media,Yes,0.8181818181818182,baja,2.75,1.0,1.75,1.75,1.2,3.5,1.375,36.0
+P381,10628,False,21,Male,White/Caucasian,No,,,,,,0.0,baja,1.5,1.0,1.0,1.0,1.0,1.0,1.0,33.0
+P382,11211,False,18,Male,White/Caucasian,Yes,2,15-30 min,3-5 times,baja,No,0.45454545454545453,baja,2.25,1.0,1.0,3.5,4.2,3.25,2.125,46.0
+P383,11218,False,18,Male,White/Caucasian,Yes,3,1-2 hr,1-2 times,media,Yes,2.0,alta,3.0,3.0,3.0,3.0,3.0,3.0,3.0,33.0
+P384,11217,False,18,Female,White/Caucasian,Yes,1,0-15 min,1-2 times,baja,Yes,0.5454545454545454,baja,5.0,1.0,4.0,3.25,3.6,3.125,1.625,42.0
+P385,11215,False,20,Male,Mixed,Yes,3,1-2 hr,5-10 times,media,No,1.0,media,1.0,1.25,1.5,1.75,3.6,2.5,2.375,55.0
+P386,11219,False,20,Other,Mixed,Yes,6,4-5 hr,1-2 times,alta,Yes,2.272727272727273,alta,4.0,2.0,2.25,3.25,3.8,3.75,3.75,53.0
+P387,11189,False,20,Other,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,Yes,0.7272727272727273,baja,2.25,1.0,1.0,2.5,2.0,2.5,1.375,33.0
+P388,11221,False,18,Male,White/Caucasian,Yes,3,1-2 hr,15-20 times,media,Yes,2.0,alta,2.25,3.75,3.0,3.75,3.8,2.625,3.125,52.0
+P389,10727,False,18,Male,White/Caucasian,Yes,3,1-2 hr,1-2 times,media,No,0.0,baja,1.0,1.0,1.0,2.5,3.4,2.625,1.75,47.0
+P390,11227,False,18,Male,White/Caucasian,Yes,3,1-2 hr,11-15 times,media,Yes,3.0,alta,2.5,2.5,1.0,2.25,3.6,3.5,3.5,34.0
+P391,10631,False,18,Female,White/Caucasian,Yes,3,1-2 hr,11-15 times,media,Yes,1.4545454545454546,media,4.25,2.5,3.0,3.25,3.2,3.875,2.5,36.0
+P392,11225,False,18,Male,White/Caucasian,Yes,4,2-3 hr,15-20 times,media,Yes,3.0,alta,4.0,4.0,4.0,4.0,4.0,2.5,3.5,44.0
+P393,11094,False,18,Female,White/Caucasian,Yes,4,2-3 hr,5-10 times,media,Yes,2.0,alta,2.75,1.75,2.0,3.5,3.6,3.5,3.0,43.0
+P394,11101,False,19,Male,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,,2.272727272727273,alta,3.0,3.0,4.0,3.75,3.6,3.25,3.625,33.0
+P395,10695,False,18,Female,White/Caucasian,Yes,5,3-4 hr,11-15 times,alta,Yes,0.0,baja,1.0,1.0,1.0,2.0,2.2,2.875,2.5714285714285716,55.0
+P396,11186,False,20,Other,White/Caucasian,No,,,,,,0.0,baja,4.5,2.5,1.75,2.5,3.6,1.625,1.0,44.0
+P397,10677,False,18,Male,White/Caucasian,Yes,2,15-30 min,3-5 times,baja,No,1.3636363636363635,media,1.0,1.0,1.0,3.5,4.4,3.125,1.875,47.0
+P398,11185,False,19,Male,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,No,2.090909090909091,alta,1.0,2.5,1.5,3.25,3.8,3.875,2.625,35.0
+P399,11229,False,18,Male,White/Caucasian,Yes,6,4-5 hr,5-10 times,alta,Yes,2.1818181818181817,alta,4.0,2.5,2.0,4.25,4.6,3.375,2.625,50.0
+P400,11230,False,18,Female,Hispanic,Yes,6,4-5 hr,5-10 times,alta,Yes,1.4545454545454546,media,4.25,1.75,1.0,4.5,4.0,3.625,2.75,35.0
+P401,11236,False,22,Male,White/Caucasian,Yes,3,1-2 hr,3-5 times,media,No,0.6363636363636364,baja,2.0,1.0,1.5,1.75,5.0,3.5,2.625,45.0
+P402,11237,False,18,Female,White/Caucasian,Yes,3,1-2 hr,5-10 times,media,Yes,0.0,baja,1.0,1.0,1.0,1.0,1.0,3.0,,33.0
+P403,11239,False,18,Male,Black/African-American,Yes,2,15-30 min,11-15 times,baja,Yes,0.45454545454545453,baja,2.5,1.75,2.0,1.5,3.4,3.5,,34.0
+P404,11124,False,18,Male,White/Caucasian,Yes,3,1-2 hr,11-15 times,media,Yes,2.272727272727273,alta,2.75,2.0,1.5,2.5,4.0,3.125,2.875,35.0

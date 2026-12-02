@@ -5,7 +5,7 @@
 **Evidencia:** GA1-220501094-01-AA1-EV06 – Diagnosticar la calidad de datos: preparación, exploración y documentación
 **Fecha:** 4 de noviembre de 2026
 
-Todas las cifras de este informe provienen de [`notebooks/diagnostico_calidad.ipynb`](../notebooks/diagnostico_calidad.ipynb) y de las tablas que ese cuaderno exporta: [`tabla_estructural.csv`](tabla_estructural.csv) y [`tabla_calidad.csv`](tabla_calidad.csv).
+Todas las cifras de este informe provienen de [`notebooks/data_quality.ipynb`](../notebooks/data_quality.ipynb) y de las tablas que ese cuaderno exporta: [`tabla_estructural.csv`](tabla_estructural.csv) y [`tabla_calidad.csv`](tabla_calidad.csv).
 
 ---
 
