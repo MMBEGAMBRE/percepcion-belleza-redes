@@ -298,7 +298,38 @@ Siguiente paso: apartado 7
 
 ## 8. Informe analítico
 
-*Pendiente.*
+### Prompt 8.1
+
+| Campo | Registro |
+|---|---|
+| Herramienta y modelo | Claude Code (extensión de VS Code) · Claude Opus 5.5 |
+| Técnicas | Encadenamiento de prompts, Rol, Formato de salida, Restricciones, Autoverificación |
+| Objetivo | Redactar `reports/analytical_report.md` con los 10 apartados de la guía, exportarlo a PDF y comprobar que cada referencia APA 7 exista |
+| Evidencia | [`reports/analytical_report.md`](reports/analytical_report.md), `reports/analytical_report.pdf` y `scripts/build_report_pdf.py`; commit `docs: agregar el informe analítico` |
+
+**Prompt (literal):**
+
+```text
+Siguiente paso: apartado 8
+```
+
+**Contexto del encadenamiento:** el prompt remite al que me había propuesto el asistente:
+- **rol:** *"analista de datos que redacta un informe ejecutivo para directivos de bienestar universitario"*;
+- **formato de salida:** la estructura de 10 apartados de la guía;
+- **restricciones:** *"cada cifra debe estar en una salida del notebook; no inventes referencias: busca y confirma cada una (DOI o URL) antes de incluirla, e incluye a Claude como asistente de IA"*.
+
+**Verificación y ajustes:**
+
+- **Cifras:** cada cifra del informe sale de la tabla de evidencias (sección 6.1 del cuaderno) o de las salidas del Momento 5. El informe no tiene cifras propias.
+- **Referencias verificadas en internet una por una (búsqueda web del asistente):**
+  - **Engeln, Loach, Imundo y Zola (2020):** artículo en *Body Image, 34*, 38–45, doi:10.1016/j.bodyim.2020.04.007. Se confirmó que el artículo existe y que es distinto del conjunto de datos (que tiene otro orden de autores y otro título).
+  - **Hunter (2007):** *Computing in Science & Engineering, 9*(3), 90–95, doi:10.1109/MCSE.2007.55. Coincide con la página «Citing Matplotlib».
+  - **Waskom (2021):** *JOSS, 6*(60), 3021, doi:10.21105/joss.03021.
+  - **Virtanen et al. (2020):** *Nature Methods, 17*, 261–272. La primera búsqueda mostró listas de autores distintas, así que se consultó la página oficial «Citing SciPy». Los 19 primeros autores y el autor colectivo final (SciPy 1.0 Contributors) coinciden con el formato APA (19 autores, puntos suspensivos y el último).
+  - **pandas:** DOI de concepto 10.5281/zenodo.3509134, recomendado en la página oficial «Citing pandas». Se cita sin año (s. f.), porque es el registro general y no el de la versión 3.1.1.
+  - **Claude:** formato APA para modelos de lenguaje (empresa, año, nombre y versión, descriptor entre corchetes y URL), según el blog de estilo APA.
+- **Instrumentos:** la ficha de Pritchard en Mendeley se leyó completa. Menciona los constructos (autoobjetivación, interiorización y comparación de la apariencia), pero **no nombra los instrumentos**. Por eso el informe aclara que SATAQ-4, OBCS y PACS-R se deducen de las columnas.
+- **PDF:** no hay pandoc, así que se convirtió el Markdown a HTML con la librería `markdown` y se imprimió a PDF con Edge en modo headless. La primera versión mostraba las listas pegadas al párrafo anterior y la portada sin formato, porque esa librería exige una línea en blanco antes de cada lista y 4 espacios de sangría. Se corrigió con una función de adaptación en el script, revisando capturas de pantalla.
 
 ## 9. Versionamiento y documentación
 
