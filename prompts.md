@@ -360,7 +360,33 @@ Siguiente paso: apartado 9
 
 ## 10. Sustentación
 
-*Pendiente.*
+### Prompt 10.1
+
+| Campo | Registro |
+|---|---|
+| Herramienta y modelo | Claude Code (extensión de VS Code) · Claude Opus 5.5 |
+| Técnicas | Encadenamiento de prompts, Rol, Formato de salida, Few-shot, Restricciones |
+| Objetivo | Preparar 6 a 8 diapositivas con guion de 8 a 10 min, un ejemplo de la bitácora (prompt inicial → refinamiento → verificación) y las preguntas probables del instructor con su respuesta y la sección del cuaderno que la respalda |
+| Evidencia | Presentación de 8 diapositivas con notas del orador (Claude, descargable en PPTX o PDF); [`docs/sustentacion.md`](docs/sustentacion.md); commit `docs: preparar la sustentación` |
+
+**Prompt (literal):**
+
+```text
+Siguiente paso: apartado 10
+```
+
+**Contexto del encadenamiento:** el prompt remite al que me había propuesto el asistente:
+- **rol:** *"instructor del SENA que evalúa sustentaciones"*;
+- **formato de salida:** diapositivas, guion y lista de preguntas;
+- **few-shot:** un ejemplo de pregunta y respuesta: *"¿Por qué usaste Spearman y no Pearson? → Porque instagram_time_code es ordinal… (sección 5.2)"*;
+- **restricción:** *"Usa solo cifras del informe"*.
+
+**Verificación y ajustes:**
+
+- **Cifras:** cada cifra de las diapositivas (ρ ≈ 0,1 y ≈ 0,6, −0,30, p = 0,0009, −0,42, p = 0,12, 89,1 %, 78,6 %, p = 0,33, n = 42) está en el informe y en la tabla de evidencias.
+- **Error corregido:** la diapositiva del ejemplo decía «12 técnicas», pero el catálogo tiene 12 y en la bitácora se usaron 11, porque «Refinamiento iterativo» no se registró en ningún apartado. Se corrigió a 11.
+- **Respuestas:** para cada una de las 12 preguntas revisé que la sección del cuaderno indicada contenga el código o la salida que la respalda. Por ejemplo, `alternative="less"` en 5.3 y `bins=[0, 2, 4, 12]` en la función de agrupación de la EV07.
+- **Para practicar:** debo ensayar las respuestas con mis palabras, en especial qué significa un p-valor y por qué Spearman, porque la guía dice que lo que no pueda explicar no se tendrá en cuenta como logrado.
 
 ## 11. Depuración
 
