@@ -1,4 +1,4 @@
-# Bitácora de prompts — EV09
+# Bitácora de prompts – Proyecto final de ciencia de datos
 
 Registro del uso de asistentes de inteligencia artificial en la evidencia **GA1-220501094-01-AA1-EV09 — Proyecto final: informe analítico**. Se actualiza mientras avanza el proyecto, no al final.
 
@@ -6,7 +6,7 @@ Registro del uso de asistentes de inteligencia artificial en la evidencia **GA1-
 
 | Campo | Valor |
 |---|---|
-| Proyecto | Percepción de la belleza e influencia de las redes sociales |
+| Nombre del proyecto | Percepción de la belleza e influencia de las redes sociales |
 | Aprendiz | Maileth Begambre |
 | Programa | Tecnólogo en Análisis y Desarrollo de Software (ADSO), SENA |
 | Ficha | 3223873 |
@@ -14,26 +14,46 @@ Registro del uso de asistentes de inteligencia artificial en la evidencia **GA1-
 | Pregunta analítica | ¿Qué relación existe entre la frecuencia de exposición a contenido de belleza en redes sociales, la comparación de la apariencia con otras personas y los cambios que reportan los jóvenes de 18 a 25 años en su percepción de la belleza y sus preferencias de moda o maquillaje? |
 | Tipo de análisis | Descriptivo y exploratorio (diagnóstico en el experimento de Engeln) |
 | Datasets | Pritchard (2021), Engeln et al. (2020) y DANE ENTIC Hogares 2024 (procesados en `data/processed/`) |
-| Asistentes de IA | Claude Code (extensión de VS Code), modelo Claude Opus 5.5, Anthropic |
+| URL del repositorio | https://github.com/MMBEGAMBRE/percepcion-belleza-redes |
+| Asistentes de IA usados (nombre y versión o modelo) | Claude Code (extensión de VS Code), modelo Claude Opus 5.5, Anthropic |
 
-## Catálogo de técnicas
+## Índice
 
-Nombres que se usan en la columna **Técnicas** de cada registro. Se tomaron del material *Fundamentos y técnicas básicas de prompt engineering* y de la guía de la EV09.
+0. [Catálogo de técnicas de prompting](#0-catálogo-de-técnicas-de-prompting)
+- [Práctica del Momento 1: zero-shot frente a prompt mejorado](#práctica-del-momento-1-zero-shot-frente-a-prompt-mejorado)
+1. [Planteamiento: pregunta analítica y subpreguntas](#1-planteamiento-pregunta-analítica-y-subpreguntas)
+2. [Diccionario de datos y verificación del dataset](#2-diccionario-de-datos-y-verificación-del-dataset)
+3. [Carga y validación de los datos](#3-carga-y-validación-de-los-datos)
+4. [Análisis univariado](#4-análisis-univariado)
+5. [Análisis bivariado y por segmentos](#5-análisis-bivariado-y-por-segmentos)
+6. [Visualización de datos](#6-visualización-de-datos)
+7. [Hallazgos, respuesta a la pregunta y recomendaciones](#7-hallazgos-respuesta-a-la-pregunta-y-recomendaciones)
+8. [Informe analítico](#8-informe-analítico)
+9. [Versionamiento y documentación del repositorio](#9-versionamiento-y-documentación-del-repositorio)
+10. [Sustentación](#10-sustentación)
+11. [Depuración y corrección de errores](#11-depuración-y-corrección-de-errores)
+12. [Resumen y reflexión sobre el uso de la IA](#12-resumen-y-reflexión-sobre-el-uso-de-la-ia)
 
-| Técnica | En qué consiste | Cuándo conviene |
+---
+
+## 0. Catálogo de técnicas de prompting
+
+Catálogo de la plantilla oficial. Estos son los nombres que se usan en el campo «Técnicas» de cada registro. Un mismo prompt puede combinar varias.
+
+| Técnica | En qué consiste | Ejemplo breve |
 |---|---|---|
-| Zero-shot | Pedir la tarea sin ejemplos | Tareas simples o exploratorias |
-| Few-shot | Incluir uno o más ejemplos del resultado esperado | Cuando se necesita un estilo o formato exacto |
-| Rol | Asignar un papel al asistente («Eres un analista de datos…») | Para fijar el nivel técnico y el enfoque |
-| Instrucción explícita | Verbos de acción claros y pasos concretos | Tareas con varios requisitos |
-| Contexto estructurado | Dar el contexto del proyecto organizado (columnas, tipos, objetivo) | Siempre que la respuesta dependa de los datos |
-| Delimitadores | Separar instrucciones, datos y ejemplos con `"""`, `---` o etiquetas | Prompts largos o con datos pegados |
-| Formato de salida | Indicar la forma de la respuesta (tabla, lista, código, Markdown) | Cuando la salida se pega en el notebook o el informe |
-| Restricciones | Límites explícitos (solo pandas, no inventar cifras, máximo N palabras) | Para evitar respuestas genéricas o alucinaciones |
-| Paso a paso (chain of thought) | Pedir que razone o resuelva por etapas | Cálculos, depuración e interpretación |
-| Encadenamiento de prompts | Usar la salida de un prompt como entrada del siguiente | Tareas largas divididas en partes |
-| Refinamiento iterativo | Corregir o mejorar una respuesta anterior con un nuevo prompt | Cuando la primera versión no es suficiente |
-| Autoverificación (self-reflection) | Pedir al asistente que revise su propia respuesta contra criterios | Antes de aceptar código, cifras o referencias |
+| **Zero-shot** | Pedir la tarea directamente, sin ejemplos. | «Explica qué mide la desviación estándar.» |
+| **Few-shot** | Dar uno o varios ejemplos del resultado esperado para que la IA siga el patrón. | «Así redacté un hallazgo: […]. Redacta los demás con el mismo formato.» |
+| **Rol o persona** | Asignar a la IA un rol experto. | «Actúa como analista de datos senior…» |
+| **Contexto estructurado** | Dar la información necesaria: proyecto, pregunta, columnas, tipos de datos, objetivo. | «Mi dataset tiene estas columnas y tipos: […].» |
+| **Formato de salida** | Indicar cómo debe ser la respuesta: tabla, lista, código comentado, Markdown, extensión. | «Responde con una tabla de 4 columnas.» |
+| **Delimitadores** | Separar con marcas claras las instrucciones de los datos o el código. | «Revisa el código entre ```: […]» |
+| **Restricciones** | Poner límites explícitos: librerías permitidas, longitud, lo que no debe hacer. | «Usa solo Pandas y Matplotlib; no uses bucles for.» |
+| **Cadena de pensamiento (paso a paso)** | Pedir que razone o explique por etapas antes de concluir. | «Explica paso a paso por qué elegirías ese gráfico.» |
+| **Descomposición o encadenamiento de prompts** | Dividir una tarea grande en varios prompts sucesivos, cada uno sobre la salida del anterior. | Prompt 1: subpreguntas → Prompt 2: análisis de cada una. |
+| **Refinamiento iterativo** | Corregir o mejorar la respuesta anterior con instrucciones nuevas. | «Bien, pero agrega etiquetas a los ejes y la unidad.» |
+| **Autoverificación o crítica** | Pedir que la IA revise su propia respuesta o la tuya y señale errores. | «Revisa si esta interpretación se sostiene con estos resultados.» |
+| **Generación de alternativas** | Pedir varias opciones para comparar y elegir. | «Propón 3 formas de visualizar esta relación y sus ventajas.» |
 
 ## Cómo se registra cada prompt
 
@@ -84,7 +104,7 @@ print(media)
 | Campo | Registro |
 |---|---|
 | Herramienta y modelo | Claude Code (extensión de VS Code) · Claude Opus 5.5 |
-| Técnicas | Rol, Contexto estructurado, Restricciones, Formato de salida |
+| Técnicas | Rol o persona, Contexto estructurado, Restricciones, Formato de salida |
 | Objetivo | El mismo de P.1, pero con rol, contexto (DataFrame, columna, tipo, escala, nulos), restricciones y formato de salida |
 | Evidencia | Código ejecutado sobre `data/processed/pritchard_analysis.parquet`; coincide con la sección 4.2 del cuaderno |
 
@@ -124,7 +144,7 @@ media
 
 ---
 
-## 1. Planteamiento
+## 1. Planteamiento: pregunta analítica y subpreguntas
 
 ### Prompt 1.1
 
@@ -150,7 +170,7 @@ artificial» (GFPI-F-135 V04), pegado sin cambios como contenido delimitado.]
 | Campo | Registro |
 |---|---|
 | Herramienta y modelo | Claude Code (extensión de VS Code) · Claude Opus 5.5 |
-| Técnicas | Zero-shot, Encadenamiento de prompts |
+| Técnicas | Zero-shot, Descomposición o encadenamiento de prompts |
 | Objetivo | Saber qué falta en el repositorio para cumplir la EV09 y obtener una propuesta de subpreguntas |
 | Evidencia | Subpreguntas de la sección 3 del informe y del notebook (`notebooks/analytical_report.ipynb`, Momento 2) |
 
@@ -181,14 +201,14 @@ La advertencia: ningún dataset mide «preferencias de moda o maquillaje», así
 
 ---
 
-## 2. Diccionario de datos
+## 2. Diccionario de datos y verificación del dataset
 
 ### Prompt 2.1
 
 | Campo | Registro |
 |---|---|
 | Herramienta y modelo | Claude Code (extensión de VS Code) · Claude Opus 5.5 |
-| Técnicas | Rol, Encadenamiento de prompts |
+| Técnicas | Rol o persona, Descomposición o encadenamiento de prompts |
 | Objetivo | Elaborar el diccionario de datos de `pritchard_analysis` y `engeln_analysis` con variable, descripción, tipo en Pandas, tipo estadístico y unidad |
 | Evidencia | [`reports/data_dictionary.md`](reports/data_dictionary.md), commit `feat: agregar el diccionario de datos y cargar los datos procesados` |
 
@@ -208,14 +228,14 @@ Actúa como analista de datos senior que documenta datasets y el commit haslos e
 - **Nombres de instrumentos (SATAQ-4, OBCS, PANAS):** el asistente advirtió que los dedujo de los nombres de las columnas. Quedan pendientes de confirmar con la ficha de Mendeley antes de citarlos en el informe.
 - **Ajuste:** pedí que los commits se escriban en español.
 
-## 3. Carga y validación
+## 3. Carga y validación de los datos
 
 ### Prompt 3.1
 
 | Campo | Registro |
 |---|---|
 | Herramienta y modelo | Claude Code (extensión de VS Code) · Claude Opus 5.5 |
-| Técnicas | Encadenamiento de prompts, Instrucción explícita |
+| Técnicas | Descomposición o encadenamiento de prompts, Rol o persona, Restricciones |
 | Objetivo | Crear `notebooks/analytical_report.ipynb`, cargar los datasets procesados con rutas relativas y validar la carga contra el diccionario de datos |
 | Evidencia | `notebooks/analytical_report.ipynb`, secciones 3.1 a 3.5; commit `feat: agregar el diccionario de datos y cargar los datos procesados` |
 
@@ -242,7 +262,7 @@ Siguiente paso: apartado 3
 | Campo | Registro |
 |---|---|
 | Herramienta y modelo | Claude Code (extensión de VS Code) · Claude Opus 5.5 |
-| Técnicas | Encadenamiento de prompts, Few-shot, Restricciones, Formato de salida |
+| Técnicas | Descomposición o encadenamiento de prompts, Few-shot, Restricciones, Formato de salida |
 | Objetivo | Calcular las medidas de tendencia central y de dispersión y las frecuencias, graficar cada variable según su tipo e interpretar cada resultado |
 | Evidencia | `notebooks/analytical_report.ipynb`, Momento 4 (4.1 a 4.4) y Figuras 1 a 4; commit `feat: agregar el análisis univariado` |
 
@@ -267,14 +287,14 @@ Siguiente paso: apartado 4
 - **Funciones:** comprobé en la documentación oficial que existen `Series.value_counts(normalize=True)`, `Series.quantile`, `Series.skew`, `Axes.bar_label` y el parámetro `tick_labels` de `Axes.boxplot` (matplotlib ≥ 3.9).
 - **Ejemplo few-shot:** la mediana de 3,25 del ejemplo resultó coincidir con la salida real de `media_pressure`.
 
-## 5. Análisis bivariado
+## 5. Análisis bivariado y por segmentos
 
 ### Prompt 5.1
 
 | Campo | Registro |
 |---|---|
 | Herramienta y modelo | Claude Code (extensión de VS Code) · Claude Opus 5.5 |
-| Técnicas | Encadenamiento de prompts, Paso a paso (chain of thought), Autoverificación |
+| Técnicas | Descomposición o encadenamiento de prompts, Cadena de pensamiento (paso a paso), Autoverificación o crítica |
 | Objetivo | Responder SP2 a SP5 con `groupby()`, `agg()`, `crosstab()` y `pivot_table()`, correlaciones, pruebas de hipótesis y análisis de atípicos |
 | Evidencia | `notebooks/analytical_report.ipynb`, Momento 5 (5.1 a 5.4); commit `feat: agregar el análisis bivariado y por segmentos` |
 
@@ -299,14 +319,14 @@ Siguiente paso: apartados 5 y 6
 - **Elección de pruebas:** contrasté en la documentación de SciPy que `stats.kruskal`, `stats.spearmanr`, `stats.wilcoxon`, `stats.mannwhitneyu(alternative="less")` y `stats.ttest_ind(equal_var=False)` existen y hacen lo que se dice. Elegí pruebas no paramétricas porque las escalas son promedios de ítems ordinales.
 - **Atípicos:** se comprobó que la dirección del efecto de Instagram no depende de los atípicos (mediana −0,17 y Mann-Whitney basada en rangos). Su media, en cambio, sí es sensible (de −0,18 a −0,08 sin atípicos), y eso quedó escrito en la interpretación.
 
-## 6. Visualización
+## 6. Visualización de datos
 
 ### Prompt 6.1
 
 | Campo | Registro |
 |---|---|
 | Herramienta y modelo | Claude Code (extensión de VS Code) · Claude Opus 5.5 |
-| Técnicas | Encadenamiento de prompts, Instrucción explícita, Restricciones |
+| Técnicas | Descomposición o encadenamiento de prompts, Restricciones |
 | Objetivo | Graficar cada relación con el tipo de gráfica adecuado (tabla de la EV08), con título, ejes con unidad, leyenda y fuente, y guardar cada figura con `plt.savefig()` en `reports/figures/` |
 | Evidencia | Figuras 1 a 10 en `reports/figures/`; commit `feat: exportar las figuras del informe` |
 
@@ -336,14 +356,14 @@ Siguiente paso: apartados 5 y 6
 - **Colores:** la exposición, que es ordinal, usa un solo tono de azul de claro a oscuro. Las condiciones, que son nominales, usan colores distintos y fijos. Las correlaciones usan una paleta divergente, con gris en 0.
 - **Gráfico de líneas:** el dataset no tiene una variable de tiempo, así que el gráfico de líneas se usó para la medición antes y después de Engeln (Figura 9).
 
-## 7. Hallazgos
+## 7. Hallazgos, respuesta a la pregunta y recomendaciones
 
 ### Prompt 7.1
 
 | Campo | Registro |
 |---|---|
 | Herramienta y modelo | Claude Code (extensión de VS Code) · Claude Opus 5.5 |
-| Técnicas | Encadenamiento de prompts, Delimitadores, Formato de salida, Restricciones, Autoverificación |
+| Técnicas | Descomposición o encadenamiento de prompts, Delimitadores, Formato de salida, Restricciones, Autoverificación o crítica |
 | Objetivo | Responder cada subpregunta y la pregunta analítica, redactar 3 a 5 hallazgos, al menos 3 recomendaciones, y las limitaciones y próximos pasos, **solo con los resultados reales** |
 | Evidencia | `notebooks/analytical_report.ipynb`, Momento 6 (6.1 a 6.6); commit `feat: agregar los hallazgos y las recomendaciones` |
 
@@ -373,7 +393,7 @@ Siguiente paso: apartado 7
 | Campo | Registro |
 |---|---|
 | Herramienta y modelo | Claude Code (extensión de VS Code) · Claude Opus 5.5 |
-| Técnicas | Encadenamiento de prompts, Rol, Formato de salida, Restricciones, Autoverificación |
+| Técnicas | Descomposición o encadenamiento de prompts, Rol o persona, Formato de salida, Restricciones, Autoverificación o crítica |
 | Objetivo | Redactar `reports/analytical_report.md` con los 10 apartados de la guía, exportarlo a PDF y comprobar que cada referencia APA 7 exista |
 | Evidencia | [`reports/analytical_report.md`](reports/analytical_report.md), `reports/analytical_report.pdf` y `scripts/build_report_pdf.py`; commit `docs: agregar el informe analítico` |
 
@@ -401,14 +421,14 @@ Siguiente paso: apartado 8
 - **Instrumentos:** la ficha de Pritchard en Mendeley se leyó completa. Menciona los constructos (autoobjetivación, interiorización y comparación de la apariencia), pero **no nombra los instrumentos**. Por eso el informe aclara que SATAQ-4, OBCS y PACS-R se deducen de las columnas.
 - **PDF:** no hay pandoc, así que se convirtió el Markdown a HTML con la librería `markdown` y se imprimió a PDF con Edge en modo headless. La primera versión mostraba las listas pegadas al párrafo anterior y la portada sin formato, porque esa librería exige una línea en blanco antes de cada lista y 4 espacios de sangría. Se corrigió con una función de adaptación en el script, revisando capturas de pantalla.
 
-## 9. Versionamiento y documentación
+## 9. Versionamiento y documentación del repositorio
 
 ### Prompt 9.1
 
 | Campo | Registro |
 |---|---|
 | Herramienta y modelo | Claude Code (extensión de VS Code) · Claude Opus 5.5 |
-| Técnicas | Encadenamiento de prompts, Formato de salida, Restricciones |
+| Técnicas | Descomposición o encadenamiento de prompts, Formato de salida, Restricciones |
 | Objetivo | Actualizar el `README.md` con la descripción y la pregunta, el resumen de resultados con 2 figuras, la estructura del repositorio, las instrucciones de reproducción y el enlace a la bitácora |
 | Evidencia | [`README.md`](README.md); commit `docs: actualizar el README con los resultados y las instrucciones` |
 
@@ -438,7 +458,7 @@ Siguiente paso: apartado 9
 | Campo | Registro |
 |---|---|
 | Herramienta y modelo | Claude Code (extensión de VS Code) · Claude Opus 5.5 |
-| Técnicas | Encadenamiento de prompts, Rol, Formato de salida, Few-shot, Restricciones |
+| Técnicas | Descomposición o encadenamiento de prompts, Rol o persona, Formato de salida, Few-shot, Restricciones |
 | Objetivo | Preparar 6 a 8 diapositivas con guion de 8 a 10 min, un ejemplo de la bitácora (prompt inicial → refinamiento → verificación) y las preguntas probables del instructor con su respuesta y la sección del cuaderno que la respalda |
 | Evidencia | Presentación de 8 diapositivas con notas del orador (Claude, descargable en PPTX o PDF); [`docs/sustentacion.md`](docs/sustentacion.md); commit `docs: preparar la sustentación` |
 
@@ -457,18 +477,18 @@ Siguiente paso: apartado 10
 **Verificación y ajustes:**
 
 - **Cifras:** cada cifra de las diapositivas (ρ ≈ 0,1 y ≈ 0,6, −0,30, p = 0,0009, −0,42, p = 0,12, 89,1 %, 78,6 %, p = 0,33, n = 42) está en el informe y en la tabla de evidencias.
-- **Error corregido:** la diapositiva del ejemplo decía «12 técnicas», pero el catálogo tiene 12 y en la bitácora se usaron 11, porque «Refinamiento iterativo» no se registró en ningún apartado. Se corrigió a 11.
+- **Error corregido:** la diapositiva del ejemplo decía «12 técnicas», pero el catálogo tiene 12 y en la bitácora se usaron 11, porque «Refinamiento iterativo» no se registró en ningún apartado. Se corrigió a 11. Después, al ajustar la bitácora a la plantilla oficial, «Instrucción explícita» se reclasificó porque no está en su catálogo, y el total quedó en **10 de 12**; la diapositiva se actualizó a 10.
 - **Respuestas:** para cada una de las 12 preguntas revisé que la sección del cuaderno indicada contenga el código o la salida que la respalda. Por ejemplo, `alternative="less"` en 5.3 y `bins=[0, 2, 4, 12]` en la función de agrupación de la EV07.
 - **Para practicar:** debo ensayar las respuestas con mis palabras, en especial qué significa un p-valor y por qué Spearman, porque la guía dice que lo que no pueda explicar no se tendrá en cuenta como logrado.
 
-## 11. Depuración
+## 11. Depuración y corrección de errores
 
 ### Prompt 11.1
 
 | Campo | Registro |
 |---|---|
 | Herramienta y modelo | Claude Code (extensión de VS Code) · Claude Opus 5.5 |
-| Técnicas | Encadenamiento de prompts, Contexto estructurado, Delimitadores, Paso a paso (chain of thought), Restricciones |
+| Técnicas | Descomposición o encadenamiento de prompts, Contexto estructurado, Delimitadores, Cadena de pensamiento (paso a paso), Restricciones |
 | Objetivo | Entender por qué Windows bloquea `jupyter execute` y `pyreadstat`, y encontrar una forma de ejecutar el cuaderno de principio a fin **sin desactivar la seguridad del equipo** |
 | Evidencia | Instrucciones de ejecución del `README.md`; cuaderno reejecutado con `nbconvert` (35/35 celdas, 0 errores); commit `docs: registrar la depuración del entorno de ejecución` |
 
@@ -500,15 +520,69 @@ Siguiente paso: apartado 11
 
 ---
 
-## 12. Cierre
+## 12. Resumen y reflexión sobre el uso de la IA
 
-### Prompt 12.1
+### 12.1 Técnicas usadas por apartado
+
+| Apartado | Zero-shot | Few-shot | Rol | Contexto | Formato | Delimitadores | Restricciones | Paso a paso | Encadenamiento | Iterativo | Autoverificación | Alternativas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1. Planteamiento | X |  |  | X |  | X |  |  | X |  |  |  |
+| 2. Diccionario de datos |  |  | X |  |  |  |  |  | X |  |  |  |
+| 3. Carga y validación |  |  | X |  |  |  | X |  | X |  |  |  |
+| 4. Análisis univariado |  | X |  |  | X |  | X |  | X |  |  |  |
+| 5. Análisis bivariado |  |  |  |  |  |  |  | X | X |  | X |  |
+| 6. Visualización |  |  |  |  |  |  | X |  | X |  |  |  |
+| 7. Hallazgos |  |  |  |  | X | X | X |  | X |  | X |  |
+| 8. Informe |  |  | X |  | X |  | X |  | X |  | X |  |
+| 9. Repositorio |  |  |  |  | X |  | X |  | X |  |  |  |
+| 10. Sustentación |  | X | X |  | X |  | X |  | X |  |  |  |
+| 11. Depuración |  |  |  | X |  | X | X | X | X |  |  |  |
+
+**Técnicas distintas aplicadas:** 10 de las 12 del catálogo (la guía pide al menos 6): zero-shot, few-shot, rol o persona, contexto estructurado, formato de salida, delimitadores, restricciones, cadena de pensamiento, encadenamiento de prompts y autoverificación.
+
+**Lectura de la matriz:**
+- **Encadenamiento de prompts:** está en todos los apartados, porque la mayoría de mis prompts fueron cortos («Siguiente paso: apartado N») y remitían a un prompt detallado que el asistente proponía.
+- **Refinamiento iterativo y generación de alternativas:** no los apliqué como prompts propios. Las correcciones las hizo el asistente después de mis verificaciones y quedaron en 12.2.
+- **Práctica del Momento 1 y prompt de la reflexión:** no están en la matriz porque no son apartados. Usaron zero-shot, rol, contexto estructurado, restricciones, formato de salida y encadenamiento.
+
+### 12.2 Errores de la IA que detectaste
+
+| Apartado | Qué respondió mal la IA | Cómo lo detectaste | Cómo lo corregiste |
+|---|---|---|---|
+| 3. Carga y validación | El código usaba `DataFrame.stack().between(1, 5)` para validar rangos. En pandas 3, `stack()` conserva los nulos y la validación fallaba aunque los datos estuvieran bien | Al ejecutar el cuaderno: `AssertionError` | Agregar `.dropna()` antes de `between()` |
+| 4. Análisis univariado | Histogramas con bins de 0,25 que no coincidían con los pasos de las escalas (1/11 en PACS-R, 1/6 en BISS): mostraban huecos y picos falsos | Al revisar visualmente las Figuras 2 y 4 | Bins alineados con el paso de cada escala |
+| 4. Análisis univariado | El ejemplo few-shot del prompt propuesto traía una cifra (mediana 3,25) antes de calcularla | Al contrastar con la salida: coincidió, pero pudo no hacerlo | Regla: los ejemplos few-shot se marcan como ilustrativos y toda cifra se toma de la salida |
+| 5. Análisis bivariado | La regla de atípicos marcaba −1,33 como atípico, aunque está justo en el límite (−4/3), por la precisión de los decimales en la computadora | La lista de atípicos incluía un valor igual al límite | Tolerancia de 1e-9 en la comparación |
+| 5. Análisis bivariado | La primera lectura de la Figura 5 («más exposición, más presión») no tenía en cuenta la composición por género | Autoverificación: Kruskal-Wallis no significativo y tabla de género por exposición | La interpretación se reescribió señalando el género como variable de confusión |
+| 6. Visualización | El eje y de la Figura 9 (4,83–5,17) exageraba una diferencia de 0,18 puntos | Revisión visual de la figura | Eje fijado en 4,5–5,5 |
+
+### 12.3 Reflexión final
+
+> *Borrador redactado con Claude a partir de mi prompt (ver «Prompt de la reflexión», al final de esta sección) y basado en los hechos de esta bitácora. Lo revisé y lo apruebo como mío.*
+
+**1. ¿En qué apartados te ayudó más la IA y por qué?**
+
+Me ayudó más en el análisis bivariado (5), la visualización (6) y el informe (8). Son los apartados con más código y redacción, y ahí la IA ahorró más tiempo: propuso las pruebas estadísticas (Spearman, Kruskal-Wallis, Mann-Whitney), generó las 10 figuras y armó el informe con sus referencias. Pero su mayor aporte no fue la velocidad, sino la autoverificación del apartado 5: al pedirle revisar los n y señalar resultados débiles, la Figura 5, que parecía decir «más exposición, más presión», se reinterpretó, porque Kruskal-Wallis no fue significativo y el grupo de exposición alta es 78,6 % mujeres.
+
+**2. ¿Qué técnica de prompting te dio mejores resultados? Da un ejemplo de cómo cambió la respuesta al aplicarla.**
+
+El contexto estructurado combinado con restricciones y formato de salida. En la práctica del Momento 1, el prompt zero-shot («Dame el código para calcular la media de una columna») devolvió un código genérico con nombres inventados (`datos.csv`, `nombre_columna`) que no corría en mi cuaderno. Al agregar rol, el nombre y el tipo de mi columna (`media_pressure`, float64, escala 1 a 5, 1 nulo), la restricción de usar solo pandas y el formato de la respuesta, el código se ejecutó a la primera y dio 3,21, la misma media del cuaderno. El modelo era el mismo: lo que cambió fue el prompt.
+
+**3. ¿Qué decisiones del proyecto tomaste tú y no la IA?**
+
+La pregunta analítica (EV02) y la elección de las fuentes (EV03): Pritchard y Engeln como datasets de análisis y el DANE solo como contexto, sin publicar sus microdatos porque no tienen licencia abierta. En la EV06 decidí cargar los archivos `.sav` con sus códigos y no promediar códigos ordinales, y esa regla se mantuvo en esta evidencia. También decidí que los commits fueran en español, revisé cada figura y cada cifra antes de aceptarla y aprobé o rechacé las correcciones que me proponía el asistente.
+
+**4. ¿Qué aprendiste sobre la forma de pedirle cosas a un asistente de IA?**
+
+Que un prompt corto como «Siguiente paso: apartado 5» funcionó porque se encadenaba a un prompt detallado, con rol, restricciones y autoverificación: la técnica estaba en el contexto, no en la longitud. También aprendí que pedir «no inventes cifras» no basta: hay que construir una tabla de evidencias que conecte cada número con una salida. Mi principal límite fue escribir pocos prompts propios y apoyarme en los que me proponía el asistente. La próxima vez redactaría yo los prompts completos y avanzaría por pasos más pequeños, para entender mejor cada decisión.
+
+#### Prompt de la reflexión
 
 | Campo | Registro |
 |---|---|
 | Herramienta y modelo | Claude Code (extensión de VS Code) · Claude Opus 5.5 |
-| Técnicas | Zero-shot, Encadenamiento de prompts, Restricciones |
-| Objetivo | Redactar un borrador de la reflexión final (12.3) a partir de lo ocurrido en el proyecto |
+| Técnicas | Zero-shot, Descomposición o encadenamiento de prompts, Restricciones |
+| Objetivo | Redactar un borrador de la reflexión final (12.3) a partir de lo ocurrido en el proyecto. Después se reorganizó para responder una por una las 4 preguntas de la plantilla oficial |
 | Evidencia | Sección 12.3; commit `docs: completar la bitácora de prompts y la reflexión sobre la IA` |
 
 **Prompt (literal):**
@@ -521,54 +595,25 @@ Reflexión final de la sección 12 de la bitácora, de 5 a 8 líneas hazlo tu
 
 **Verificación y ajustes:** el asistente advirtió que la reflexión debe ser mía, porque el instructor puede preguntar por ella. Por eso la redactó solo con hechos registrados en esta bitácora: los errores de la sección 12.2 y la forma real en que se escribieron los prompts. Revisé que cada afirmación corresponda a un registro: el género (5.1), el eje de la Figura 9 (6.1), los bins (4.1) y la tabla de evidencias (7.1).
 
-### 12.1 Matriz de técnicas por apartado
+**Ajuste a la plantilla oficial:** cuando recibí la plantilla oficial de Classroom, el asistente señaló que la reflexión no respondía una por una sus 4 preguntas. Le respondí literalmente:
 
-| Técnica | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | Total |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Zero-shot | ✔ | | | | | | | | | | | ✔ | 2 |
-| Few-shot | | | | ✔ | | | | | | ✔ | | | 2 |
-| Rol | | ✔ | | | | | | ✔ | | ✔ | | | 3 |
-| Instrucción explícita | | | ✔ | | | ✔ | | | | | | | 2 |
-| Contexto estructurado | ✔ | | | | | | | | | | ✔ | | 2 |
-| Delimitadores | ✔ | | | | | | ✔ | | | | ✔ | | 3 |
-| Formato de salida | | | | ✔ | | | ✔ | ✔ | ✔ | ✔ | | | 5 |
-| Restricciones | | | | ✔ | | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | 8 |
-| Paso a paso (chain of thought) | | | | | ✔ | | | | | | ✔ | | 2 |
-| Encadenamiento de prompts | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | 12 |
-| Refinamiento iterativo | | | | | | | | | | | | | 0 |
-| Autoverificación (self-reflection) | | | | | ✔ | | ✔ | ✔ | | | | | 3 |
+```text
+sí, hazlos y mueve la v1.0.0
+```
 
-**Técnicas distintas aplicadas:** 11 de las 12 del catálogo (la guía pide al menos 6).
+La reflexión se reorganizó en los 4 párrafos de la plantilla con los mismos hechos. Lo único nuevo es la respuesta a la pregunta 2, que toma el ejemplo de la práctica del Momento 1 (P.1 frente a P.2). Revisé que la respuesta a la pregunta 3 solo nombre decisiones que tomé yo en esta evidencia o en las anteriores.
 
-**Lectura de la matriz:**
-- **Encadenamiento de prompts:** está en todos los apartados, porque la mayoría de mis prompts fueron cortos («Siguiente paso: apartado N») y remitían a un prompt detallado que el asistente proponía.
-- **Refinamiento iterativo:** no lo apliqué como prompt propio. Las correcciones las hizo el asistente tras mis verificaciones y quedaron en 12.2.
+### 12.4 Conversaciones completas (opcional)
 
-### 12.2 Errores de la IA detectados
+| Apartado | Enlace o archivo |
+|---|---|
+| 1 a 11 | No se adjuntan. Las conversaciones se hicieron en Claude Code (VS Code) y no tienen enlace compartido; los prompts literales y el contexto de cada encadenamiento están registrados en esta bitácora. |
 
-| # | Apartado | Error | Cómo se detectó | Corrección |
-|---|---|---|---|---|
-| 1 | 3. Carga y validación | El código usaba `DataFrame.stack().between(1, 5)` para validar rangos. En pandas 3, `stack()` conserva los nulos y la validación fallaba aunque los datos estuvieran bien | Al ejecutar el cuaderno: `AssertionError` | Agregar `.dropna()` antes de `between()` |
-| 2 | 4. Análisis univariado | Histogramas con bins de 0,25 que no coincidían con los pasos de las escalas (1/11 en PACS-R, 1/6 en BISS): mostraban huecos y picos falsos | Al revisar visualmente las Figuras 2 y 4 | Bins alineados con el paso de cada escala |
-| 3 | 4. Análisis univariado | El ejemplo few-shot del prompt propuesto traía una cifra (mediana 3,25) antes de calcularla | Al contrastar con la salida: coincidió, pero pudo no hacerlo | Regla: los ejemplos few-shot se marcan como ilustrativos y toda cifra se toma de la salida |
-| 4 | 5. Análisis bivariado | La regla de atípicos marcaba −1,33 como atípico, aunque está justo en el límite (−4/3), por la precisión de los decimales en la computadora | La lista de atípicos incluía un valor igual al límite | Tolerancia de 1e-9 en la comparación |
-| 5 | 5. Análisis bivariado | La primera lectura de la Figura 5 («más exposición, más presión») no tenía en cuenta la composición por género | Autoverificación: Kruskal-Wallis no significativo y tabla de género por exposición | La interpretación se reescribió señalando el género como variable de confusión |
-| 6 | 6. Visualización | El eje y de la Figura 9 (4,83–5,17) exageraba una diferencia de 0,18 puntos | Revisión visual de la figura | Eje fijado en 4,5–5,5 |
+### 12.5 Declaración de uso responsable
 
-### 12.3 Reflexión final
+Declaro que los prompts registrados en esta bitácora son los que usé realmente. Verifiqué el código, las cifras y las referencias generadas con IA, y puedo explicar cada parte del proyecto durante la sustentación.
 
-> *Borrador redactado con Claude a partir de mi prompt 12.1, basado en los hechos de esta bitácora. Lo revisé antes de entregarlo.*
-
-Usar Claude en todo el proyecto me mostró que la IA acelera mucho el código, las gráficas y la redacción, pero que su valor depende de verificar lo que entrega. Los errores más importantes no fueron de sintaxis, sino de interpretación:
-- la primera lectura de la Figura 5 sugería que más exposición daba más presión, y solo la autoverificación (Kruskal-Wallis y la tabla por género) mostró que la diferencia se confundía con el género;
-- el eje de la Figura 9 exageraba un cambio de 0,18 puntos;
-- los histogramas mostraban huecos que no existían en los datos.
-
-Aprendí que un prompt corto como «Siguiente paso: apartado 5» funcionó porque se encadenaba a un prompt detallado, con rol, restricciones y autoverificación: la técnica estaba en el contexto, no en la longitud. También vi que pedir «no inventes cifras» no basta: hay que construir una tabla de evidencias que conecte cada número con una salida. Mi principal límite fue escribir pocos prompts propios y apoyarme en los que me proponía el asistente. La próxima vez redactaría yo los prompts completos y avanzaría por pasos más pequeños, para entender mejor cada decisión.
-
-### 12.4 Declaración de uso responsable
-
-Declaro que:
+En detalle:
 
 1. **Asistente utilizado:** usé Claude (Anthropic, modelo Claude Opus 5.5), desde Claude Code en VS Code, como apoyo en los 11 apartados del proyecto. Lo cité en APA 7 en las referencias del informe.
 2. **Registro:** los prompts registrados en esta bitácora son los textos literales que envié. Cuando un prompt fue corto y remitía a una propuesta del asistente, lo indiqué en «Contexto del encadenamiento».
@@ -580,3 +625,5 @@ Declaro que:
    - cada referencia bibliográfica se buscó en internet y se confirmó con su DOI o URL.
 5. **Errores de la IA:** los que detecté están documentados en la sección 12.2, con su corrección.
 6. **Responsabilidad:** soy responsable de las decisiones, el código, las cifras y las conclusiones que entrego, y puedo explicarlas en la sustentación.
+
+**Nombre del aprendiz:** Maileth Begambre **Fecha:** 2 de diciembre de 2026
