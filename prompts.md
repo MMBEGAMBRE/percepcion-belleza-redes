@@ -268,7 +268,33 @@ Siguiente paso: apartados 5 y 6
 
 ## 7. Hallazgos
 
-*Pendiente.*
+### Prompt 7.1
+
+| Campo | Registro |
+|---|---|
+| Herramienta y modelo | Claude Code (extensión de VS Code) · Claude Opus 5.5 |
+| Técnicas | Encadenamiento de prompts, Delimitadores, Formato de salida, Restricciones, Autoverificación |
+| Objetivo | Responder cada subpregunta y la pregunta analítica, redactar 3 a 5 hallazgos, al menos 3 recomendaciones, y las limitaciones y próximos pasos, **solo con los resultados reales** |
+| Evidencia | `notebooks/analytical_report.ipynb`, Momento 6 (6.1 a 6.6); commit `feat: agregar los hallazgos y las recomendaciones` |
+
+**Prompt (literal):**
+
+```text
+Siguiente paso: apartado 7
+```
+
+**Contexto del encadenamiento:** el prompt remite al que me había propuesto el asistente, que cumple la indicación de la guía de entregarle a la IA los resultados reales:
+- **Delimitadores:** un bloque `"""` con las cifras reales de SP2 a SP5, copiadas de las salidas del cuaderno.
+- **Formato de salida:** respuesta por subpregunta, un párrafo para la pregunta principal, hallazgos con *qué / evidencia / implicación*, recomendaciones, y limitaciones y próximos pasos.
+- **Restricción:** *"No agregues cifras que no estén en el bloque o en las salidas del notebook"*.
+- **Autoverificación:** *"verifica que cada recomendación esté ligada a un hallazgo concreto"*.
+
+**Verificación y ajustes:**
+
+- **Tabla de evidencias (6.1):** se agregó una tabla que reúne con código las cifras citadas en los hallazgos (porcentajes, ρ, cambios en BISS y p-valores) a partir de los objetos ya calculados. Comparé cada cifra del texto con esa tabla. Por ejemplo, 95,15 % se redondea a 95,2 % y −0,4231 a −0,42.
+- **Recomendaciones:** las 5 tienen una columna «Hallazgo» que las liga a H1–H5. Revisé que ninguna dependa de datos de moda o maquillaje, que no se midieron, ni de efectos a largo plazo, que no se probaron.
+- **Límites de la respuesta:** la respuesta a la pregunta analítica deja explícito lo que **no** se puede responder (preferencias de moda o maquillaje) y que el efecto de Instagram es pequeño y de corto plazo.
+- **Ajuste:** en H2, la idea de que "repetido a diario puede acumularse" se marcó como **hipótesis no probada**, para no presentarla como un resultado.
 
 ## 8. Informe analítico
 
