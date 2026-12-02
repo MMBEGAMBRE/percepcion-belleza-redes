@@ -341,7 +341,40 @@ Siguiente paso: apartado 8
 
 ## 11. Depuración
 
-*Pendiente.* Se registran aquí los errores de código resueltos con ayuda de la IA.
+### Prompt 11.1
+
+| Campo | Registro |
+|---|---|
+| Herramienta y modelo | Claude Code (extensión de VS Code) · Claude Opus 5.5 |
+| Técnicas | Encadenamiento de prompts, Contexto estructurado, Delimitadores, Paso a paso (chain of thought), Restricciones |
+| Objetivo | Entender por qué Windows bloquea `jupyter execute` y `pyreadstat`, y encontrar una forma de ejecutar el cuaderno de principio a fin **sin desactivar la seguridad del equipo** |
+| Evidencia | Instrucciones de ejecución del `README.md`; cuaderno reejecutado con `nbconvert` (35/35 celdas, 0 errores); commit `docs: registrar la depuración del entorno de ejecución` |
+
+**Prompt (literal):**
+
+```text
+Siguiente paso: apartado 11
+```
+
+**Contexto del encadenamiento:** el prompt remite al que me había propuesto el asistente. Incluía:
+- los mensajes de error exactos entre `"""` (`[WinError 4551] Una directiva de Control de aplicaciones bloqueó este archivo` y `ImportError: DLL load failed while importing _readstat_parser`);
+- el contexto (Windows 11, Python 3.14, `.venv`);
+- la petición de explicar paso a paso;
+- la restricción de no desactivar la seguridad.
+
+**Diagnóstico (paso a paso):**
+1. **Qué dice el error:** `WinError 4551` significa que la política de integridad de código de Windows impidió cargar un archivo.
+2. **Qué política es:** se leyó el registro `HKLM\SYSTEM\CurrentControlSet\Control\CI\Policy`. `VerifiedAndReputablePolicyState = 1` indica que **Smart App Control está activo en modo de aplicación**: bloquea binarios sin firma digital y sin reputación conocida.
+3. **Qué archivos bloquea:** se leyeron los eventos 3033/3077 del registro `Microsoft-Windows-CodeIntegrity/Operational`. Bloqueó `jupyter-execute.exe` (un lanzador que pip genera en cada instalación, por eso no tiene firma), `pyreadstat\_readstat_parser.pyd` y algunas DLL opcionales de `pyarrow` y `scipy`.
+4. **Qué funciona:** se probaron los imports uno por uno. `scipy.stats`, `scipy.sparse` y `pyarrow.parquet` cargan bien. `pyreadstat` sigue bloqueado.
+5. **Solución:** `python -m nbconvert --to notebook --execute --inplace notebooks/analytical_report.ipynb` ejecuta el cuaderno dentro de `python.exe`, que está firmado, sin usar el lanzador bloqueado. **Resultado: 35 de 35 celdas ejecutadas y 0 errores.** En VS Code, **Run All** también funciona, porque usa el kernel `ipykernel` con `python.exe`.
+
+**Verificación y ajustes:**
+
+- **Diagnóstico con evidencia:** no se aceptó una explicación genérica; el diagnóstico salió del registro y de los eventos reales de Windows.
+- **Sin desactivar la seguridad:** se descartó apagar Smart App Control, porque baja la seguridad del equipo y Windows no permite volver a encenderlo sin reinstalar el sistema.
+- **Notebooks de la EV06/EV07:** como leen `.sav` con `pyreadstat`, en este equipo no se pueden reejecutar. Se documentó la alternativa: otro equipo, GitHub Codespaces o Google Colab. **No afecta a la EV09**, que lee los `.parquet` procesados.
+- **Comprobación del cuaderno:** después de reejecutarlo con `nbconvert`, se comparó con la versión anterior. El `git diff` solo mostró marcas de tiempo de ejecución: las salidas son las mismas.
 
 ---
 
