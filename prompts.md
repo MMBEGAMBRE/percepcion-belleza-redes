@@ -333,7 +333,30 @@ Siguiente paso: apartado 8
 
 ## 9. Versionamiento y documentación
 
-*Pendiente.*
+### Prompt 9.1
+
+| Campo | Registro |
+|---|---|
+| Herramienta y modelo | Claude Code (extensión de VS Code) · Claude Opus 5.5 |
+| Técnicas | Encadenamiento de prompts, Formato de salida, Restricciones |
+| Objetivo | Actualizar el `README.md` con la descripción y la pregunta, el resumen de resultados con 2 figuras, la estructura del repositorio, las instrucciones de reproducción y el enlace a la bitácora |
+| Evidencia | [`README.md`](README.md); commit `docs: actualizar el README con los resultados y las instrucciones` |
+
+**Prompt (literal):**
+
+```text
+Siguiente paso: apartado 9
+```
+
+**Contexto del encadenamiento:** el prompt remite al que me había propuesto el asistente. Pedía las cinco secciones de la guía, incluir el problema de Smart App Control con su solución, conservar más cortas las secciones de la EV06 y la EV07, y la restricción: *"No pongas cifras que no estén en el informe"*.
+
+**Verificación y ajustes:**
+
+- **Cifras:** cada cifra del resumen de resultados (ρ 0,07–0,11 y 0,56–0,62, −0,30, p = 0,0009, −0,42, 78,6 % y 89,1 %) aparece en el informe y en la tabla de evidencias del cuaderno.
+- **Instrucciones:** comprobé que el comando del paso 2 (`python -m nbconvert …`) es el mismo que funcionó en el apartado 11, y que las rutas de las 2 figuras existen en `reports/figures/`.
+- **Etiquetas:** con `git tag` comprobé que en el repositorio existen `v0.1` a `v0.8` y `v1.0` antes de describirlas en la tabla de versiones.
+- **Orden de los commits:** la tabla sigue el orden real del historial. El README se hizo antes de completar la bitácora, porque la reflexión final la escribo yo al cierre.
+- **Pendiente de este apartado:** fusionar `feature/analytical-report` en `develop` y `develop` en `main`, y crear la etiqueta `v1.0.0`. Se registra en la sección 12 cuando esté hecho.
 
 ## 10. Sustentación
 
