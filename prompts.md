@@ -113,11 +113,57 @@ La advertencia: ningún dataset mide «preferencias de moda o maquillaje», así
 
 ## 2. Diccionario de datos
 
-*Pendiente.*
+### Prompt 2.1
+
+| Campo | Registro |
+|---|---|
+| Herramienta y modelo | Claude Code (extensión de VS Code) · Claude Opus 5.5 |
+| Técnicas | Rol, Encadenamiento de prompts |
+| Objetivo | Elaborar el diccionario de datos de `pritchard_analysis` y `engeln_analysis` con variable, descripción, tipo en Pandas, tipo estadístico y unidad |
+| Evidencia | [`reports/data_dictionary.md`](reports/data_dictionary.md), commit `feat: agregar el diccionario de datos y cargar los datos procesados` |
+
+**Prompt (literal):**
+
+```text
+Actúa como analista de datos senior que documenta datasets y el commit haslos en español
+```
+
+**Contexto del encadenamiento:** el asistente me había propuesto un prompt más largo, con contexto, delimitadores, formato de salida, restricciones y autoverificación. Envié una versión corta que conserva solo el **rol**, porque el resto del contexto ya estaba en la conversación. El asistente usó como especificación el formato y las restricciones del prompt propuesto: tabla por dataset, no inventar descripciones, marcar "por verificar" y revisar sus propias dudas.
+
+**Verificación y ajustes:**
+
+- **Tipos y rangos:** el asistente sacó los `dtypes`, nulos, mínimos y máximos con código, en vez de suponerlos. Comparé la tabla con esas salidas.
+- **Etiquetas:** las de `instagram_time`, `instagram_visits`, `condition` y `appearance_thoughts` coinciden con `codebook_clean.csv`.
+- **`physical_attractiveness`:** quedó "por verificar", porque ninguna fuente del proyecto la describe. No se usará en el análisis.
+- **Nombres de instrumentos (SATAQ-4, OBCS, PANAS):** el asistente advirtió que los dedujo de los nombres de las columnas. Quedan pendientes de confirmar con la ficha de Mendeley antes de citarlos en el informe.
+- **Ajuste:** pedí que los commits se escriban en español.
 
 ## 3. Carga y validación
 
-*Pendiente.*
+### Prompt 3.1
+
+| Campo | Registro |
+|---|---|
+| Herramienta y modelo | Claude Code (extensión de VS Code) · Claude Opus 5.5 |
+| Técnicas | Encadenamiento de prompts, Instrucción explícita |
+| Objetivo | Crear `notebooks/analytical_report.ipynb`, cargar los datasets procesados con rutas relativas y validar la carga contra el diccionario de datos |
+| Evidencia | `notebooks/analytical_report.ipynb`, secciones 3.1 a 3.5; commit `feat: agregar el diccionario de datos y cargar los datos procesados` |
+
+**Prompt (literal):**
+
+```text
+Siguiente paso: apartado 3
+```
+
+**Contexto del encadenamiento:** el prompt remite al que me había propuesto el asistente en su respuesta anterior. Ese prompt tenía rol, pasos numerados (importar, cargar con `pathlib`, validar con `shape`, `dtypes` e `info()`, y comparar con el diccionario usando `assert`), la restricción de no modificar los datos y una interpretación después de cada salida.
+
+**Verificación y ajustes:**
+
+- **Ejecución:** ejecuté el cuaderno completo. `shape` da 392 × 22 en Pritchard y 307 × 15 en Engeln, y los 37 tipos coinciden con el diccionario.
+- **Funciones:** comprobé en la documentación oficial que `pd.read_parquet`, `DataFrame.info` y `Series.between` existen.
+- **Error detectado (ver 12.2):** la primera versión del `assert` de rangos fallaba. Usaba `stack().between(...)`, y en pandas 3 `stack()` ya no descarta los nulos, así que `NaN.between()` daba `False`. Se corrigió con `stack().dropna()`.
+- **Entorno:** el Control de aplicaciones de Windows bloquea el comando `jupyter execute`. El cuaderno se ejecutó con `nbclient` desde Python, y también corre con **Run All** en VS Code.
+- **`requirements.txt`:** se actualizó con `matplotlib`, `seaborn` y `scipy`.
 
 ## 4. Análisis univariado
 
@@ -161,7 +207,9 @@ La advertencia: ningún dataset mide «preferencias de moda o maquillaje», así
 
 ### 12.2 Errores de la IA detectados
 
-*Pendiente.*
+| # | Apartado | Error | Cómo se detectó | Corrección |
+|---|---|---|---|---|
+| 1 | 3. Carga y validación | El código usaba `DataFrame.stack().between(1, 5)` para validar rangos. En pandas 3, `stack()` conserva los nulos y la validación fallaba aunque los datos estuvieran bien | Al ejecutar el cuaderno: `AssertionError` | Agregar `.dropna()` antes de `between()` |
 
 ### 12.3 Reflexión final
 
