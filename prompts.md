@@ -50,7 +50,77 @@ Nombres que se usan en la columna **Técnicas** de cada registro. Se tomaron del
 
 ## Práctica del Momento 1: zero-shot frente a prompt mejorado
 
-> *Pendiente:* comparar un prompt zero-shot que pide calcular la media de una columna con una versión mejorada que agrega rol, contexto (nombres y tipos de las columnas), restricciones y formato de salida.
+### Prompt P.1: versión zero-shot
+
+| Campo | Registro |
+|---|---|
+| Herramienta y modelo | Claude Code (extensión de VS Code) · Claude Opus 5.5 |
+| Técnicas | Zero-shot |
+| Objetivo | Obtener el código que calcula la media de una columna, sin dar contexto |
+
+**Prompt (literal):**
+
+```text
+Dame el código para calcular la media de una columna
+```
+
+**Respuesta (literal):**
+
+```python
+import pandas as pd
+
+df = pd.read_csv("datos.csv")      # carga tus datos
+media = df["nombre_columna"].mean()
+print(media)
+```
+
+**Lo que noté en la respuesta:**
+- **Es genérica:** usa nombres inventados (`datos.csv`, `nombre_columna`) y supone un CSV, aunque mis datos están en Parquet.
+- **No sirve sin adaptarla:** no se puede copiar y ejecutar tal cual en mi cuaderno.
+- **Sí es útil en un punto:** avisa que `mean()` ignora los nulos y que una columna no numérica debe convertirse primero.
+
+### Prompt P.2: versión mejorada
+
+| Campo | Registro |
+|---|---|
+| Herramienta y modelo | Claude Code (extensión de VS Code) · Claude Opus 5.5 |
+| Técnicas | Rol, Contexto estructurado, Restricciones, Formato de salida |
+| Objetivo | El mismo de P.1, pero con rol, contexto (DataFrame, columna, tipo, escala, nulos), restricciones y formato de salida |
+| Evidencia | Código ejecutado sobre `data/processed/pritchard_analysis.parquet`; coincide con la sección 4.2 del cuaderno |
+
+**Prompt (literal):**
+
+```text
+Eres un analista de datos que usa pandas. Tengo el DataFrame pritchard con la columna
+media_pressure (float64, escala 1 a 5, 1 nulo). Escribe el código para calcular su media
+ignorando los nulos, redondeada a 2 decimales. Restricción: solo pandas, sin bucles.
+Formato: un bloque de código y una línea que explique el resultado.
+```
+
+**Respuesta (literal):**
+
+```python
+media = pritchard["media_pressure"].mean(skipna=True).round(2)
+media
+```
+
+> `mean(skipna=True)` promedia los 391 valores válidos sin contar el nulo, y `round(2)` deja el resultado con 2 decimales.
+
+**Verificación y ajustes:**
+- **Ejecución:** ejecuté el código con mis datos y dio `3.21`, con 391 valores válidos y 1 nulo. Es la misma media que muestra el cuaderno (sección 4.2).
+- **Documentación:** `Series.mean(skipna=True)` y el método `round()` existen en la documentación oficial de pandas.
+
+### Comparación de las dos respuestas
+
+| Aspecto | P.1: zero-shot | P.2: mejorado |
+|---|---|---|
+| Nombres | Inventados (`df`, `datos.csv`, `nombre_columna`) | Los míos (`pritchard`, `media_pressure`) |
+| Carga de datos | Supone un CSV que no existe | No la repite: usa el DataFrame que ya tengo |
+| Nulos | Lo menciona como nota | Explícito en el código (`skipna=True`) y cuenta cuántos valores usa (391) |
+| Formato | Libre | El pedido: un bloque de código y una línea de explicación |
+| ¿Se ejecuta tal cual en mi cuaderno? | **No**, hay que adaptarlo | **Sí**, dio 3,21 a la primera |
+
+**Conclusión:** el modelo y la tarea fueron los mismos. Lo que cambió fue la calidad del prompt. Al agregar rol, contexto de mis columnas, restricciones y formato de salida, la respuesta pasó de genérica a directamente utilizable y verificable.
 
 ---
 
