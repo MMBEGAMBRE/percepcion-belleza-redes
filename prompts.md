@@ -199,11 +199,72 @@ Siguiente paso: apartado 4
 
 ## 5. Análisis bivariado
 
-*Pendiente.*
+### Prompt 5.1
+
+| Campo | Registro |
+|---|---|
+| Herramienta y modelo | Claude Code (extensión de VS Code) · Claude Opus 5.5 |
+| Técnicas | Encadenamiento de prompts, Paso a paso (chain of thought), Autoverificación |
+| Objetivo | Responder SP2 a SP5 con `groupby()`, `agg()`, `crosstab()` y `pivot_table()`, correlaciones, pruebas de hipótesis y análisis de atípicos |
+| Evidencia | `notebooks/analytical_report.ipynb`, Momento 5 (5.1 a 5.4); commit `feat: agregar el análisis bivariado y por segmentos` |
+
+**Prompt (literal):**
+
+```text
+Siguiente paso: apartados 5 y 6
+```
+
+**Contexto del encadenamiento:** el prompt remite al que me había propuesto el asistente. Ese prompt pedía cuatro pasos numerados (uno por subpregunta), que explicara qué prueba estadística usaba y por qué, y una **autoverificación**: *"Antes de interpretar, revisa que los n de cada grupo y las cifras coincidan con las salidas, y dime si algún resultado es débil (grupo pequeño, correlación baja o p > 0,05)"*.
+
+**Verificación y ajustes:**
+
+- **Coincidencia con la EV07:** se agregó un `assert` que compara los porcentajes de la SP2 con los indicadores I1 a I4 guardados en `project_indicators.csv`. Coinciden.
+- **La autoverificación cambió la conclusión de la SP2.** Las barras (Figura 5) sugerían que la exposición alta aumenta la presión, pero:
+  - Kruskal-Wallis no es significativo (p = 0,31 y p = 0,33);
+  - el grupo alto es 78,6 % mujeres;
+  - dentro de cada género, la presión no cambia con la exposición.
+
+  Esto no aparecía en el README de la EV07 y lo registré como hallazgo.
+- **Resultados débiles señalados:** Instagram frente a Facebook (Mann-Whitney p = 0,12), el control al límite (p = 0,049), el ideal delgado por exposición (p = 0,065) y el grupo de exposición alta pequeño (n = 42).
+- **Elección de pruebas:** contrasté en la documentación de SciPy que `stats.kruskal`, `stats.spearmanr`, `stats.wilcoxon`, `stats.mannwhitneyu(alternative="less")` y `stats.ttest_ind(equal_var=False)` existen y hacen lo que se dice. Elegí pruebas no paramétricas porque las escalas son promedios de ítems ordinales.
+- **Atípicos:** se comprobó que la dirección del efecto de Instagram no depende de los atípicos (mediana −0,17 y Mann-Whitney basada en rangos). Su media, en cambio, sí es sensible (de −0,18 a −0,08 sin atípicos), y eso quedó escrito en la interpretación.
 
 ## 6. Visualización
 
-*Pendiente.*
+### Prompt 6.1
+
+| Campo | Registro |
+|---|---|
+| Herramienta y modelo | Claude Code (extensión de VS Code) · Claude Opus 5.5 |
+| Técnicas | Encadenamiento de prompts, Instrucción explícita, Restricciones |
+| Objetivo | Graficar cada relación con el tipo de gráfica adecuado (tabla de la EV08), con título, ejes con unidad, leyenda y fuente, y guardar cada figura con `plt.savefig()` en `reports/figures/` |
+| Evidencia | Figuras 1 a 10 en `reports/figures/`; commit `feat: exportar las figuras del informe` |
+
+**Prompt (literal):** el mismo del prompt 5.1:
+
+```text
+Siguiente paso: apartados 5 y 6
+```
+
+**Figuras producidas:** 10 figuras de 7 tipos (la guía pide al menos 5 figuras de 3 tipos):
+
+| Tipo | Figuras |
+|---|---|
+| Barras | 1 y 10 |
+| Histograma | 2 y 4 |
+| Boxplot | 3 y 8 |
+| Barras agrupadas | 5 |
+| Mapa de calor | 6 |
+| Dispersión | 7 |
+| Líneas | 9 |
+
+**Verificación y ajustes:**
+
+- **Revisión visual:** abrí cada PNG antes de interpretarla y verifiqué que tuviera título, ejes con unidad, leyenda cuando hay más de una serie y fuente.
+- **Escala de la Figura 9:** en la primera versión el eje y iba de 4,83 a 5,17, y eso hacía ver enorme un cambio de 0,18 puntos. Se fijó en 4,5–5,5 para no exagerar.
+- **Leyenda de la Figura 8:** tapaba un punto atípico y se movió por encima del gráfico.
+- **Colores:** la exposición, que es ordinal, usa un solo tono de azul de claro a oscuro. Las condiciones, que son nominales, usan colores distintos y fijos. Las correlaciones usan una paleta divergente, con gris en 0.
+- **Gráfico de líneas:** el dataset no tiene una variable de tiempo, así que el gráfico de líneas se usó para la medición antes y después de Engeln (Figura 9).
 
 ## 7. Hallazgos
 
@@ -238,6 +299,11 @@ Siguiente paso: apartado 4
 | # | Apartado | Error | Cómo se detectó | Corrección |
 |---|---|---|---|---|
 | 1 | 3. Carga y validación | El código usaba `DataFrame.stack().between(1, 5)` para validar rangos. En pandas 3, `stack()` conserva los nulos y la validación fallaba aunque los datos estuvieran bien | Al ejecutar el cuaderno: `AssertionError` | Agregar `.dropna()` antes de `between()` |
+| 2 | 4. Análisis univariado | Histogramas con bins de 0,25 que no coincidían con los pasos de las escalas (1/11 en PACS-R, 1/6 en BISS): mostraban huecos y picos falsos | Al revisar visualmente las Figuras 2 y 4 | Bins alineados con el paso de cada escala |
+| 3 | 4. Análisis univariado | El ejemplo few-shot del prompt propuesto traía una cifra (mediana 3,25) antes de calcularla | Al contrastar con la salida: coincidió, pero pudo no hacerlo | Regla: los ejemplos few-shot se marcan como ilustrativos y toda cifra se toma de la salida |
+| 4 | 5. Análisis bivariado | La regla de atípicos marcaba −1,33 como atípico, aunque está justo en el límite (−4/3), por la precisión de los decimales en la computadora | La lista de atípicos incluía un valor igual al límite | Tolerancia de 1e-9 en la comparación |
+| 5 | 5. Análisis bivariado | La primera lectura de la Figura 5 («más exposición, más presión») no tenía en cuenta la composición por género | Autoverificación: Kruskal-Wallis no significativo y tabla de género por exposición | La interpretación se reescribió señalando el género como variable de confusión |
+| 6 | 6. Visualización | El eje y de la Figura 9 (4,83–5,17) exageraba una diferencia de 0,18 puntos | Revisión visual de la figura | Eje fijado en 4,5–5,5 |
 
 ### 12.3 Reflexión final
 
