@@ -426,7 +426,10 @@ Siguiente paso: apartado 9
 - **Instrucciones:** comprobé que el comando del paso 2 (`python -m nbconvert …`) es el mismo que funcionó en el apartado 11, y que las rutas de las 2 figuras existen en `reports/figures/`.
 - **Etiquetas:** con `git tag` comprobé que en el repositorio existen `v0.1` a `v0.8` y `v1.0` antes de describirlas en la tabla de versiones.
 - **Orden de los commits:** la tabla sigue el orden real del historial. El README se hizo antes de completar la bitácora, porque la reflexión final la escribo yo al cierre.
-- **Pendiente de este apartado:** fusionar `feature/analytical-report` en `develop` y `develop` en `main`, y crear la etiqueta `v1.0.0`. Se registra en la sección 12 cuando esté hecho.
+- **Cierre del versionamiento:**
+  - se fusionó `feature/analytical-report` en `develop` (commit `chore: integrar feature/analytical-report en develop`) y `develop` en `main` (`release: entrega EV09 - informe analítico con apoyo de IA`);
+  - se creó la etiqueta anotada `v1.0.0` sobre `main`;
+  - las tres ramas y la etiqueta se publican en GitHub con `git push`.
 
 ## 10. Sustentación
 
