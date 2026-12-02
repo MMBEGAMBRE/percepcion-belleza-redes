@@ -167,7 +167,35 @@ Siguiente paso: apartado 3
 
 ## 4. Análisis univariado
 
-*Pendiente.*
+### Prompt 4.1
+
+| Campo | Registro |
+|---|---|
+| Herramienta y modelo | Claude Code (extensión de VS Code) · Claude Opus 5.5 |
+| Técnicas | Encadenamiento de prompts, Few-shot, Restricciones, Formato de salida |
+| Objetivo | Calcular las medidas de tendencia central y de dispersión y las frecuencias, graficar cada variable según su tipo e interpretar cada resultado |
+| Evidencia | `notebooks/analytical_report.ipynb`, Momento 4 (4.1 a 4.4) y Figuras 1 a 4; commit `feat: agregar el análisis univariado` |
+
+**Prompt (literal):**
+
+```text
+Siguiente paso: apartado 4
+```
+
+**Contexto del encadenamiento:** el prompt remite al que me había propuesto el asistente. Ese prompt incluía:
+- la lista de variables cuantitativas (con `describe()` y las medidas de tendencia y dispersión) y cualitativas (con `value_counts()` y `value_counts(normalize=True)`);
+- el tipo de gráfica para cada tipo de variable;
+- **un ejemplo de interpretación** (few-shot): *"La mediana de presión de los medios es 3,25 sobre 5…"*;
+- la restricción: *"No inventes cifras: toda cifra de la interpretación debe salir de una salida del notebook"*.
+
+**Verificación y ajustes:**
+
+- **Cifras:** comparé cada cifra de las interpretaciones con las salidas del cuaderno. Por ejemplo, PACS-R tiene media 1,80 y mediana 1,82, y el 47,7 % usa Instagram 1-2 h.
+- **Cifras sin salida:** donde una cifra no tenía salida propia, se agregó código que la imprime. Así pasó con el % de personas con PACS-R = 0 o 4, el % que baja la satisfacción y la mediana de `body_shame`, que no estaba en la tabla.
+- **Bins de los histogramas:** en la primera versión de las Figuras 2 y 4 se veían huecos que no existen en los datos, porque los bins (0,25) no coincidían con los pasos de las escalas: PACS-R avanza de 1/11 en 1/11 y BISS de 1/6 en 1/6. Se cambiaron para que coincidan con esos pasos.
+- **Atípicos:** antes de afirmar "2 atípicos" se contaron con la regla de 1,5 RIC, porque en el boxplot varias personas con el mismo valor se ven como un solo punto. El conteo confirmó 2 personas.
+- **Funciones:** comprobé en la documentación oficial que existen `Series.value_counts(normalize=True)`, `Series.quantile`, `Series.skew`, `Axes.bar_label` y el parámetro `tick_labels` de `Axes.boxplot` (matplotlib ≥ 3.9).
+- **Ejemplo few-shot:** la mediana de 3,25 del ejemplo resultó coincidir con la salida real de `media_pressure`.
 
 ## 5. Análisis bivariado
 

@@ -22,7 +22,7 @@ Encuesta a estudiantes universitarios de EE. UU. (Pritchard, 2021).
 | `gender` | Género | `category` | Nominal | Female, Male, Other, Transgender |
 | `race` | Grupo étnico autorreportado | `category` | Nominal | 7 categorías |
 | `uses_instagram` | ¿Usa Instagram? | `category` | Nominal (dicotómica) | Yes / No |
-| `instagram_time_code` | Código del tiempo diario en Instagram | `Int8` | Ordinal | Código 1–12 (en los datos, 1–7) |
+| `instagram_time_code` | Código del tiempo diario en Instagram | `Int8` | Ordinal | Código 1–12 (en los datos: 1–8 y 12) |
 | `instagram_time` | Tiempo diario en Instagram, con etiqueta | `category` | Ordinal | Intervalos: 0-15 min … 5-6 hr |
 | `instagram_visits` | Veces al día que entra a Instagram | `category` | Ordinal | Hardly ever … More times than I can count |
 | `exposure_group` | Exposición a Instagram, agrupada con `pd.cut()` sobre `instagram_time_code` | `category` | Ordinal | baja (≤ 30 min), media (1-3 h), alta (≥ 3 h) |
