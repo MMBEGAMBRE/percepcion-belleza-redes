@@ -429,9 +429,47 @@ Siguiente paso: apartado 11
 
 ## 12. Cierre
 
+### Prompt 12.1
+
+| Campo | Registro |
+|---|---|
+| Herramienta y modelo | Claude Code (extensión de VS Code) · Claude Opus 5.5 |
+| Técnicas | Zero-shot, Encadenamiento de prompts, Restricciones |
+| Objetivo | Redactar un borrador de la reflexión final (12.3) a partir de lo ocurrido en el proyecto |
+| Evidencia | Sección 12.3; commit `docs: completar la bitácora de prompts y la reflexión sobre la IA` |
+
+**Prompt (literal):**
+
+```text
+Reflexión final de la sección 12 de la bitácora, de 5 a 8 líneas hazlo tu
+```
+
+**Restricción del encadenamiento:** el mensaje anterior del asistente pedía 5 a 8 líneas y daba cuatro preguntas guía: en qué ayudó la IA, qué error sorprendió, qué se aprendió sobre los prompts y qué se haría distinto.
+
+**Verificación y ajustes:** el asistente advirtió que la reflexión debe ser mía, porque el instructor puede preguntar por ella. Por eso la redactó solo con hechos registrados en esta bitácora: los errores de la sección 12.2 y la forma real en que se escribieron los prompts. Revisé que cada afirmación corresponda a un registro: el género (5.1), el eje de la Figura 9 (6.1), los bins (4.1) y la tabla de evidencias (7.1).
+
 ### 12.1 Matriz de técnicas por apartado
 
-*Pendiente.*
+| Técnica | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | Total |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Zero-shot | ✔ | | | | | | | | | | | ✔ | 2 |
+| Few-shot | | | | ✔ | | | | | | ✔ | | | 2 |
+| Rol | | ✔ | | | | | | ✔ | | ✔ | | | 3 |
+| Instrucción explícita | | | ✔ | | | ✔ | | | | | | | 2 |
+| Contexto estructurado | ✔ | | | | | | | | | | ✔ | | 2 |
+| Delimitadores | ✔ | | | | | | ✔ | | | | ✔ | | 3 |
+| Formato de salida | | | | ✔ | | | ✔ | ✔ | ✔ | ✔ | | | 5 |
+| Restricciones | | | | ✔ | | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | 8 |
+| Paso a paso (chain of thought) | | | | | ✔ | | | | | | ✔ | | 2 |
+| Encadenamiento de prompts | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | 12 |
+| Refinamiento iterativo | | | | | | | | | | | | | 0 |
+| Autoverificación (self-reflection) | | | | | ✔ | | ✔ | ✔ | | | | | 3 |
+
+**Técnicas distintas aplicadas:** 11 de las 12 del catálogo (la guía pide al menos 6).
+
+**Lectura de la matriz:**
+- **Encadenamiento de prompts:** está en todos los apartados, porque la mayoría de mis prompts fueron cortos («Siguiente paso: apartado N») y remitían a un prompt detallado que el asistente proponía.
+- **Refinamiento iterativo:** no lo apliqué como prompt propio. Las correcciones las hizo el asistente tras mis verificaciones y quedaron en 12.2.
 
 ### 12.2 Errores de la IA detectados
 
@@ -446,8 +484,26 @@ Siguiente paso: apartado 11
 
 ### 12.3 Reflexión final
 
-*Pendiente.*
+> *Borrador redactado con Claude a partir de mi prompt 12.1, basado en los hechos de esta bitácora. Lo revisé antes de entregarlo.*
+
+Usar Claude en todo el proyecto me mostró que la IA acelera mucho el código, las gráficas y la redacción, pero que su valor depende de verificar lo que entrega. Los errores más importantes no fueron de sintaxis, sino de interpretación:
+- la primera lectura de la Figura 5 sugería que más exposición daba más presión, y solo la autoverificación (Kruskal-Wallis y la tabla por género) mostró que la diferencia se confundía con el género;
+- el eje de la Figura 9 exageraba un cambio de 0,18 puntos;
+- los histogramas mostraban huecos que no existían en los datos.
+
+Aprendí que un prompt corto como «Siguiente paso: apartado 5» funcionó porque se encadenaba a un prompt detallado, con rol, restricciones y autoverificación: la técnica estaba en el contexto, no en la longitud. También vi que pedir «no inventes cifras» no basta: hay que construir una tabla de evidencias que conecte cada número con una salida. Mi principal límite fue escribir pocos prompts propios y apoyarme en los que me proponía el asistente. La próxima vez redactaría yo los prompts completos y avanzaría por pasos más pequeños, para entender mejor cada decisión.
 
 ### 12.4 Declaración de uso responsable
 
-*Pendiente.*
+Declaro que:
+
+1. **Asistente utilizado:** usé Claude (Anthropic, modelo Claude Opus 5.5), desde Claude Code en VS Code, como apoyo en los 11 apartados del proyecto. Lo cité en APA 7 en las referencias del informe.
+2. **Registro:** los prompts registrados en esta bitácora son los textos literales que envié. Cuando un prompt fue corto y remitía a una propuesta del asistente, lo indiqué en «Contexto del encadenamiento».
+3. **Datos compartidos:** no compartí datos personales, sensibles ni con restricciones de distribución. Pritchard y Engeln son datasets públicos y anonimizados (CC BY 4.0). Del DANE solo se usaron indicadores agregados, y sus microdatos no se publican.
+4. **Verificación:**
+   - el código se ejecutó completo, de principio a fin;
+   - cada cifra del informe se puede ver en una salida del cuaderno (tabla de evidencias 6.1);
+   - las funciones se contrastaron con la documentación oficial;
+   - cada referencia bibliográfica se buscó en internet y se confirmó con su DOI o URL.
+5. **Errores de la IA:** los que detecté están documentados en la sección 12.2, con su corrección.
+6. **Responsabilidad:** soy responsable de las decisiones, el código, las cifras y las conclusiones que entrego, y puedo explicarlas en la sustentación.
